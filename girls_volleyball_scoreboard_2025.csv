@@ -7,7 +7,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-26,Lafayette (St. Joseph),0,Benton,2
 2025-08-26,Gainesville,1,Bradleyville,2
 2025-08-26,Mansfield,1,Bradleyville,2
-2025-08-26,Smithville,0,Bradleyville,3
+2025-08-26,Seymour,0,Bradleyville,3
 2025-08-28,Billings,1,Ash Grove,3
 2025-08-28,Puxico,0,Bernie,3
 2025-08-28,South Iron,0,Bismarck,3
@@ -15,10 +15,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-28,Arcadia Valley,3,Clearwater,0
 2025-08-28,Warsaw,1,Cole Camp,3
 2025-08-28,Bakersfield,3,Dora,1
-2025-08-28,St. James,0,East Buchanan,3
+2025-08-28,South Holt,0,East Buchanan,3
 2025-08-28,New Heights Christian,0,East Newton,3
 2025-08-28,Otterville,0,Eugene,3
-2025-08-28,St. Joseph's Academy,3,Francis Howell,0
+2025-08-28,St. Francis Borgia,3,Francis Howell,0
 2025-08-28,Mexico,0,Fulton,3
 2025-08-28,Mansfield,1,Gainesville,3
 2025-08-28,Clarkton,2,Greenville,3
@@ -36,6 +36,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-28,Lesterville,3,Viburnum,2
 2025-08-28,Lafayette County,3,Wellington-Napoleon,0
 2025-08-28,Richland (Essex),0,Woodland,3
+2025-08-29,East (Kansas City),1,Academie Lafayette with DeLaSalle Charter,3
 2025-08-29,Bishop LeBlond,2,Adrian,1
 2025-08-29,Odessa,2,Adrian,1
 2025-08-29,Winfield,3,Bowling Green,0
@@ -86,10 +87,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-29,West Platte,1,Rock Port,2
 2025-08-29,Blair Oaks,0,Rockwood Summit,2
 2025-08-29,MICDS,1,Rockwood Summit,2
-2025-08-29,Lutheran North,3,Springfield Catholic,0
+2025-08-29,Lutheran North,3,Rosati-Kain,0
 2025-08-29,Liberty North,2,Savannah,0
 2025-08-29,Webb City,1,Savannah,2
-2025-08-29,Holcomb,3,Sweet Springs,0
+2025-08-29,Holcomb,3,Southland,0
 2025-08-29,Ft. Zumwalt West,0,St. Dominic,3
 2025-08-29,Liberty North,1,St. Pius X (Festus),2
 2025-08-29,St. Joseph's Academy,2,Union,0
@@ -100,10 +101,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,Mid-Buchanan,0,Adrian,2
 2025-08-30,Plattsburg,0,Adrian,2
 2025-08-30,Odessa,2,Adrian,1
+2025-08-30,Pleasant Hope,2,Appleton City with Montrose,0
+2025-08-30,Stockton,0,Appleton City with Montrose,2
+2025-08-30,Osceola,2,Appleton City with Montrose,0
+2025-08-30,Sparta,0,Appleton City with Montrose,2
 2025-08-30,El Dorado Springs,2,Ash Grove,0
 2025-08-30,Osceola,1,Ash Grove,1
 2025-08-30,MICDS,1,Blair Oaks,2
-2025-08-30,Smithville,0,Blue Eye,2
+2025-08-30,Seymour,0,Blue Eye,2
 2025-08-30,Couch,0,Blue Eye,2
 2025-08-30,Summit Christian Academy,1,Bolivar,1
 2025-08-30,Lebanon,2,Bolivar,0
@@ -128,7 +133,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,Oak Grove,2,Central (St. Joseph),0
 2025-08-30,Duchesne,2,Centralia,0
 2025-08-30,Farmington,2,Clayton,1
-2025-08-30,Smithville,0,Couch,2
+2025-08-30,Seymour,0,Couch,2
 2025-08-30,Gainesville,0,Couch,2
 2025-08-30,Winona,2,Crane,0
 2025-08-30,Marionville,2,Crane,0
@@ -138,7 +143,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,Northwest (Cedar Hill),1,DeSoto,1
 2025-08-30,Poplar Bluff,0,DeSoto,2
 2025-08-30,Hillsboro,2,DeSoto,1
-2025-08-30,Smithville,0,Dora,2
+2025-08-30,Seymour,0,Dora,2
 2025-08-30,Blue Eye,1,Dora,1
 2025-08-30,Couch,2,Dora,0
 2025-08-30,Lift for Life Academy Charter,0,Duchesne,2
@@ -214,7 +219,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,New Heights Christian,0,Monett,2
 2025-08-30,Winona,2,Monett,0
 2025-08-30,Helias Catholic,2,Mt. Vernon,0
-2025-08-30,Winona,1,Mt. Vernon,1
+2025-08-30,Strafford,1,Mt. Vernon,1
 2025-08-30,Veritas Christian Academy,0,Northwest (Cedar Hill),2
 2025-08-30,Ste. Genevieve,2,Northwest (Cedar Hill),0
 2025-08-30,Poplar Bluff,1,Northwest (Cedar Hill),1
@@ -238,15 +243,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,New Heights Christian,1,Pierce City,1
 2025-08-30,Sarcoxie,1,Pierce City,2
 2025-08-30,Rock Port,2,Plattsburg,1
-2025-08-30,Union,1,Pleasant Hope,1
+2025-08-30,Sparta,1,Pleasant Hope,1
 2025-08-30,Stockton,1,Pleasant Hope,1
 2025-08-30,Veritas Christian Academy,0,Poplar Bluff,2
 2025-08-30,Central (Cape Girardeau),1,Poplar Bluff,2
 2025-08-30,Helias Catholic,2,Reeds Spring,0
 2025-08-30,Rolla,2,Reeds Spring,0
-2025-08-30,Winona,2,Reeds Spring,0
+2025-08-30,Strafford,2,Reeds Spring,0
 2025-08-30,Mt. Vernon,2,Reeds Spring,0
-2025-08-30,Winona,2,Republic,0
+2025-08-30,Strafford,2,Republic,0
 2025-08-30,Cardinal Ritter,2,Ritenour,1
 2025-08-30,Republic,1,Rolla,1
 2025-08-30,Fair Grove,2,Rolla,0
@@ -258,13 +263,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-08-30,Sarcoxie,2,Seneca,0
 2025-08-30,Miller,2,Seneca,0
 2025-08-30,Crane,2,Seneca,0
-2025-08-30,Stockton,2,Union,0
+2025-08-30,Stockton,2,Sparta,0
 2025-08-30,New Heights Christian,0,Spokane,2
 2025-08-30,St. Teresa's Academy,0,St. Teresa's Academy,2
 2025-08-30,Visitation Academy,0,St. Vincent,2
 2025-08-30,Westminster Christian Academy,2,St. Vincent,0
 2025-08-30,Warrenton,0,Ste. Genevieve,2
-2025-08-30,Helias Catholic,1,Winona,1
+2025-08-30,Helias Catholic,1,Strafford,1
 2025-08-30,Father Tolton,0,Tipton,2
 2025-08-30,MICDS,2,Union,0
 2025-08-30,Nerinx Hall,2,Union,0
@@ -284,10 +289,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-01,Cabool,0,Marshfield,3
 2025-09-01,Lafayette (St. Joseph),1,Rock Port,3
 2025-09-01,Marshall,0,Sacred Heart,2
-2025-09-02,Willard,0,Adrian,3
+2025-09-02,Stover,0,Adrian,3
 2025-09-02,Richland (Essex),0,Advance,3
 2025-09-02,Dexter,3,Arcadia Valley,2
-2025-09-02,Union,0,Ash Grove,3
+2025-09-02,Sparta,0,Ash Grove,3
 2025-09-02,Buffalo,3,Aurora,0
 2025-09-02,Cabool,3,Bakersfield,0
 2025-09-02,Hume,3,Ballard,0
@@ -298,13 +303,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Maryville,3,Benton,0
 2025-09-02,Pierce City,3,Billings,0
 2025-09-02,KIPP St. Louis Sr.,0,Bishop DuBourg,3
-2025-09-02,Webb City,3,Blair Oaks,1
+2025-09-02,Sullivan,3,Blair Oaks,1
 2025-09-02,Belle,3,Bourbon,1
-2025-09-02,Sarcoxie,3,Bowling Green,0
+2025-09-02,Russellville,3,Bowling Green,0
 2025-09-02,Crossroads College Preparatory,0,Brentwood,2
 2025-09-02,Grandview (Hillsboro),0,Brentwood,2
 2025-09-02,Trenton,3,Brookfield,1
-2025-09-02,Wright City,3,Bunker,0
+2025-09-02,Summersville,3,Bunker,0
 2025-09-02,Harrisonville,1,Butler,3
 2025-09-02,Father Tolton,0,California,3
 2025-09-02,East Buchanan,3,Cameron,0
@@ -314,7 +319,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Gideon,3,Central (New Madrid County),0
 2025-09-02,Festus,3,Central (Park Hills),0
 2025-09-02,Reeds Spring,0,Central (Springfield),3
-2025-09-02,Sparta,3,Central (St. Joseph),0
+2025-09-02,Smithville,3,Central (St. Joseph),0
 2025-09-02,Fulton,3,Centralia,0
 2025-09-02,Bradleyville,2,Chadwick,3
 2025-09-02,Lathrop,0,Chillicothe,3
@@ -345,7 +350,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,St. Charles West,0,Ft. Zumwalt North,3
 2025-09-02,Greenwood,0,Galena,3
 2025-09-02,McKinley Classical Leadership,0,Gateway Science Charter,2
-2025-09-02,St. Charles,0,Grain Valley,3
+2025-09-02,Truman,0,Grain Valley,3
 2025-09-02,North Kansas City,3,Grandview,0
 2025-09-02,Crossroads College Preparatory,0,Grandview,2
 2025-09-02,Crossroads College Preparatory,0,Grandview (Hillsboro),2
@@ -374,8 +379,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Lone Jack,2,Lafayette County,3
 2025-09-02,Leeton,0,Lakeland,2
 2025-09-02,Northeast Vernon County,0,Lakeland,2
-2025-09-02,Winona,3,Lamar,0
-2025-09-02,Warsaw,3,Laquey,0
+2025-09-02,Strafford,3,Lamar,0
+2025-09-02,Steelville,3,Laquey,0
 2025-09-02,Camdenton,3,Lebanon,1
 2025-09-02,Blue Springs,2,Lee's Summit,3
 2025-09-02,Blue Springs South,0,Lee's Summit North,3
@@ -401,12 +406,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,New Covenant Academy,3,McAuley Catholic,0
 2025-09-02,Perryville,2,Meadow Heights,3
 2025-09-02,Barstow,3,Midway,0
+2025-09-02,Union Star with King City,0,Mound City,3
 2025-09-02,Springfield Catholic,0,Mt. Vernon,3
 2025-09-02,Parkway West,3,Nerinx Hall,1
 2025-09-02,North Callaway,3,New Bloomfield,0
 2025-09-02,Cuba,3,New Haven,2
 2025-09-02,School of the Ozarks,3,Niangua,0
 2025-09-02,Valle Catholic,3,North County,0
+2025-09-02,Tarkio with Fairfax,3,North Nodaway,1
 2025-09-02,Northland Christian,3,North Platte,0
 2025-09-02,Oakville,3,Northwest (Cedar Hill),0
 2025-09-02,Parkway North,3,Notre Dame (St. Louis),1
@@ -418,6 +425,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Columbia Independent,0,Otterville,3
 2025-09-02,Logan-Rogersville,0,Ozark,3
 2025-09-02,Hollister,3,Parkview,0
+2025-09-02,Academie Lafayette with DeLaSalle Charter,3,Paseo Academy,2
 2025-09-02,Ft. Zumwalt South,3,Pattonville,1
 2025-09-02,Ruskin,0,Platte County,3
 2025-09-02,St. Joseph Christian,2,Plattsburg,3
@@ -425,18 +433,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Branson,1,Republic,3
 2025-09-02,Miami (Amoret),0,Rich Hill,3
 2025-09-02,Oran,3,Risco,2
-2025-09-02,Springfield Catholic,3,Ritenour,1
+2025-09-02,Rosati-Kain,3,Ritenour,1
 2025-09-02,Parkway South,0,Rockwood Summit,3
 2025-09-02,Carrollton,3,Santa Fe,1
 2025-09-02,East Newton,0,Sarcoxie,3
-2025-09-02,Puxico,0,Seneca,3
+2025-09-02,Puxico,0,Scott City,3
 2025-09-02,Neosho,3,Seneca,1
-2025-09-02,Fordland,3,Smithville,0
+2025-09-02,Fordland,3,Seymour,0
 2025-09-02,Wheaton,3,Sheldon,1
 2025-09-02,Archie,0,Sherwood,3
 2025-09-02,Bernie,3,Sikeston,0
 2025-09-02,Fair Grove,3,Skyline,1
-2025-09-02,Osage,2,Savannah,3
+2025-09-02,Osage,2,Smith-Cotton,3
 2025-09-02,Penney,0,South Harrison,3
 2025-09-02,Miller,3,Spokane,0
 2025-09-02,Salem,3,St. James,0
@@ -445,7 +453,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Portageville,0,St. Vincent,3
 2025-09-02,Lutheran North,1,STEAM Academy,3
 2025-09-02,Hannibal,3,Troy Buchanan,1
-2025-09-02,Kelly,0,St. Clair,3
+2025-09-02,Kelly,0,Twin Rivers,3
 2025-09-02,Rolla,3,Union,0
 2025-09-02,Lesterville,0,Valley,3
 2025-09-02,Principia,2,Valley Park,0
@@ -453,12 +461,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-02,Washington,3,Warrenton,0
 2025-09-02,Clever,0,Webb City,3
 2025-09-02,Potosi,3,West County,0
+2025-09-02,South Holt,1,West Nodaway with Nodaway-Holt,3
 2025-09-02,Raytown,3,William Chrisman,2
 2025-09-02,West Plains,3,Willow Springs,0
 2025-09-02,Thayer,0,Winona,3
 2025-09-02,Chamois,0,Wright City,3
 2025-09-03,Saxony Lutheran,3,Advance,2
-2025-09-03,Springfield Catholic,0,Affton,3
+2025-09-03,Rosati-Kain,0,Affton,3
 2025-09-03,Farmington,3,Arcadia Valley,1
 2025-09-03,Greenfield,2,Ash Grove,3
 2025-09-03,Hancock,0,Bayless,2
@@ -502,7 +511,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-03,Helias Catholic,3,Rolla,0
 2025-09-03,Central (Cape Girardeau),3,Sikeston,0
 2025-09-03,Ewing Marion Kauffman,3,Southeast,0
-2025-09-03,St. Joseph's Academy,3,St. Clair,1
+2025-09-03,St. Francis Borgia,3,St. Clair,1
 2025-09-03,Warrensburg,0,St. Michael the Archangel,3
 2025-09-03,Lutheran South,0,St. Pius X (Festus),3
 2025-09-03,Kearney,0,Staley,3
@@ -513,7 +522,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-03,Prairie Home,0,Tipton,3
 2025-09-03,Lincoln College Prep,3,University Academy Charter,1
 2025-09-03,McCluer,1,University City,3
-2025-09-03,William Chrisman,3,Versailles,0
+2025-09-03,William Chrisman,3,Van Horn,0
 2025-09-03,Nerinx Hall,3,Villa Duchesne,0
 2025-09-03,Ft. Zumwalt East,0,Visitation Academy,3
 2025-09-03,Skyline,3,Warsaw,1
@@ -582,7 +591,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Logan-Rogersville,2,Hickman,1
 2025-09-04,Fair Grove,2,Hickman,1
 2025-09-04,Hillcrest,0,Hickman,2
-2025-09-04,Savannah,2,Hillcrest,0
+2025-09-04,Smith-Cotton,2,Hillcrest,0
 2025-09-04,Capital City,2,Hillcrest,1
 2025-09-04,Northwest (Cedar Hill),0,Hillsboro,3
 2025-09-04,Delta (Deering),0,Holcomb,3
@@ -594,6 +603,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Willard,2,Kickapoo,3
 2025-09-04,Mexico,0,Kirksville,3
 2025-09-04,Bakersfield,3,Koshkonong,1
+2025-09-04,St. Francis Borgia,0,Lafayette (Wildwood),2
 2025-09-04,St. Joseph's Academy,0,Lafayette (Wildwood),2
 2025-09-04,Joplin,0,Lebanon,3
 2025-09-04,Otterville,3,Leeton,0
@@ -605,7 +615,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Battle,0,Logan-Rogersville,2
 2025-09-04,Capital City,0,Logan-Rogersville,2
 2025-09-04,University City,0,Lutheran North,3
-2025-09-04,Summersville,0,Malden,3
+2025-09-04,South Pemiscot,0,Malden,3
 2025-09-04,Laquey,0,Mansfield,3
 2025-09-04,Principia,2,Maplewood-Richmond Hts.,0
 2025-09-04,Cor Jesu Academy,1,Marquette,3
@@ -617,7 +627,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Riverview Gardens,0,McCluer,3
 2025-09-04,Diamond,3,McDonald County,0
 2025-09-04,Kirkwood,3,Mehlville,0
-2025-09-04,Springfield Catholic,0,Metro,3
+2025-09-04,Rosati-Kain,0,Metro,3
 2025-09-04,North Callaway,3,Montgomery County,0
 2025-09-04,Harrisonville,2,Nevada,3
 2025-09-04,Southern Boone,3,New Bloomfield,0
@@ -651,41 +661,43 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Mound City,3,Rock Port,2
 2025-09-04,St. James,0,Rolla,3
 2025-09-04,William Chrisman,3,Ruskin,0
-2025-09-04,La Monte,0,Sarcoxie,3
+2025-09-04,La Monte,0,Russellville,3
 2025-09-04,Crest Ridge,3,Sacred Heart,2
 2025-09-04,Northwest (Hughesville),3,Santa Fe,1
 2025-09-04,St. Joseph Christian,0,Savannah,3
 2025-09-04,Bradleyville,0,School of the Ozarks,3
-2025-09-04,Portageville,3,Seneca,0
+2025-09-04,Portageville,3,Scott City,0
 2025-09-04,Webster Groves,2,Seckman,3
-2025-09-04,Lutie,0,Smithville,3
-2025-09-04,Fair Grove,2,Savannah,0
-2025-09-04,Bolivar,0,Savannah,2
+2025-09-04,Lutie,0,Seymour,3
+2025-09-04,Appleton City with Montrose,0,Skyline,3
+2025-09-04,Fair Grove,2,Smith-Cotton,0
+2025-09-04,Bolivar,0,Smith-Cotton,2
 2025-09-04,Concordia,3,Smithton,2
-2025-09-04,Park Hill,3,Sparta,1
-2025-09-04,North Nodaway,0,St. James,3
-2025-09-04,Senath-Hornersville,3,Sweet Springs,2
+2025-09-04,Park Hill,3,Smithville,1
+2025-09-04,North Nodaway,0,South Holt,3
+2025-09-04,Senath-Hornersville,3,Southland,2
 2025-09-04,Marionville,3,Southwest (Washburn),0
-2025-09-04,Ava,3,Union,0
+2025-09-04,Ava,3,Sparta,0
 2025-09-04,Holt,3,St. Charles,1
 2025-09-04,Cuba,0,St. Clair,3
 2025-09-04,Lutheran St. Charles,0,St. Dominic,3
-2025-09-04,St. Joseph's Academy,2,St. Joseph's Academy,0
+2025-09-04,St. Joseph's Academy,2,St. Francis Borgia,0
 2025-09-04,Lafayette County,3,St. Paul Lutheran (Concordia),0
 2025-09-04,Lee's Summit,0,Staley,3
 2025-09-04,Jefferson (Festus),2,Ste. Genevieve,3
 2025-09-04,Hazelwood West,1,STEAM Academy,3
 2025-09-04,Lamar,3,Stockton,0
-2025-09-04,Eugene,0,Willard,3
-2025-09-04,Salem,0,Webb City,3
-2025-09-04,Thayer,1,Wright City,3
+2025-09-04,Eugene,0,Stover,3
+2025-09-04,Salem,0,Sullivan,3
+2025-09-04,Thayer,1,Summersville,3
+2025-09-04,Union Star with King City,0,Tarkio with Fairfax,3
 2025-09-04,Chillicothe,3,Trenton,0
-2025-09-04,Platte County,3,St. Charles,0
-2025-09-04,Doniphan,3,St. Clair,0
+2025-09-04,Platte County,3,Truman,0
+2025-09-04,Doniphan,3,Twin Rivers,0
 2025-09-04,Windsor (Imperial),3,Union,1
 2025-09-04,Central (Park Hills),0,Valle Catholic,3
 2025-09-04,St. Paul Lutheran (Farmington),1,Valley,3
-2025-09-04,Raytown South,2,Versailles,3
+2025-09-04,Raytown South,2,Van Horn,3
 2025-09-04,Golden City,0,Verona,3
 2025-09-04,Tipton,3,Versailles,0
 2025-09-04,Bunker,3,Viburnum,0
@@ -693,6 +705,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-04,Ft. Zumwalt South,0,Washington,3
 2025-09-04,Neosho,1,Waynesville,3
 2025-09-04,Herculaneum,1,West County,3
+2025-09-04,North Platte,0,West Nodaway with Nodaway-Holt,3
 2025-09-04,Helias Catholic,2,West Plains,0
 2025-09-04,Northland Christian,3,West Platte,1
 2025-09-04,Incarnate Word Academy,0,Westminster Christian Academy,3
@@ -710,8 +723,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-05,Fordland,3,Chadwick,0
 2025-09-05,Senath-Hornersville,3,Clarkton,1
 2025-09-05,Risco,3,Cooter,0
-2025-09-05,Warsaw,3,Dixon,1
-2025-09-05,Wright City,3,Dora,0
+2025-09-05,Steelville,3,Dixon,1
+2025-09-05,Summersville,3,Dora,0
 2025-09-05,New Haven,0,Fatima,3
 2025-09-05,Republic,2,Francis Howell Central,1
 2025-09-05,Lee's Summit North,2,Francis Howell Central,1
@@ -727,17 +740,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-05,Clayton,3,MICDS,0
 2025-09-05,Everton,3,Niangua,0
 2025-09-05,Helias Catholic,3,Nixa,1
-2025-09-05,Summersville,0,North Pemiscot,3
+2025-09-05,South Pemiscot,0,North Pemiscot,3
 2025-09-05,Parkway Central,3,Parkway South,0
 2025-09-05,Woodland,2,Perryville,3
 2025-09-05,Campbell,0,Portageville,3
 2025-09-05,Exeter,0,School of the Ozarks,3
-2025-09-05,Plato,2,Smithville,3
+2025-09-05,Plato,2,Seymour,3
 2025-09-05,Incarnate Word Academy,0,St. Pius X (Festus),3
 2025-09-05,Clearwater,0,West County,3
 2025-09-05,Southwest (Washburn),3,Wheaton,2
 2025-09-05,Ellington,0,Winona,3
-2025-09-06,Sparta,2,Benton,0
+2025-09-06,Smithville,2,Benton,0
 2025-09-06,Pembroke Hill,2,Benton,0
 2025-09-06,Plato,0,Bourbon,2
 2025-09-06,Laquey,0,Bourbon,2
@@ -750,7 +763,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-06,Nevada,0,Carl Junction,2
 2025-09-06,William Chrisman,2,Center,1
 2025-09-06,Raytown South,0,Center,2
-2025-09-06,Versailles,0,Center,2
+2025-09-06,Van Horn,0,Center,2
 2025-09-06,Grandview,0,Center,2
 2025-09-06,Valle Catholic,3,Central (Cape Girardeau),1
 2025-09-06,Neosho,1,Clinton,1
@@ -807,7 +820,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-06,Notre Dame de Sion,1,Lee's Summit,2
 2025-09-06,Pembroke Hill,0,Lee's Summit North,2
 2025-09-06,Benton,0,Lee's Summit North,2
-2025-09-06,Sparta,0,Lee's Summit North,2
+2025-09-06,Smithville,0,Lee's Summit North,2
 2025-09-06,West County,2,Licking,1
 2025-09-06,Southwest (Washburn),0,Lockwood,2
 2025-09-06,Galena,0,Lockwood,2
@@ -815,16 +828,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-06,Thomas Jefferson Independent Day,0,Lockwood,2
 2025-09-06,Golden City,0,Lockwood,2
 2025-09-06,Everton,0,Lockwood,2
-2025-09-06,St. Joseph's Academy,2,Lutheran South,0
+2025-09-06,St. Francis Borgia,2,Lutheran South,0
 2025-09-06,Liberty (Wentzville),2,Lutheran South,0
 2025-09-06,St. Joseph Christian,2,Maysville,0
-2025-09-06,St. James,3,Maysville,0
+2025-09-06,Tarkio with Fairfax,2,Maysville,0
+2025-09-06,West Nodaway with Nodaway-Holt,2,Maysville,0
+2025-09-06,South Holt,3,Maysville,0
 2025-09-06,Clever,2,McDonald County,0
 2025-09-06,Penney,0,Mid-Buchanan,2
 2025-09-06,West Platte,0,Mid-Buchanan,2
 2025-09-06,Plattsburg,1,Mid-Buchanan,1
 2025-09-06,St. Joseph Christian,2,Mound City,0
 2025-09-06,Rock Port,2,Mound City,0
+2025-09-06,West Nodaway with Nodaway-Holt,0,Mound City,2
 2025-09-06,Maysville,0,Mound City,2
 2025-09-06,Clever,0,Nevada,2
 2025-09-06,Neosho,0,Nevada,2
@@ -848,24 +864,27 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-06,William Chrisman,0,Raytown,2
 2025-09-06,University Academy Charter,0,Raytown,2
 2025-09-06,Ewing Marion Kauffman,0,Raytown,2
-2025-09-06,Versailles,0,Raytown,2
+2025-09-06,Van Horn,0,Raytown,2
 2025-09-06,Grandview,1,Raytown South,1
-2025-09-06,Versailles,2,Raytown South,0
+2025-09-06,Van Horn,2,Raytown South,0
 2025-09-06,University Academy Charter,2,Raytown South,0
-2025-09-06,St. James,0,Rock Port,2
+2025-09-06,South Holt,0,Rock Port,2
+2025-09-06,Tarkio with Fairfax,0,Rock Port,2
 2025-09-06,Conway,2,Seneca,0
 2025-09-06,Bradleyville,0,Seneca,2
 2025-09-06,Dixon,1,Seneca,1
-2025-09-06,Pembroke Hill,0,Sparta,2
+2025-09-06,Pembroke Hill,0,Smithville,2
+2025-09-06,Tarkio with Fairfax,1,South Holt,1
+2025-09-06,West Nodaway with Nodaway-Holt,2,South Holt,0
 2025-09-06,Thomas Jefferson Independent Day,1,Southwest (Washburn),1
 2025-09-06,Gloria Deo Academy,0,Southwest (Washburn),2
-2025-09-06,Liberty (Wentzville),1,St. Joseph's Academy,1
-2025-09-06,Westminster Christian Academy,2,St. Joseph's Academy,0
+2025-09-06,Liberty (Wentzville),1,St. Francis Borgia,1
+2025-09-06,Westminster Christian Academy,2,St. Francis Borgia,0
 2025-09-06,Bourbon,2,St. James,0
 2025-09-06,Laquey,0,St. James,2
 2025-09-06,Plato,1,St. James,1
 2025-09-06,Gloria Deo Academy,1,Thomas Jefferson Independent Day,1
-2025-09-06,St. Joseph's Academy,1,Timberland,1
+2025-09-06,St. Francis Borgia,1,Timberland,1
 2025-09-06,Liberty (Wentzville),2,Timberland,0
 2025-09-06,Lutheran South,0,Timberland,2
 2025-09-06,Washington,2,Timberland,1
@@ -873,12 +892,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-06,Washington,2,Union,0
 2025-09-06,Lutheran South,0,Union,2
 2025-09-06,Ewing Marion Kauffman,0,University Academy Charter,2
-2025-09-06,Grandview,1,Versailles,1
+2025-09-06,Grandview,1,Van Horn,1
 2025-09-06,McAuley Catholic,0,Verona,2
 2025-09-06,Thomas Jefferson Independent Day,1,Verona,2
 2025-09-06,Westminster Christian Academy,2,Washington,0
+2025-09-06,St. Joseph Christian,2,West Nodaway with Nodaway-Holt,0
 2025-09-06,University Academy Charter,1,William Chrisman,1
 2025-09-06,Ewing Marion Kauffman,0,William Chrisman,2
+2025-09-08,Green Ridge,2,Appleton City with Montrose,3
 2025-09-08,Marshfield,3,Aurora,0
 2025-09-08,Houston,3,Bakersfield,0
 2025-09-08,Sheldon,0,Ballard,3
@@ -888,7 +909,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Risco,0,Bloomfield,3
 2025-09-08,Battle,3,Boonville,1
 2025-09-08,Christian Fellowship Sr.,3,Bunceton,0
-2025-09-08,Wright City,1,Cabool,3
+2025-09-08,Summersville,1,Cabool,3
 2025-09-08,Versailles,0,California,3
 2025-09-08,Otterville,0,Calvary Lutheran,3
 2025-09-08,Trenton,0,Cameron,3
@@ -910,7 +931,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Dixon,1,Eugene,3
 2025-09-08,Glendale,3,Fair Grove,0
 2025-09-08,Jefferson (Festus),0,Farmington,2
-2025-09-08,Savannah,1,Father Tolton,3
+2025-09-08,Smith-Cotton,1,Father Tolton,3
 2025-09-08,Montgomery County,0,Fatima,3
 2025-09-08,Bradleyville,0,Fordland,3
 2025-09-08,Oak Park,0,Fort Osage,3
@@ -931,22 +952,23 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Plato,3,Laquey,0
 2025-09-08,Summit Christian Academy,3,Lathrop,0
 2025-09-08,Santa Fe,0,Lawson,2
-2025-09-08,Willard,0,Lawson,2
+2025-09-08,Stover,0,Lawson,2
 2025-09-08,Park Hill South,3,Lee's Summit,0
 2025-09-08,Liberty,0,Lee's Summit North,3
 2025-09-08,West County,0,Lesterville,3
 2025-09-08,Parkway West,3,Lindbergh,0
-2025-09-08,Smithville,3,Mansfield,0
+2025-09-08,Seymour,3,Mansfield,0
 2025-09-08,Brookfield,0,Marshall,3
 2025-09-08,STEAM Academy,3,McCluer,0
 2025-09-08,Hazelwood East,3,McCluer North,0
 2025-09-08,Kingsville,0,Midway,3
-2025-09-08,Winona,3,Miller,2
+2025-09-08,Strafford,3,Miller,2
+2025-09-08,Cardinal Ritter,3,Miller Career Academy with Sumner,0
 2025-09-08,Neosho,3,Monett,2
 2025-09-08,Reeds Spring,0,Mt. Vernon,3
 2025-09-08,St. Dominic,3,Nerinx Hall,0
 2025-09-08,Sarcoxie,0,New Covenant Academy,3
-2025-09-08,Sarcoxie,3,North Callaway,1
+2025-09-08,Russellville,3,North Callaway,1
 2025-09-08,St. Pius X (Kansas City),3,North Kansas City,1
 2025-09-08,St. Joseph Christian,3,North Platte,0
 2025-09-08,KIPP KC Legacy,3,Northeast (Kansas City),0
@@ -963,8 +985,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Clarkton,0,Puxico,3
 2025-09-08,MICDS,3,Ritenour,0
 2025-09-08,Parkview,0,Rolla,3
-2025-09-08,Collegiate School of Med-Bio Science,3,Springfield Catholic,0
-2025-09-08,Willard,1,Santa Fe,2
+2025-09-08,Collegiate School of Med-Bio Science,3,Rosati-Kain,0
+2025-09-08,Stover,1,Santa Fe,2
 2025-09-08,Dexter,1,Saxony Lutheran,3
 2025-09-08,Fox,0,Seckman,3
 2025-09-08,Malden,3,Senath-Hornersville,1
@@ -976,12 +998,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Leopold,3,St. Paul Lutheran (Farmington),0
 2025-09-08,Ft. Zumwalt West,1,Timberland,3
 2025-09-08,Centralia,1,Tipton,3
-2025-09-08,Grandview,0,St. Charles,3
-2025-09-08,Summersville,0,St. Clair,3
+2025-09-08,Grandview,0,Truman,3
+2025-09-08,South Pemiscot,0,Twin Rivers,3
 2025-09-08,South Iron,1,Valley,3
 2025-09-08,Cor Jesu Academy,3,Visitation Academy,0
 2025-09-08,Osceola,3,Warsaw,1
-2025-09-08,Webb City,2,Waynesville,3
+2025-09-08,Sullivan,2,Waynesville,3
 2025-09-08,Blue Eye,3,Wheaton,0
 2025-09-08,Hillcrest,0,Willard,3
 2025-09-08,Raytown South,0,William Chrisman,3
@@ -989,7 +1011,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-08,Farmington,2,Windsor (Imperial),1
 2025-09-08,Francis Howell North,3,Winfield,2
 2025-09-08,Ruskin,0,Winnetonka,3
-2025-09-08,Seneca,2,Woodland,3
+2025-09-08,Scott City,2,Woodland,3
 2025-09-09,Oran,0,Advance,3
 2025-09-09,Hollister,3,Ava,0
 2025-09-09,Thayer,3,Bakersfield,1
@@ -1009,7 +1031,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,Chillicothe,3,Brookfield,0
 2025-09-09,Logan-Rogersville,3,Buffalo,0
 2025-09-09,Plato,0,Cabool,3
-2025-09-09,Savannah,2,California,3
+2025-09-09,Smith-Cotton,2,California,3
 2025-09-09,New Bloomfield,0,Calvary Lutheran,3
 2025-09-09,Lathrop,0,Cameron,3
 2025-09-09,Orrick,0,Carrollton,3
@@ -1046,7 +1068,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,William Chrisman,0,Fort Osage,3
 2025-09-09,Ladue Horton Watkins,3,Fox,0
 2025-09-09,Westminster Christian Academy,3,Francis Howell Central,0
-2025-09-09,Seneca,0,Fredericktown,3
+2025-09-09,Scott City,0,Fredericktown,3
 2025-09-09,Winfield,3,Ft. Zumwalt East,0
 2025-09-09,New Covenant Academy,3,Galena,0
 2025-09-09,Clarkton,0,Gideon,3
@@ -1087,12 +1109,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,Clearwater,0,Meadow Heights,3
 2025-09-09,Sarcoxie,0,Monett,3
 2025-09-09,Bowling Green,2,Montgomery County,3
-2025-09-09,St. James,0,Mound City,3
+2025-09-09,South Holt,0,Mound City,3
 2025-09-09,Licking,2,Mountain Grove,3
 2025-09-09,El Dorado Springs,1,Mt. Vernon,3
 2025-09-09,Lebanon,3,Neosho,1
 2025-09-09,Webster Groves,2,Nerinx Hall,3
-2025-09-09,St. Joseph's Academy,3,New Haven,0
+2025-09-09,St. Francis Borgia,3,New Haven,0
 2025-09-09,Fulton,3,North Callaway,1
 2025-09-09,Sweet Springs,0,Northwest (Hughesville),3
 2025-09-09,Sikeston,0,Notre Dame (Cape Girardeau),3
@@ -1117,18 +1139,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,Woodland,3,Puxico,0
 2025-09-09,Marshfield,3,Reeds Spring,0
 2025-09-09,Nixa,3,Republic,0
-2025-09-09,St. Clair,0,Risco,3
+2025-09-09,Twin Rivers,0,Risco,3
 2025-09-09,Northwest (Cedar Hill),3,Ritenour,0
-2025-09-09,Cole Camp,3,Sarcoxie,1
+2025-09-09,Cole Camp,3,Russellville,1
 2025-09-09,Holcomb,3,Senath-Hornersville,0
 2025-09-09,Jasper,3,Seneca,0
-2025-09-09,Gainesville,3,Smithville,0
+2025-09-09,Gainesville,3,Seymour,0
 2025-09-09,Lakeland,3,Sheldon,0
 2025-09-09,Windsor,0,Sherwood,3
-2025-09-09,North Kansas City,0,Sparta,3
+2025-09-09,North Kansas City,0,Smithville,3
 2025-09-09,West County,1,South Iron,3
-2025-09-09,Sweet Springs,0,Summersville,3
-2025-09-09,Spokane,3,Union,0
+2025-09-09,Southland,0,South Pemiscot,3
+2025-09-09,Spokane,3,Sparta,0
 2025-09-09,Viburnum,3,St. James,0
 2025-09-09,South Harrison,0,St. Joseph Christian,3
 2025-09-09,Ursuline Academy,0,St. Joseph's Academy,3
@@ -1136,13 +1158,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,Marquette,2,St. Pius X (Festus),3
 2025-09-09,Saxony Lutheran,0,St. Vincent,3
 2025-09-09,Herculaneum,0,Ste. Genevieve,3
-2025-09-09,Liberty (Mountain View),0,Winona,3
-2025-09-09,Houston,3,Wright City,0
+2025-09-09,Liberty (Mountain View),0,Strafford,3
+2025-09-09,Houston,3,Summersville,0
 2025-09-09,St. Paul Lutheran (Concordia),2,Summit Christian Academy,3
+2025-09-09,West Nodaway with Nodaway-Holt,3,Tarkio with Fairfax,0
 2025-09-09,Exeter,0,Thomas Jefferson Independent Day,3
 2025-09-09,Skyline,3,Tipton,2
 2025-09-09,Ft. Zumwalt North,1,Troy Buchanan,3
-2025-09-09,Ruskin,0,St. Charles,3
+2025-09-09,Ruskin,0,Truman,3
+2025-09-09,Rock Port,3,Union Star with King City,0
 2025-09-09,North Platte,1,University Academy Charter,3
 2025-09-09,Crossroads College Preparatory,3,Valley Park,0
 2025-09-09,St. Charles West,3,Veritas Christian Academy,1
@@ -1158,13 +1182,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-09,Gloria Deo Academy,0,Wheaton,3
 2025-09-09,St. Charles,3,Whitfield,0
 2025-09-09,Ozark,3,Willard,0
-2025-09-09,Versailles,1,Winnetonka,3
+2025-09-09,Van Horn,1,Winnetonka,3
 2025-09-09,Bunker,0,Winona,3
 2025-09-09,Bell City,3,Zalma,0
 2025-09-10,Blue Springs,3,Blue Springs South,1
 2025-09-10,Metro,3,Cardinal Ritter,2
 2025-09-10,Central (New Madrid County),0,Central (Cape Girardeau),3
 2025-09-10,Cole Camp,3,Concordia,0
+2025-09-10,Appleton City with Montrose,3,Crest Ridge,2
 2025-09-10,Ste. Genevieve,3,Crystal City,1
 2025-09-10,Richland (Essex),0,Dexter,3
 2025-09-10,Duchesne,2,Francis Howell North,3
@@ -1192,15 +1217,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-10,Paseo Academy,3,Northeast (Kansas City),0
 2025-09-10,Park Hill South,3,Oak Park,0
 2025-09-10,Bernie,0,Portageville,3
-2025-09-10,Warsaw,0,Potosi,3
+2025-09-10,Steelville,0,Potosi,3
 2025-09-10,Lincoln College Prep,3,Raytown South,0
 2025-09-10,Pattonville,3,Riverview Gardens,0
-2025-09-10,Notre Dame (Cape Girardeau),3,Seneca,0
+2025-09-10,Miller Career Academy with Sumner,3,Roosevelt,0
+2025-09-10,Confluence Prep Academy Charter with Grand Center Arts Charter,0,Rosati-Kain,3
+2025-09-10,Notre Dame (Cape Girardeau),3,Scott City,0
 2025-09-10,Camdenton,3,Southern Boone,0
 2025-09-10,Timberland,1,St. Dominic,3
 2025-09-10,St. Teresa's Academy,0,St. Michael the Archangel,3
 2025-09-10,Oak Ridge,3,St. Paul Lutheran (Farmington),0
 2025-09-10,Sacred Heart,3,Sweet Springs,0
+2025-09-10,Gateway with Soldan International Studies,2,Vashon,3
 2025-09-10,St. Joseph's Academy,3,Visitation Academy,0
 2025-09-10,Ursuline Academy,3,Westminster Christian Academy,0
 2025-09-10,Seckman,3,Windsor (Imperial),2
@@ -1209,7 +1237,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Fordland,2,Ash Grove,3
 2025-09-11,Hallsville,1,Battle,3
 2025-09-11,Bernie,1,Bell City,3
-2025-09-11,St. Charles,0,Belton,3
+2025-09-11,Truman,0,Belton,3
 2025-09-11,Cameron,0,Benton,3
 2025-09-11,Miller,3,Billings,0
 2025-09-11,Potosi,3,Bismarck,1
@@ -1237,8 +1265,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Risco,3,Delta (Deering),0
 2025-09-11,Seneca,0,Diamond,3
 2025-09-11,Thayer,3,Doniphan,0
+2025-09-11,Academie Lafayette with DeLaSalle Charter,0,East (Kansas City),3
 2025-09-11,Lathrop,0,East Buchanan,3
 2025-09-11,Cooter,0,East Prairie,3
+2025-09-11,Appleton City with Montrose,0,El Dorado Springs,3
 2025-09-11,California,2,Eldon,3
 2025-09-11,Liberty (Mountain View),3,Eminence,2
 2025-09-11,Central (Kansas City),1,Ewing Marion Kauffman,3
@@ -1251,7 +1281,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,North Point,3,Ft. Zumwalt South,0
 2025-09-11,Liberty (Wentzville),3,Ft. Zumwalt West,1
 2025-09-11,Eugene,0,Fulton,3
-2025-09-11,Union,1,Gainesville,3
+2025-09-11,Sparta,1,Gainesville,3
+2025-09-11,Hancock,3,Gateway with Soldan International Studies,0
 2025-09-11,Affton,3,Gateway Science Charter,0
 2025-09-11,Joplin,0,Glendale,3
 2025-09-11,Crest Ridge,3,Green Ridge,1
@@ -1280,7 +1311,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Southern Boone,0,Linn,3
 2025-09-11,Drexel,0,Lone Jack,3
 2025-09-11,Whitfield,0,Lutheran South,3
-2025-09-11,St. Joseph's Academy,3,Lutheran St. Charles,0
+2025-09-11,St. Francis Borgia,3,Lutheran St. Charles,0
 2025-09-11,Kennett,3,Malden,0
 2025-09-11,Koshkonong,1,Mansfield,3
 2025-09-11,Spokane,3,Marionville,1
@@ -1292,6 +1323,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Lutheran North,0,MICDS,3
 2025-09-11,Parkview,0,Monett,3
 2025-09-11,New Haven,3,Montgomery County,0
+2025-09-11,West Nodaway with Nodaway-Holt,0,Mound City,3
 2025-09-11,Incarnate Word Academy,3,Nerinx Hall,0
 2025-09-11,Summit Christian Academy,0,Nevada,3
 2025-09-11,Otterville,3,New Bloomfield,0
@@ -1303,7 +1335,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Thomas Jefferson Independent Day,3,Northeast Vernon County,0
 2025-09-11,Parkway North,1,Northwest (Cedar Hill),3
 2025-09-11,Pleasant Hill,2,Notre Dame de Sion,3
-2025-09-11,Sparta,3,Odessa,0
+2025-09-11,Smithville,3,Odessa,0
 2025-09-11,Richmond,3,Orrick,0
 2025-09-11,Lindbergh,3,Pacific,2
 2025-09-11,Park Hill,3,Park Hill South,2
@@ -1317,35 +1349,39 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-11,Puxico,3,Richland (Essex),0
 2025-09-11,Hazelwood Central,2,Ritenour,3
 2025-09-11,Clayton,3,Riverview Gardens,0
+2025-09-11,McKinley Classical Leadership,3,Roosevelt,0
 2025-09-11,Fort Osage,3,Ruskin,0
 2025-09-11,Owensville,3,Salem,1
 2025-09-11,New Heights Christian,3,Sarcoxie,0
 2025-09-11,Sikeston,0,Saxony Lutheran,3
 2025-09-11,Everton,1,School of the Ozarks,3
-2025-09-11,Summersville,1,Senath-Hornersville,3
-2025-09-11,Gloria Deo Academy,0,Smithville,3
+2025-09-11,South Pemiscot,1,Senath-Hornersville,3
+2025-09-11,Gloria Deo Academy,0,Seymour,3
 2025-09-11,Buffalo,3,Skyline,2
-2025-09-11,Clinton,1,Savannah,3
-2025-09-11,Maysville,0,St. James,3
-2025-09-11,Hayti,3,Sweet Springs,2
+2025-09-11,Clinton,1,Smith-Cotton,3
+2025-09-11,Maysville,0,South Holt,3
+2025-09-11,Hayti,3,Southland,2
 2025-09-11,Pierce City,3,Southwest (Washburn),0
 2025-09-11,Orchard Farm,3,St. Charles West,0
 2025-09-11,Lee's Summit West,3,Staley,0
-2025-09-11,Sarcoxie,1,Willard,2
-2025-09-11,Willow Springs,3,Wright City,0
+2025-09-11,Russellville,1,Stover,2
+2025-09-11,Willow Springs,3,Summersville,0
+2025-09-11,Rock Port,3,Tarkio with Fairfax,0
 2025-09-11,Sacred Heart,2,Tipton,3
 2025-09-11,Carrollton,3,Trenton,1
 2025-09-11,Francis Howell,3,Troy Buchanan,1
+2025-09-11,North Nodaway,3,Union Star with King City,0
 2025-09-11,Grandview,2,University Academy Charter,3
 2025-09-11,Jefferson (Festus),0,Valle Catholic,3
-2025-09-11,Lincoln College Prep,3,Versailles,0
+2025-09-11,Lincoln College Prep,3,Van Horn,0
+2025-09-11,Confluence Prep Academy Charter with Grand Center Arts Charter,3,Vashon,1
 2025-09-11,Bowling Green,1,Veritas Christian Academy,3
 2025-09-11,Osage,3,Versailles,1
 2025-09-11,Cuba,3,Viburnum,0
 2025-09-11,Knob Noster,3,Warsaw,1
 2025-09-11,Republic,3,Waynesville,1
 2025-09-11,Oakville,3,Webster Groves,0
-2025-09-11,Winona,3,West Plains,0
+2025-09-11,Strafford,3,West Plains,0
 2025-09-11,Lawson,3,West Platte,0
 2025-09-11,John Burroughs,2,Westminster Christian Academy,3
 2025-09-11,Crane,3,Wheaton,1
@@ -1356,7 +1392,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-12,Winona,2,Advance,0
 2025-09-12,Hazelwood West,1,Advance,1
 2025-09-12,Central (Park Hills),0,Advance,2
-2025-09-12,Sweet Springs,0,Bell City,2
+2025-09-12,Southland,0,Bell City,2
 2025-09-12,Holcomb,0,Bell City,2
 2025-09-12,Clearwater,0,Bernie,2
 2025-09-12,North Pemiscot,1,Bernie,1
@@ -1383,7 +1419,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-12,St. Paul Lutheran (Farmington),2,Clearwater,0
 2025-09-12,Hancock,1,Crossroads College Preparatory,3
 2025-09-12,Bunker,0,Crystal City,2
-2025-09-12,St. Clair,0,Crystal City,2
+2025-09-12,Twin Rivers,0,Crystal City,2
 2025-09-12,Valle Catholic,1,Dexter,1
 2025-09-12,Woodland,1,Dexter,1
 2025-09-12,Gideon,2,Doniphan,0
@@ -1426,7 +1462,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-12,Licking,1,Malden,1
 2025-09-12,West County,1,Malden,1
 2025-09-12,Lift for Life Academy Charter,0,MICDS,3
-2025-09-12,Seneca,2,New Haven,0
+2025-09-12,KIPP St. Louis Sr.,0,Miller Career Academy with Sumner,3
+2025-09-12,Scott City,2,New Haven,0
 2025-09-12,Chadwick,3,Niangua,0
 2025-09-12,St. Paul Lutheran (Farmington),0,North Pemiscot,2
 2025-09-12,St. Vincent,0,Notre Dame (Cape Girardeau),2
@@ -1445,14 +1482,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-12,Villa Duchesne,1,Puxico,1
 2025-09-12,Marquand-Zion,0,Richland (Essex),3
 2025-09-12,St. Dominic,2,Rockwood Summit,0
-2025-09-12,Ellington,2,Seneca,0
+2025-09-12,Ellington,2,Scott City,0
 2025-09-12,Puxico,2,Senath-Hornersville,0
 2025-09-12,Villa Duchesne,2,Senath-Hornersville,0
 2025-09-12,Miami (Amoret),1,Sheldon,3
 2025-09-12,Saxony Lutheran,1,Sikeston,1
-2025-09-12,Sweet Springs,0,South Iron,2
-2025-09-12,Warrenton,0,Webb City,3
-2025-09-12,Clarkton,0,St. Clair,2
+2025-09-12,Southland,0,South Iron,2
+2025-09-12,Warrenton,0,Sullivan,3
+2025-09-12,Clarkton,0,Twin Rivers,2
 2025-09-12,Parkway North,3,University City,0
 2025-09-12,Bayless,3,Valley Park,1
 2025-09-12,Zalma,0,West County,2
@@ -1466,12 +1503,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,St. Charles,2,Affton,0
 2025-09-13,Ladue Horton Watkins,2,Affton,0
 2025-09-13,Pattonville,2,Affton,1
+2025-09-13,Hume,0,Appleton City with Montrose,2
+2025-09-13,Drexel,2,Appleton City with Montrose,1
+2025-09-13,Miami (Amoret),0,Appleton City with Montrose,2
+2025-09-13,Northeast Vernon County,0,Appleton City with Montrose,2
+2025-09-13,Kingsville,0,Appleton City with Montrose,2
 2025-09-13,Portageville,2,Arcadia Valley,1
 2025-09-13,Clarkton,0,Arcadia Valley,2
 2025-09-13,Hollister,2,Ava,0
 2025-09-13,Buffalo,2,Ava,0
 2025-09-13,Parkview,1,Ava,1
-2025-09-13,Union,1,Ava,2
+2025-09-13,Sparta,1,Ava,2
 2025-09-13,Miami (Amoret),1,Ballard,2
 2025-09-13,Rich Hill,0,Ballard,2
 2025-09-13,Drexel,2,Ballard,0
@@ -1494,7 +1536,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,New Haven,0,Bismarck,2
 2025-09-13,Central (New Madrid County),0,Bismarck,2
 2025-09-13,Greenville,0,Bismarck,2
-2025-09-13,Wright City,0,Blair Oaks,2
+2025-09-13,Summersville,0,Blair Oaks,2
 2025-09-13,Mountain Grove,0,Blair Oaks,2
 2025-09-13,Viburnum,0,Bloomfield,2
 2025-09-13,Oran,2,Bloomfield,1
@@ -1504,7 +1546,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Kickapoo,2,Blue Springs South,0
 2025-09-13,Rockwood Summit,2,Blue Springs South,1
 2025-09-13,Oakville,1,Blue Springs South,2
-2025-09-13,Union,0,Bolivar,2
+2025-09-13,Sparta,0,Bolivar,2
 2025-09-13,Fulton,2,Bowling Green,0
 2025-09-13,New Bloomfield,1,Bowling Green,1
 2025-09-13,Fatima,2,Bowling Green,0
@@ -1519,7 +1561,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Spokane,2,Buffalo,1
 2025-09-13,Hollister,1,Buffalo,1
 2025-09-13,Parkview,0,Buffalo,2
-2025-09-13,Seneca,1,Bunker,2
+2025-09-13,Scott City,1,Bunker,2
 2025-09-13,Dexter,2,Cabool,0
 2025-09-13,Notre Dame (Cape Girardeau),2,Cabool,0
 2025-09-13,Kennett,0,Cabool,2
@@ -1544,7 +1586,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,South Harrison,0,Carrollton,2
 2025-09-13,Excelsior Springs,2,Carrollton,0
 2025-09-13,Paseo Academy,0,Center,2
-2025-09-13,Versailles,0,Center,2
+2025-09-13,Van Horn,0,Center,2
 2025-09-13,Cristo Rey,0,Center,2
 2025-09-13,Barstow,1,Center,2
 2025-09-13,University Academy Charter,0,Center,2
@@ -1582,7 +1624,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Clarkton,0,Crystal City,2
 2025-09-13,Hazelwood West,0,Crystal City,2
 2025-09-13,Bernie,2,Crystal City,0
-2025-09-13,Webb City,0,DeSoto,2
+2025-09-13,Sullivan,0,DeSoto,2
 2025-09-13,Ft. Zumwalt North,1,DeSoto,1
 2025-09-13,Farmington,2,DeSoto,0
 2025-09-13,Potosi,2,DeSoto,0
@@ -1594,30 +1636,30 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Hume,0,Drexel,2
 2025-09-13,Rich Hill,0,Drexel,2
 2025-09-13,Kingsville,0,Drexel,2
-2025-09-13,Seneca,2,East Prairie,0
+2025-09-13,Scott City,2,East Prairie,0
 2025-09-13,Malden,2,East Prairie,0
 2025-09-13,Parkway South,2,East Prairie,0
-2025-09-13,St. Clair,0,East Prairie,2
+2025-09-13,Twin Rivers,0,East Prairie,2
 2025-09-13,Portageville,2,Eminence,0
 2025-09-13,Meadow Heights,2,Eminence,1
 2025-09-13,West County,0,Eminence,2
 2025-09-13,Bishop LeBlond,2,Excelsior Springs,0
 2025-09-13,St. Joseph Christian,1,Excelsior Springs,1
-2025-09-13,Webb City,1,Farmington,1
+2025-09-13,Sullivan,1,Farmington,1
 2025-09-13,Jefferson (Festus),0,Farmington,2
 2025-09-13,Potosi,2,Farmington,1
 2025-09-13,Ft. Zumwalt North,0,Farmington,2
 2025-09-13,California,0,Fatima,2
 2025-09-13,New Bloomfield,0,Fatima,2
 2025-09-13,Jefferson (Festus),0,Festus,2
-2025-09-13,Webb City,0,Festus,2
+2025-09-13,Sullivan,0,Festus,2
 2025-09-13,North County,0,Festus,2
 2025-09-13,Potosi,0,Festus,2
 2025-09-13,Ft. Zumwalt North,1,Festus,2
 2025-09-13,Skyline,2,Forsyth,0
 2025-09-13,Bolivar,1,Forsyth,1
 2025-09-13,Willow Springs,2,Forsyth,1
-2025-09-13,Union,1,Forsyth,1
+2025-09-13,Sparta,1,Forsyth,1
 2025-09-13,Ozark,2,Francis Howell,0
 2025-09-13,Rock Bridge,2,Francis Howell,0
 2025-09-13,Jefferson City,2,Francis Howell Central,0
@@ -1629,7 +1671,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Parkway North,0,Francis Howell North,2
 2025-09-13,John Burroughs,2,Francis Howell North,0
 2025-09-13,Collegiate School of Med-Bio Science,0,Ft. Zumwalt East,2
-2025-09-13,Webb City,0,Ft. Zumwalt North,2
+2025-09-13,Sullivan,0,Ft. Zumwalt North,2
 2025-09-13,North County,0,Ft. Zumwalt North,2
 2025-09-13,Winfield,0,Ft. Zumwalt West,2
 2025-09-13,Troy Buchanan,0,Ft. Zumwalt West,2
@@ -1669,11 +1711,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Winnetonka,2,Hogan Prep Academy Charter,0
 2025-09-13,Barstow,2,Hogan Prep Academy Charter,0
 2025-09-13,Cristo Rey,3,Hogan Prep Academy Charter,0
-2025-09-13,Sweet Springs,0,Holcomb,2
+2025-09-13,Southland,0,Holcomb,2
 2025-09-13,Oran,2,Holcomb,1
 2025-09-13,St. Paul Lutheran (Farmington),0,Holcomb,2
 2025-09-13,Northland Christian,2,Holden,0
-2025-09-13,Willard,2,Holden,0
+2025-09-13,Stover,2,Holden,0
 2025-09-13,Wellington-Napoleon,1,Holden,1
 2025-09-13,Lexington,0,Holden,2
 2025-09-13,Bolivar,0,Hollister,2
@@ -1711,7 +1753,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,St. Charles,0,Ladue Horton Watkins,2
 2025-09-13,Lutheran St. Charles,0,Ladue Horton Watkins,2
 2025-09-13,Webster Groves,2,Ladue Horton Watkins,0
-2025-09-13,Willard,2,Lafayette (St. Joseph),1
+2025-09-13,Stover,2,Lafayette (St. Joseph),1
 2025-09-13,Lexington,0,Lafayette (St. Joseph),2
 2025-09-13,Faith Christian Academy,0,Lafayette (St. Joseph),2
 2025-09-13,Trenton,0,Lafayette (St. Joseph),2
@@ -1721,7 +1763,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Sweet Springs,0,Lafayette County,2
 2025-09-13,Cameron,0,Lafayette County,2
 2025-09-13,Northwest (Hughesville),1,Lafayette County,1
-2025-09-13,Savannah,1,Lafayette County,2
+2025-09-13,Smith-Cotton,1,Lafayette County,2
 2025-09-13,Warrensburg,0,Lafayette County,2
 2025-09-13,Branson,2,Lebanon,0
 2025-09-13,Incarnate Word Academy,0,Lee's Summit North,2
@@ -1733,11 +1775,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Notre Dame (Cape Girardeau),1,Leopold,2
 2025-09-13,Zalma,0,Lesterville,2
 2025-09-13,North Pemiscot,2,Lesterville,0
-2025-09-13,Sweet Springs,0,Lesterville,2
+2025-09-13,Southland,0,Lesterville,2
 2025-09-13,Trenton,2,Lexington,0
 2025-09-13,Faith Christian Academy,2,Lexington,0
 2025-09-13,New Covenant Academy,2,Liberty (Mountain View),0
-2025-09-13,Wright City,0,Liberty (Mountain View),2
+2025-09-13,Summersville,0,Liberty (Mountain View),2
 2025-09-13,West County,0,Licking,2
 2025-09-13,Oak Ridge,2,Licking,0
 2025-09-13,Whitfield,2,Lutheran North,0
@@ -1758,11 +1800,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,West Plains,2,Marshfield,1
 2025-09-13,Blair Oaks,0,Marshfield,2
 2025-09-13,Portageville,0,Meadow Heights,2
-2025-09-13,Sweet Springs,0,Meadow Heights,2
+2025-09-13,Southland,0,Meadow Heights,2
 2025-09-13,Winfield,2,Metro,0
 2025-09-13,Pacific,2,Metro,0
 2025-09-13,Northeast Vernon County,2,Miami (Amoret),0
-2025-09-13,Wright City,0,Mountain Grove,2
+2025-09-13,Summersville,0,Mountain Grove,2
 2025-09-13,Ellington,1,New Haven,1
 2025-09-13,St. Pius X (Festus),0,Nixa,2
 2025-09-13,California,1,North Callaway,1
@@ -1782,13 +1824,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Raymore-Peculiar,2,Odessa,0
 2025-09-13,Risco,2,Oran,0
 2025-09-13,Campbell,0,Owensville,2
-2025-09-13,Seneca,0,Owensville,2
+2025-09-13,Scott City,0,Owensville,2
 2025-09-13,Sikeston,1,Owensville,2
 2025-09-13,Villa Duchesne,0,Owensville,2
 2025-09-13,Parkway South,0,Owensville,2
 2025-09-13,Rock Bridge,0,Ozark,2
 2025-09-13,Winfield,2,Pacific,0
-2025-09-13,Union,2,Parkview,1
+2025-09-13,Sparta,2,Parkview,1
 2025-09-13,Webster Groves,2,Parkway North,0
 2025-09-13,Pattonville,2,Parkway North,0
 2025-09-13,St. Charles,0,Parkway North,2
@@ -1796,7 +1838,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Oak Ridge,1,Parkway South,1
 2025-09-13,Bunker,0,Parkway South,2
 2025-09-13,Cristo Rey,1,Paseo Academy,1
-2025-09-13,Versailles,2,Paseo Academy,0
+2025-09-13,Van Horn,2,Paseo Academy,0
 2025-09-13,Ruskin,2,Paseo Academy,0
 2025-09-13,Webster Groves,2,Pattonville,0
 2025-09-13,Winona,2,Perryville,0
@@ -1819,7 +1861,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,St. Pius X (Kansas City),0,Raymore-Peculiar,2
 2025-09-13,University Academy Charter,2,Raytown South,0
 2025-09-13,Ruskin,0,Raytown South,2
-2025-09-13,West Plains,0,Raytown South,2
+2025-09-13,Sumner,0,Raytown South,2
 2025-09-13,Lutheran St. Charles,2,Republic,0
 2025-09-13,Sweet Springs,2,Richmond,0
 2025-09-13,Versailles,2,Richmond,0
@@ -1827,7 +1869,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Republic,0,Rockwood Summit,2
 2025-09-13,Blair Oaks,2,Rolla,0
 2025-09-13,Mountain Grove,1,Rolla,1
-2025-09-13,Wright City,0,Rolla,2
+2025-09-13,Summersville,0,Rolla,2
 2025-09-13,Liberty (Mountain View),2,Rolla,0
 2025-09-13,Winnetonka,2,Ruskin,0
 2025-09-13,University Academy Charter,2,Ruskin,0
@@ -1844,9 +1886,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Bunker,0,Sikeston,2
 2025-09-13,Spokane,2,Skyline,0
 2025-09-13,Willow Springs,1,Skyline,1
-2025-09-13,Versailles,1,Savannah,1
-2025-09-13,Richmond,0,Savannah,2
-2025-09-13,Warrensburg,0,Savannah,2
+2025-09-13,Versailles,1,Smith-Cotton,1
+2025-09-13,Richmond,0,Smith-Cotton,2
+2025-09-13,Warrensburg,0,Smith-Cotton,2
 2025-09-13,St. Paul Lutheran (Concordia),2,South Harrison,0
 2025-09-13,California,1,Southern Boone,1
 2025-09-13,North Callaway,0,Southern Boone,2
@@ -1861,22 +1903,22 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-13,Collegiate School of Med-Bio Science,0,St. Charles West,2
 2025-09-13,Battle,2,St. Clair,0
 2025-09-13,Rock Bridge,2,St. Dominic,0
-2025-09-13,Washington,0,St. Joseph's Academy,3
+2025-09-13,Washington,0,St. Francis Borgia,3
 2025-09-13,Villa Duchesne,2,St. Paul Lutheran (Concordia),0
 2025-09-13,St. Michael the Archangel,0,St. Pius X (Festus),2
 2025-09-13,Fort Osage,0,St. Pius X (Kansas City),2
-2025-09-13,Northland Christian,1,Willard,1
-2025-09-13,Wellington-Napoleon,0,Willard,2
-2025-09-13,Winnetonka,1,West Plains,1
+2025-09-13,Northland Christian,1,Stover,1
+2025-09-13,Wellington-Napoleon,0,Stover,2
+2025-09-13,Winnetonka,1,Sumner,1
 2025-09-13,Versailles,2,Sweet Springs,0
 2025-09-13,Wellington-Napoleon,2,Trenton,0
 2025-09-13,Faith Christian Academy,2,Trenton,0
 2025-09-13,Ft. Zumwalt East,0,Troy Buchanan,2
 2025-09-13,Collegiate School of Med-Bio Science,1,Troy Buchanan,1
 2025-09-13,Winfield,0,Troy Buchanan,2
-2025-09-13,Bunker,1,St. Clair,1
-2025-09-13,Saxony Lutheran,0,St. Clair,2
-2025-09-13,Cristo Rey,0,Versailles,2
+2025-09-13,Bunker,1,Twin Rivers,1
+2025-09-13,Saxony Lutheran,0,Twin Rivers,2
+2025-09-13,Cristo Rey,0,Van Horn,2
 2025-09-13,St. Paul Lutheran (Farmington),0,Villa Duchesne,2
 2025-09-13,Versailles,0,Warrensburg,2
 2025-09-13,Northwest (Hughesville),1,Warrensburg,2
@@ -1951,10 +1993,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-15,Hannibal,3,Marshall,0
 2025-09-15,Golden City,0,McAuley Catholic,3
 2025-09-15,McCluer,3,McCluer North,2
+2025-09-15,Gateway with Soldan International Studies,0,McKinley Classical Leadership,3
 2025-09-15,Northwest (Cedar Hill),3,Mehlville,0
 2025-09-15,Father Tolton,3,Mexico,0
 2025-09-15,Mound City,1,Mid-Buchanan,3
 2025-09-15,Monett,0,Miller,3
+2025-09-15,Metro,3,Miller Career Academy with Sumner,0
 2025-09-15,Wright City,3,Montgomery County,0
 2025-09-15,Winnetonka,0,North Kansas City,3
 2025-09-15,Troy Buchanan,1,North Point,3
@@ -1971,30 +2015,32 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-15,Fredericktown,2,Perryville,3
 2025-09-15,Sweet Springs,3,Prairie Home,1
 2025-09-15,Bloomfield,1,Puxico,3
-2025-09-15,St. Charles,3,Raytown South,0
+2025-09-15,Truman,3,Raytown South,0
 2025-09-15,Logan-Rogersville,3,Reeds Spring,0
 2025-09-15,Cuba,0,Salem,3
-2025-09-15,Kennett,3,Seneca,0
+2025-09-15,Kennett,3,Scott City,0
 2025-09-15,Cooter,0,Senath-Hornersville,3
 2025-09-15,Campbell,2,Sikeston,3
-2025-09-15,Jefferson City,3,Savannah,1
-2025-09-15,Excelsior Springs,0,Sparta,3
-2025-09-15,Kelly,0,Summersville,3
+2025-09-15,Jefferson City,3,Smith-Cotton,1
+2025-09-15,Excelsior Springs,0,Smithville,3
+2025-09-15,Kelly,0,South Pemiscot,3
 2025-09-15,Crossroads Prep Charter,1,Southeast,3
-2025-09-15,Pleasant Hope,3,Union,0
+2025-09-15,Pleasant Hope,3,Sparta,0
 2025-09-15,Hazelwood West,0,St. Charles West,3
 2025-09-15,Washington,3,St. Clair,2
-2025-09-15,Pacific,3,St. Joseph's Academy,0
+2025-09-15,Pacific,3,St. Francis Borgia,0
 2025-09-15,Lincoln,0,St. Paul Lutheran (Concordia),3
 2025-09-15,Valle Catholic,3,Ste. Genevieve,2
 2025-09-15,El Dorado Springs,3,Stockton,0
-2025-09-15,Aurora,0,Winona,3
-2025-09-15,Rolla,0,Webb City,3
+2025-09-15,Aurora,0,Strafford,3
+2025-09-15,Rolla,0,Sullivan,3
 2025-09-15,Lockwood,3,Thomas Jefferson Independent Day,0
-2025-09-15,Clarkton,1,St. Clair,3
+2025-09-15,Clarkton,1,Twin Rivers,3
 2025-09-15,Potosi,3,Union,0
+2025-09-15,Maysville,3,Union Star with King City,0
 2025-09-15,STEAM Academy,3,University City,0
 2025-09-15,Nerinx Hall,2,Ursuline Academy,3
+2025-09-15,Roosevelt,0,Vashon,3
 2025-09-15,Blue Eye,3,Verona,1
 2025-09-15,Sherwood,3,Versailles,2
 2025-09-15,Knob Noster,2,Warrensburg,3
@@ -2005,6 +2051,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-15,Licking,0,Willow Springs,3
 2025-09-15,Clearwater,0,Woodland,3
 2025-09-16,Harrisonville,0,Adrian,3
+2025-09-16,Clinton,3,Appleton City with Montrose,1
 2025-09-16,Fredericktown,0,Arcadia Valley,3
 2025-09-16,Butler,3,Archie,0
 2025-09-16,New Covenant Academy,3,Ava,0
@@ -2022,7 +2069,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,West Platte,3,Cameron,0
 2025-09-16,Chillicothe,3,Carrollton,0
 2025-09-16,Ozark,3,Carthage,0
-2025-09-16,Sweet Springs,0,Caruthersville,3
+2025-09-16,Southland,0,Caruthersville,3
 2025-09-16,Paseo Academy,3,Central (Kansas City),0
 2025-09-16,Oak Park,3,Central (St. Joseph),1
 2025-09-16,Central (New Madrid County),3,Charleston,0
@@ -2040,7 +2087,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Lamar,3,East Newton,0
 2025-09-16,Senath-Hornersville,2,East Prairie,3
 2025-09-16,Blair Oaks,3,Eldon,1
-2025-09-16,Wright City,0,Ellington,3
+2025-09-16,Summersville,0,Ellington,3
 2025-09-16,Miller,3,Fair Grove,0
 2025-09-16,Seckman,1,Farmington,3
 2025-09-16,Eugene,0,Fatima,3
@@ -2055,7 +2102,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Fort Osage,1,Grain Valley,3
 2025-09-16,Winnetonka,3,Grandview,0
 2025-09-16,Gloria Deo Academy,0,Greenwood,3
-2025-09-16,Sarcoxie,0,Hallsville,3
+2025-09-16,Russellville,0,Hallsville,3
 2025-09-16,Valley Park,0,Hancock,3
 2025-09-16,Hickman,1,Hannibal,3
 2025-09-16,Parkway North,3,Hazelwood Central,0
@@ -2069,7 +2116,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Hazelwood East,3,Jennings,0
 2025-09-16,Villa Duchesne,1,John Burroughs,3
 2025-09-16,Kickapoo,3,Joplin,0
-2025-09-16,Seneca,3,Kelly,0
+2025-09-16,Scott City,3,Kelly,0
 2025-09-16,Dexter,0,Kennett,4
 2025-09-16,Fulton,2,Kirksville,3
 2025-09-16,Couch,3,Koshkonong,0
@@ -2087,7 +2134,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Niangua,2,Mansfield,3
 2025-09-16,Verona,0,Marionville,3
 2025-09-16,Rockwood Summit,0,Marquette,3
-2025-09-16,Winona,3,Marshfield,1
+2025-09-16,Strafford,3,Marshfield,1
 2025-09-16,Excelsior Springs,0,Maryville,3
 2025-09-16,Exeter,3,McAuley Catholic,0
 2025-09-16,Lutheran North,3,McCluer,1
@@ -2121,7 +2168,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Hayti,0,Risco,3
 2025-09-16,Affton,3,Riverview Gardens,0
 2025-09-16,Hermann,1,Rock Bridge,3
-2025-09-16,McKinley Classical Leadership,0,Springfield Catholic,3
+2025-09-16,McKinley Classical Leadership,0,Rosati-Kain,3
 2025-09-16,Belton,3,Ruskin,0
 2025-09-16,Green Ridge,0,Sacred Heart,3
 2025-09-16,Potosi,3,Salem,0
@@ -2129,36 +2176,39 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Woodland,3,Saxony Lutheran,0
 2025-09-16,Chadwick,0,School of the Ozarks,3
 2025-09-16,Cassville,3,Seneca,2
-2025-09-16,Dora,3,Smithville,2
+2025-09-16,Dora,3,Seymour,2
 2025-09-16,Everton,3,Sheldon,0
 2025-09-16,Crest Ridge,1,Sherwood,3
 2025-09-16,Osceola,0,Skyline,3
-2025-09-16,Warrensburg,3,Savannah,1
+2025-09-16,Warrensburg,3,Smith-Cotton,1
 2025-09-16,Otterville,0,Smithton,3
+2025-09-16,Union Star with King City,0,South Holt,3
 2025-09-16,Kingston,1,South Iron,3
-2025-09-16,Portageville,3,Summersville,0
-2025-09-16,Galena,3,Union,2
+2025-09-16,Portageville,3,South Pemiscot,0
+2025-09-16,Galena,3,Sparta,2
 2025-09-16,Diamond,3,Springfield Catholic,0
 2025-09-16,Orchard Farm,3,St. Charles,0
 2025-09-16,Holt,3,St. Charles West,0
 2025-09-16,Westminster Christian Academy,1,St. Dominic,3
+2025-09-16,Tarkio with Fairfax,0,St. Joseph Christian,3
 2025-09-16,Lafayette (St. Joseph),2,St. Paul Lutheran (Concordia),0
 2025-09-16,Park Hill,0,St. Teresa's Academy,3
 2025-09-16,Crystal City,0,St. Vincent,3
-2025-09-16,Viburnum,0,Warsaw,3
-2025-09-16,Lincoln,0,Willard,3
+2025-09-16,Viburnum,0,Steelville,3
+2025-09-16,Lincoln,0,Stover,3
 2025-09-16,Marshall,0,Tipton,3
 2025-09-16,South Harrison,3,Trenton,2
-2025-09-16,Raytown,3,St. Charles,2
-2025-09-16,Holcomb,3,St. Clair,0
+2025-09-16,Raytown,3,Truman,2
+2025-09-16,Holcomb,3,Twin Rivers,0
 2025-09-16,East Buchanan,3,University Academy Charter,0
 2025-09-16,St. Pius X (Festus),0,Ursuline Academy,3
-2025-09-16,Center,3,Versailles,0
+2025-09-16,Center,3,Van Horn,0
 2025-09-16,Incarnate Word Academy,3,Visitation Academy,0
 2025-09-16,Winfield,3,Warrenton,0
 2025-09-16,Central (Springfield),0,Webb City,3
 2025-09-16,Parkway West,3,Webster Groves,1
 2025-09-16,Kingsville,2,Wellington-Napoleon,3
+2025-09-16,Rock Port,3,West Nodaway with Nodaway-Holt,1
 2025-09-16,Poplar Bluff,0,West Plains,3
 2025-09-16,Northeast Vernon County,0,Wheaton,3
 2025-09-16,Waynesville,2,Willard,3
@@ -2167,6 +2217,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-16,Eminence,0,Winona,3
 2025-09-16,Centralia,3,Wright City,1
 2025-09-16,Oak Ridge,3,Zalma,0
+2025-09-17,Lone Jack,3,Appleton City with Montrose,2
+2025-09-17,Ballard,0,Appleton City with Montrose,3
 2025-09-17,Ste. Genevieve,3,Arcadia Valley,0
 2025-09-17,St. Paul Lutheran (Farmington),3,Bayless,0
 2025-09-17,Bell City,3,Bloomfield,0
@@ -2176,6 +2228,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-17,MICDS,3,Duchesne,0
 2025-09-17,Hallsville,0,Eldon,3
 2025-09-17,St. Pius X (Festus),3,Farmington,0
+2025-09-17,Metro,3,Gateway with Soldan International Studies,0
 2025-09-17,STEAM Academy,2,Hazelwood East,3
 2025-09-17,Battle,0,Helias Catholic,3
 2025-09-17,North County,3,Herculaneum,0
@@ -2197,12 +2250,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-17,Lutheran St. Charles,3,Pattonville,0
 2025-09-17,KIPP KC Legacy,0,Plattsburg,3
 2025-09-17,West Plains,3,Rolla,1
-2025-09-17,Bernie,3,Seneca,1
-2025-09-17,Warsaw,3,St. James,0
+2025-09-17,Bernie,3,Scott City,1
+2025-09-17,Steelville,3,St. James,0
 2025-09-17,Eureka,3,St. Joseph's Academy,2
 2025-09-17,St. Michael the Archangel,3,St. Pius X (Kansas City),0
 2025-09-17,DeSoto,1,Union,3
-2025-09-17,Gateway Science Charter,3,Waynesville,0
+2025-09-17,Gateway Science Charter,3,Vashon,0
 2025-09-17,Visitation Academy,3,Veritas Christian Academy,1
 2025-09-17,Sweet Springs,0,Wellington-Napoleon,3
 2025-09-18,Parkway South,3,Affton,0
@@ -2231,13 +2284,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Otterville,0,Cole Camp,3
 2025-09-18,Chamois,0,Columbia Independent,3
 2025-09-18,Lone Jack,3,Concordia,0
+2025-09-18,Miller Career Academy with Sumner,3,Confluence Prep Academy Charter with Grand Center Arts Charter,1
 2025-09-18,Holcomb,3,Cooter,0
 2025-09-18,Doniphan,1,Couch,3
 2025-09-18,Orrick,0,Crest Ridge,3
 2025-09-18,Bourbon,0,Crystal City,3
 2025-09-18,Kingston,1,Cuba,3
 2025-09-18,Belle,3,Dixon,0
-2025-09-18,Springfield Catholic,0,Duchesne,3
+2025-09-18,Rosati-Kain,0,Duchesne,3
 2025-09-18,Monett,3,East Newton,0
 2025-09-18,Bell City,3,East Prairie,0
 2025-09-18,Osage,3,Eugene,0
@@ -2252,10 +2306,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,West County,0,Fredericktown,3
 2025-09-18,Timberland,3,Ft. Zumwalt South,0
 2025-09-18,Exeter,1,Galena,3
+2025-09-18,Collegiate School of Med-Bio Science,3,Gateway with Soldan International Studies,0
 2025-09-18,Purdy,3,Golden City,0
 2025-09-18,Ruskin,0,Grain Valley,3
 2025-09-18,Northwest (Hughesville),3,Green Ridge,0
-2025-09-18,Smithville,3,Greenwood,1
+2025-09-18,Seymour,3,Greenwood,1
 2025-09-18,Boonville,3,Hallsville,1
 2025-09-18,Mexico,0,Hannibal,3
 2025-09-18,Campbell,3,Hayti,0
@@ -2269,7 +2324,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Capital City,0,Jefferson City,3
 2025-09-18,Neosho,0,Kickapoo,3
 2025-09-18,Lafayette County,3,Knob Noster,1
-2025-09-18,Willard,3,La Monte,0
+2025-09-18,Stover,3,La Monte,0
 2025-09-18,Maryville,3,Lafayette (St. Joseph),0
 2025-09-18,Mid-Buchanan,3,Lathrop,0
 2025-09-18,East Buchanan,0,Lawson,3
@@ -2277,7 +2332,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Lee's Summit West,3,Lee's Summit,0
 2025-09-18,Liberty North,2,Lee's Summit North,3
 2025-09-18,Advance,2,Leopold,3
-2025-09-18,Wright City,3,Lesterville,0
+2025-09-18,Summersville,3,Lesterville,0
 2025-09-18,McAuley Catholic,0,Liberal,3
 2025-09-18,Central (St. Joseph),0,Liberty,3
 2025-09-18,Winona,3,Liberty (Mountain View),0
@@ -2294,7 +2349,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Oakville,3,Mehlville,0
 2025-09-18,Parkway West,3,MICDS,1
 2025-09-18,Lakeland,0,Midway,3
-2025-09-18,Winona,3,Mountain Grove,0
+2025-09-18,Strafford,3,Mountain Grove,0
 2025-09-18,Mt. Vernon,2,Nevada,3
 2025-09-18,Union,3,New Haven,0
 2025-09-18,Marionville,0,New Heights Christian,3
@@ -2328,25 +2383,27 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Wellington-Napoleon,1,Richmond,3
 2025-09-18,Clarkton,1,Risco,3
 2025-09-18,Riverview Gardens,0,Ritenour,3
-2025-09-18,Savannah,0,Rock Bridge,3
+2025-09-18,Smith-Cotton,0,Rock Bridge,3
 2025-09-18,North Nodaway,0,Rock Port,3
 2025-09-18,Kirkwood,1,Rockwood Summit,3
-2025-09-18,Versailles,2,Sarcoxie,3
+2025-09-18,Versailles,2,Russellville,3
 2025-09-18,Smithton,0,Sacred Heart,3
 2025-09-18,Ava,3,Salem,2
 2025-09-18,Miller,3,Sarcoxie,0
 2025-09-18,Fordland,3,School of the Ozarks,2
 2025-09-18,Greenfield,3,Sheldon,0
+2025-09-18,Appleton City with Montrose,0,Sherwood,3
 2025-09-18,Poplar Bluff,3,Sikeston,2
+2025-09-18,Tarkio with Fairfax,2,South Holt,3
 2025-09-18,Greenville,3,South Iron,2
-2025-09-18,Caruthersville,0,Summersville,3
+2025-09-18,Caruthersville,0,South Pemiscot,3
 2025-09-18,Central (Kansas City),0,Southeast,3
 2025-09-18,Hickman,3,Southern Boone,2
-2025-09-18,Delta (Deering),3,Sweet Springs,0
+2025-09-18,Delta (Deering),3,Southland,0
 2025-09-18,Everton,3,Southwest (Washburn),0
 2025-09-18,Clever,3,Spokane,2
 2025-09-18,St. Charles,1,St. Charles West,3
-2025-09-18,St. Dominic,3,St. Joseph's Academy,2
+2025-09-18,St. Dominic,3,St. Francis Borgia,2
 2025-09-18,Nerinx Hall,0,St. Joseph's Academy,3
 2025-09-18,Oak Grove,3,St. Paul Lutheran (Concordia),0
 2025-09-18,Potosi,0,St. Pius X (Festus),3
@@ -2354,14 +2411,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Hillsboro,3,Ste. Genevieve,1
 2025-09-18,McCluer North,0,STEAM Academy,3
 2025-09-18,Diamond,3,Stockton,0
-2025-09-18,St. Clair,1,Webb City,3
+2025-09-18,St. Clair,1,Sullivan,3
 2025-09-18,Lincoln College Prep,3,Summit Christian Academy,1
 2025-09-18,Cabool,3,Thayer,0
 2025-09-18,Kirksville,3,Trenton,0
-2025-09-18,Malden,3,St. Clair,0
+2025-09-18,Malden,3,Twin Rivers,0
+2025-09-18,West Nodaway with Nodaway-Holt,3,Union Star with King City,0
 2025-09-18,Saxony Lutheran,1,Valle Catholic,3
 2025-09-18,Herculaneum,3,Valley Park,0
-2025-09-18,St. Michael the Archangel,3,Versailles,0
+2025-09-18,St. Michael the Archangel,3,Van Horn,0
 2025-09-18,Gloria Deo Academy,0,Verona,3
 2025-09-18,Clinton,3,Warsaw,1
 2025-09-18,Ft. Zumwalt North,3,Washington,2
@@ -2369,10 +2427,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-18,Ladue Horton Watkins,0,Webster Groves,3
 2025-09-18,North Platte,0,West Platte,3
 2025-09-18,Thomas Jefferson Independent Day,3,Wheaton,0
-2025-09-18,St. Charles,1,William Chrisman,3
+2025-09-18,Truman,1,William Chrisman,3
 2025-09-18,Holt,1,Winfield,3
-2025-09-18,Sparta,3,Winnetonka,0
+2025-09-18,Smithville,3,Winnetonka,0
 2025-09-18,Zalma,0,Woodland,3
+2025-09-19,Crossroads Prep Charter,3,Academie Lafayette with DeLaSalle Charter,2
 2025-09-19,Hancock,0,Bayless,3
 2025-09-19,Clarkton,0,Bernie,3
 2025-09-19,Winona,3,Blair Oaks,1
@@ -2383,7 +2442,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-19,Willard,2,Camdenton,0
 2025-09-19,Galena,3,Chadwick,1
 2025-09-19,Greenwood,0,Crane,3
-2025-09-19,St. Clair,3,Delta (Deering),1
+2025-09-19,Twin Rivers,3,Delta (Deering),1
 2025-09-19,Kelly,0,East Prairie,3
 2025-09-19,New Covenant Academy,3,Hurley,0
 2025-09-19,El Dorado Springs,0,Logan-Rogersville,3
@@ -2396,11 +2455,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-19,Francis Howell,0,Parkway West,3
 2025-09-19,Cristo Rey,1,Raytown South,3
 2025-09-19,Risco,3,Senath-Hornersville,0
-2025-09-19,Holcomb,3,Summersville,0
-2025-09-19,Fordland,3,Union,0
+2025-09-19,Holcomb,3,South Pemiscot,0
+2025-09-19,Fordland,3,Sparta,0
 2025-09-19,Bismarck,3,St. Paul Lutheran (Farmington),0
 2025-09-19,Whitfield,0,Ursuline Academy,3
-2025-09-19,McKinley Classical Leadership,3,Waynesville,0
+2025-09-19,McKinley Classical Leadership,3,Vashon,0
 2025-09-19,Branson,1,Webb City,2
 2025-09-19,Branson,0,Willard,2
 2025-09-19,Advance,3,Woodland,0
@@ -2412,7 +2471,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,New Covenant Academy,3,Ash Grove,0
 2025-09-20,Bunker,1,Ava,1
 2025-09-20,Cabool,2,Ava,0
-2025-09-20,Smithville,0,Ava,2
+2025-09-20,Seymour,0,Ava,2
 2025-09-20,Niangua,0,Ava,2
 2025-09-20,Jefferson (Festus),2,Belle,0
 2025-09-20,Licking,2,Belle,0
@@ -2435,7 +2494,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Eugene,1,Bunceton,1
 2025-09-20,Windsor,2,Bunceton,0
 2025-09-20,Otterville,2,Bunceton,0
-2025-09-20,Smithville,0,Bunker,2
+2025-09-20,Seymour,0,Bunker,2
 2025-09-20,Niangua,0,Bunker,2
 2025-09-20,Couch,2,Bunker,0
 2025-09-20,Tipton,1,Butler,1
@@ -2444,7 +2503,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Kingsville,0,Butler,2
 2025-09-20,Bunker,0,Cabool,2
 2025-09-20,Niangua,0,Cabool,2
-2025-09-20,Smithville,0,Cabool,2
+2025-09-20,Seymour,0,Cabool,2
 2025-09-20,Couch,0,Cabool,2
 2025-09-20,Hollister,1,Cabool,2
 2025-09-20,Springfield Catholic,0,Camdenton,2
@@ -2455,16 +2514,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Gloria Deo Academy,0,Cassville,2
 2025-09-20,Stockton,0,Cassville,2
 2025-09-20,East (Kansas City),0,Center,2
+2025-09-20,Academie Lafayette with DeLaSalle Charter,0,Center,2
 2025-09-20,Grandview,0,Center,2
 2025-09-20,Paseo Academy,0,Center,2
 2025-09-20,Lincoln College Prep,2,Center,1
 2025-09-20,East (Kansas City),2,Central (Kansas City),1
 2025-09-20,Jefferson City,2,Central (Kansas City),0
 2025-09-20,Southeast,0,Central (Kansas City),2
-2025-09-20,Sparta,2,Central (St. Joseph),0
+2025-09-20,Smithville,2,Central (St. Joseph),0
 2025-09-20,Jefferson City,2,Central (St. Joseph),0
 2025-09-20,Kearney,2,Central (St. Joseph),0
-2025-09-20,St. Charles,0,Central (St. Joseph),2
+2025-09-20,Truman,0,Central (St. Joseph),2
 2025-09-20,St. Pius X (Kansas City),2,Central (St. Joseph),0
 2025-09-20,Valley,2,Clearwater,0
 2025-09-20,Tipton,1,Concordia,1
@@ -2476,6 +2536,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Valley,1,Doniphan,1
 2025-09-20,Clearwater,0,Doniphan,2
 2025-09-20,North Point,2,Duchesne,0
+2025-09-20,Academie Lafayette with DeLaSalle Charter,0,East (Kansas City),2
 2025-09-20,Pleasant Hill,1,East Buchanan,1
 2025-09-20,Lone Jack,1,East Buchanan,1
 2025-09-20,Kingsville,0,East Buchanan,2
@@ -2539,9 +2600,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Jefferson (Festus),2,Herculaneum,0
 2025-09-20,Licking,1,Herculaneum,1
 2025-09-20,Viburnum,0,Herculaneum,2
-2025-09-20,St. Charles,0,Hickman,2
+2025-09-20,Truman,0,Hickman,2
 2025-09-20,Winnetonka,0,Hickman,2
-2025-09-20,Sparta,2,Hickman,0
+2025-09-20,Smithville,2,Hickman,0
 2025-09-20,MICDS,0,Hillsboro,2
 2025-09-20,Butler,2,Holden,0
 2025-09-20,Tipton,2,Holden,0
@@ -2558,7 +2619,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Sheldon,2,Hurley,0
 2025-09-20,Greenwood,0,Jasper,2
 2025-09-20,Pembroke Hill,1,Jefferson City,1
-2025-09-20,Sparta,2,Jefferson City,0
+2025-09-20,Smithville,2,Jefferson City,0
 2025-09-20,Lee's Summit,0,Jefferson City,2
 2025-09-20,Kearney,2,Jefferson City,1
 2025-09-20,McCluer,2,Jennings,0
@@ -2611,12 +2672,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Plattsburg,1,Mid-Buchanan,2
 2025-09-20,Veritas Christian Academy,1,Montgomery County,1
 2025-09-20,Orchard Farm,2,Montgomery County,0
-2025-09-20,St. James,1,Mound City,1
+2025-09-20,South Holt,1,Mound City,1
 2025-09-20,North Platte,0,Mound City,2
 2025-09-20,Rock Port,2,Mound City,0
+2025-09-20,Tarkio with Fairfax,0,Mound City,2
 2025-09-20,Windsor,2,New Bloomfield,0
 2025-09-20,School of the Ozarks,1,New Heights Christian,1
-2025-09-20,Smithville,2,Niangua,0
+2025-09-20,Seymour,2,Niangua,0
 2025-09-20,Staley,0,Nixa,2
 2025-09-20,Rock Bridge,0,Nixa,2
 2025-09-20,KIPP St. Louis Sr.,2,Normandy Collaborative,0
@@ -2627,17 +2689,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Fort Osage,2,North Kansas City,0
 2025-09-20,St. Pius X (Kansas City),2,North Kansas City,0
 2025-09-20,Winnetonka,0,North Kansas City,2
-2025-09-20,St. James,2,North Platte,0
+2025-09-20,South Holt,2,North Platte,0
+2025-09-20,Union Star with King City,2,North Platte,0
 2025-09-20,Rock Port,2,North Platte,0
 2025-09-20,Grandview,2,Northeast (Kansas City),0
 2025-09-20,Ewing Marion Kauffman,2,Northeast (Kansas City),0
+2025-09-20,Academie Lafayette with DeLaSalle Charter,0,Northeast (Kansas City),2
 2025-09-20,East (Kansas City),2,Northeast (Kansas City),0
 2025-09-20,St. Charles,1,Northwest (Cedar Hill),1
 2025-09-20,Hannibal,2,Northwest (Cedar Hill),0
 2025-09-20,Pattonville,2,Northwest (Cedar Hill),0
 2025-09-20,Pembroke Hill,2,Oak Park,0
 2025-09-20,St. Pius X (Kansas City),2,Oak Park,0
-2025-09-20,Sparta,2,Oak Park,0
+2025-09-20,Smithville,2,Oak Park,0
 2025-09-20,Kearney,1,Oak Park,1
 2025-09-20,Veritas Christian Academy,0,Orchard Farm,2
 2025-09-20,Prairie Home,1,Otterville,1
@@ -2657,14 +2721,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Tipton,0,Pleasant Hill,2
 2025-09-20,Seckman,1,Poplar Bluff,1
 2025-09-20,Winfield,1,Poplar Bluff,1
-2025-09-20,Versailles,1,Raytown,1
+2025-09-20,Van Horn,1,Raytown,1
 2025-09-20,William Chrisman,0,Raytown,2
 2025-09-20,Warrensburg,1,Raytown,1
 2025-09-20,Waynesville,2,Reeds Spring,0
 2025-09-20,Willow Springs,2,Reeds Spring,0
 2025-09-20,Staley,2,Republic,0
 2025-09-20,Staley,2,Rock Bridge,0
-2025-09-20,St. James,1,Rock Port,1
+2025-09-20,South Holt,1,Rock Port,1
 2025-09-20,St. Joseph Christian,0,Rock Port,2
 2025-09-20,Thayer,0,Salem,2
 2025-09-20,Couch,1,Salem,1
@@ -2674,40 +2738,47 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-20,Bishop DuBourg,0,Seckman,2
 2025-09-20,Timberland,2,Seckman,1
 2025-09-20,Thomas Jefferson Independent Day,2,Sheldon,0
-2025-09-20,Fort Osage,0,Sparta,2
-2025-09-20,Webb City,2,Southern Boone,0
+2025-09-20,Fort Osage,0,Smithville,2
+2025-09-20,West Nodaway with Nodaway-Holt,2,South Holt,0
+2025-09-20,Sullivan,2,Southern Boone,0
 2025-09-20,Mountain Grove,2,Southern Boone,0
 2025-09-20,West Plains,2,Southern Boone,0
 2025-09-20,Springfield Catholic,1,St. Clair,2
-2025-09-20,Warsaw,2,St. James,0
+2025-09-20,Steelville,2,St. James,0
 2025-09-20,Bourbon,2,St. James,0
 2025-09-20,Cuba,2,St. James,0
 2025-09-20,Warrenton,2,St. James,0
 2025-09-20,Fort Osage,2,St. Pius X (Kansas City),0
 2025-09-20,Liberty North,1,St. Teresa's Academy,2
-2025-09-20,Cuba,1,Warsaw,1
-2025-09-20,Bourbon,0,Warsaw,2
-2025-09-20,Warrenton,1,Warsaw,1
-2025-09-20,Jefferson (Festus),2,Warsaw,0
+2025-09-20,Cuba,1,Steelville,1
+2025-09-20,Bourbon,0,Steelville,2
+2025-09-20,Warrenton,1,Steelville,1
+2025-09-20,Jefferson (Festus),2,Steelville,0
 2025-09-20,Gloria Deo Academy,0,Stockton,2
-2025-09-20,West Plains,2,Webb City,1
-2025-09-20,Mountain Grove,0,Webb City,2
+2025-09-20,West Plains,2,Sullivan,1
+2025-09-20,Mountain Grove,0,Sullivan,2
+2025-09-20,Union Star with King City,0,Tarkio with Fairfax,2
+2025-09-20,West Nodaway with Nodaway-Holt,2,Tarkio with Fairfax,0
+2025-09-20,St. Joseph Christian,2,Tarkio with Fairfax,0
 2025-09-20,Bishop DuBourg,0,Timberland,2
 2025-09-20,Mid-Buchanan,2,Trenton,0
 2025-09-20,Cameron,2,Trenton,0
 2025-09-20,Wellington-Napoleon,2,Trenton,1
-2025-09-20,Winnetonka,0,St. Charles,2
+2025-09-20,Winnetonka,0,Truman,2
 2025-09-20,North Point,2,Union,0
 2025-09-20,Wright City,1,Union,1
 2025-09-20,Duchesne,0,Union,2
 2025-09-20,Orchard Farm,0,Union,2
+2025-09-20,St. Joseph Christian,2,Union Star with King City,0
+2025-09-20,West Nodaway with Nodaway-Holt,2,Union Star with King City,0
 2025-09-20,Cardinal Ritter,1,University City,1
-2025-09-20,Warrensburg,2,Versailles,0
-2025-09-20,William Chrisman,2,Versailles,0
-2025-09-20,Barstow,2,Versailles,0
+2025-09-20,Warrensburg,2,Van Horn,0
+2025-09-20,William Chrisman,2,Van Horn,0
+2025-09-20,Barstow,2,Van Horn,0
 2025-09-20,Jefferson (Festus),2,Viburnum,0
 2025-09-20,Barstow,2,Warrensburg,0
 2025-09-20,Willow Springs,1,Waynesville,2
+2025-09-20,St. Joseph Christian,2,West Nodaway with Nodaway-Holt,0
 2025-09-20,Mountain Grove,0,West Plains,2
 2025-09-20,Greenwood,0,West Platte,2
 2025-09-20,McAuley Catholic,1,Wheaton,1
@@ -2720,12 +2791,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-22,Lathrop,0,Bishop LeBlond,3
 2025-09-22,Southwest (Washburn),0,Blue Eye,3
 2025-09-22,Lesterville,0,Bunker,3
+2025-09-22,Appleton City with Montrose,0,Butler,3
 2025-09-22,Kelly,0,Caruthersville,3
 2025-09-22,Maryville,2,Central (St. Joseph),3
 2025-09-22,Benton,0,Chillicothe,3
 2025-09-22,Calvary Lutheran,3,Christian Fellowship Sr.,0
 2025-09-22,El Dorado Springs,0,Clever,3
 2025-09-22,Versailles,3,Cole Camp,2
+2025-09-22,McKinley Classical Leadership,3,Confluence Prep Academy Charter with Grand Center Arts Charter,0
 2025-09-22,Crossroads Prep Charter,0,Cristo Rey,3
 2025-09-22,Linn,3,Cuba,0
 2025-09-22,North Pemiscot,3,Delta (Deering),0
@@ -2736,7 +2809,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-22,Boonville,1,Eldon,3
 2025-09-22,Francis Howell Central,0,Eureka,3
 2025-09-22,Lawson,3,Excelsior Springs,2
-2025-09-22,St. Joseph's Academy,3,Father Tolton,1
+2025-09-22,St. Francis Borgia,3,Father Tolton,1
 2025-09-22,Springfield Catholic,0,Fatima,3
 2025-09-22,Ava,1,Fordland,3
 2025-09-22,Crystal City,2,Fredericktown,3
@@ -2766,14 +2839,16 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-22,Couch,3,Mansfield,0
 2025-09-22,Notre Dame (St. Louis),3,Maplewood-Richmond Hts.,0
 2025-09-22,Crane,3,Marionville,2
-2025-09-22,Savannah,3,Marshall,0
+2025-09-22,Smith-Cotton,3,Marshall,0
 2025-09-22,Mountain Grove,0,Marshfield,3
+2025-09-22,Tarkio with Fairfax,3,Maysville,0
 2025-09-22,Sarcoxie,3,McAuley Catholic,0
 2025-09-22,Hazelwood East,3,McCluer,0
 2025-09-22,Fox,0,Mehlville,3
 2025-09-22,Fulton,3,Mexico,0
 2025-09-22,Jasper,3,Midway,0
 2025-09-22,Lamar,1,Miller,3
+2025-09-22,Gateway with Soldan International Studies,0,Miller Career Academy with Sumner,3
 2025-09-22,Chamois,1,New Bloomfield,3
 2025-09-22,Eugene,0,New Haven,3
 2025-09-22,Centralia,0,North Callaway,3
@@ -2795,18 +2870,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-22,Risco,3,Richland (Essex),0
 2025-09-22,Parkway North,3,Riverview Gardens,0
 2025-09-22,Pattonville,0,Rockwood Summit,3
-2025-09-22,Columbia Independent,0,Sarcoxie,3
+2025-09-22,Columbia Independent,0,Russellville,3
 2025-09-22,Bunceton,0,Sacred Heart,3
 2025-09-22,Sweet Springs,0,Santa Fe,3
 2025-09-22,Hurley,0,School of the Ozarks,3
-2025-09-22,Central (Cape Girardeau),3,Seneca,1
+2025-09-22,Central (Cape Girardeau),3,Scott City,1
 2025-09-22,Bloomfield,0,Sikeston,3
-2025-09-22,Winona,3,Skyline,1
+2025-09-22,Strafford,3,Skyline,1
 2025-09-22,Prairie Home,0,Smithton,3
-2025-09-22,St. Pius X (Kansas City),3,Sparta,1
-2025-09-22,Central (New Madrid County),3,Summersville,0
-2025-09-22,East Prairie,3,Sweet Springs,0
-2025-09-22,Smithville,0,Union,3
+2025-09-22,St. Pius X (Kansas City),3,Smithville,1
+2025-09-22,Central (New Madrid County),3,South Pemiscot,0
+2025-09-22,East Prairie,3,Southland,0
+2025-09-22,Seymour,0,Sparta,3
 2025-09-22,Wright City,0,St. Charles West,3
 2025-09-22,Grandview (Hillsboro),0,St. Clair,3
 2025-09-22,Visitation Academy,0,St. Dominic,3
@@ -2814,14 +2889,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-22,Kingston,3,St. Paul Lutheran (Farmington),2
 2025-09-22,Valle Catholic,0,St. Vincent,3
 2025-09-22,Jennings,0,STEAM Academy,3
-2025-09-22,Salem,2,Wright City,3
+2025-09-22,Salem,2,Summersville,3
 2025-09-22,Northland Christian,3,Summit Christian Academy,0
 2025-09-22,Dora,1,Thayer,3
 2025-09-22,Holt,1,Timberland,3
 2025-09-22,McCluer North,0,University City,3
 2025-09-22,Lindbergh,0,Ursuline Academy,3
-2025-09-22,Ruskin,0,Versailles,3
-2025-09-22,Metro,3,Waynesville,0
+2025-09-22,Ruskin,0,Van Horn,3
+2025-09-22,Metro,3,Vashon,0
 2025-09-22,Laquey,0,Viburnum,3
 2025-09-22,Affton,0,Villa Duchesne,3
 2025-09-22,Capital City,1,Warrensburg,3
@@ -2840,7 +2915,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,William Chrisman,0,Belton,3
 2025-09-23,Malden,1,Bernie,3
 2025-09-23,Greenwood,0,Billings,3
-2025-09-23,Springfield Catholic,2,Bishop DuBourg,3
+2025-09-23,Rosati-Kain,2,Bishop DuBourg,3
 2025-09-23,Raymore-Peculiar,3,Blue Springs,0
 2025-09-23,Lee's Summit,1,Blue Springs South,3
 2025-09-23,Marshfield,3,Bolivar,0
@@ -2851,7 +2926,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,Calvary Lutheran,3,Bunceton,0
 2025-09-23,Ava,0,Cabool,3
 2025-09-23,Tipton,1,California,3
-2025-09-23,Summersville,1,Campbell,3
+2025-09-23,South Pemiscot,1,Campbell,3
+2025-09-23,Confluence Prep Academy Charter with Grand Center Arts Charter,0,Cardinal Ritter,3
 2025-09-23,Lafayette County,3,Carrollton,0
 2025-09-23,Waynesville,3,Carthage,0
 2025-09-23,Nevada,3,Cassville,0
@@ -2863,11 +2939,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,East Prairie,3,Charleston,0
 2025-09-23,Doniphan,3,Clearwater,0
 2025-09-23,Notre Dame de Sion,3,Clinton,1
-2025-09-23,Union,3,Conway,0
+2025-09-23,Miller Career Academy with Sumner,0,Collegiate School of Med-Bio Science,3
+2025-09-23,Sparta,3,Conway,0
 2025-09-23,Herculaneum,0,Crystal City,3
 2025-09-23,Festus,3,DeSoto,0
 2025-09-23,Ash Grove,1,Diamond,3
-2025-09-23,Sarcoxie,3,Dixon,0
+2025-09-23,Russellville,3,Dixon,0
+2025-09-23,Appleton City with Montrose,3,Drexel,2
 2025-09-23,Valley,0,Ellington,3
 2025-09-23,Lutie,0,Eminence,3
 2025-09-23,Hallsville,3,Eugene,0
@@ -2896,7 +2974,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,West County,0,Jefferson (Festus),3
 2025-09-23,McCluer,3,Jennings,0
 2025-09-23,Nixa,3,Joplin,0
-2025-09-23,Warsaw,3,Kingston,1
+2025-09-23,Steelville,3,Kingston,1
 2025-09-23,Lutheran St. Charles,0,Kirkwood,3
 2025-09-23,Lutie,0,Koshkonong,3
 2025-09-23,Eminence,3,Koshkonong,0
@@ -2917,6 +2995,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,Pierce City,0,Miller,3
 2025-09-23,McDonald County,0,Monett,3
 2025-09-23,Father Tolton,3,Montgomery County,0
+2025-09-23,Tarkio with Fairfax,0,Mound City,3
 2025-09-23,Ozark,3,Neosho,0
 2025-09-23,Gloria Deo Academy,3,Niangua,0
 2025-09-23,Arcadia Valley,1,North County,3
@@ -2925,47 +3004,50 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,Smithton,1,Northwest (Hughesville),3
 2025-09-23,Warrensburg,0,Oak Grove,3
 2025-09-23,Liberty,3,Oak Park,0
-2025-09-23,Seneca,3,Oran,1
+2025-09-23,Scott City,3,Oran,1
 2025-09-23,Southern Boone,1,Osage,3
 2025-09-23,Archie,0,Osceola,3
 2025-09-23,Windsor,1,Otterville,3
 2025-09-23,Lebanon,3,Parkview,0
+2025-09-23,Academie Lafayette with DeLaSalle Charter,3,Paseo Academy,0
 2025-09-23,Odessa,0,Pembroke Hill,2
 2025-09-23,Hillsboro,3,Perryville,0
 2025-09-23,Grain Valley,3,Platte County,2
 2025-09-23,Caruthersville,0,Portageville,3
+2025-09-23,Roosevelt,0,Principia,3
 2025-09-23,Glendale,0,Republic,3
 2025-09-23,Lakeland,3,Rich Hill,2
 2025-09-23,Affton,3,Ritenour,0
-2025-09-23,St. James,0,Rock Port,3
+2025-09-23,South Holt,0,Rock Port,3
 2025-09-23,Raytown,3,Ruskin,0
-2025-09-23,Willard,3,Sacred Heart,1
+2025-09-23,Stover,3,Sacred Heart,1
 2025-09-23,Lone Jack,3,Santa Fe,1
 2025-09-23,Bishop LeBlond,1,Savannah,3
 2025-09-23,Northwest (Cedar Hill),0,Seckman,3
 2025-09-23,Sarcoxie,3,Seneca,0
 2025-09-23,Midway,2,Sherwood,3
 2025-09-23,Stockton,0,Skyline,3
-2025-09-23,Helias Catholic,3,Savannah,0
-2025-09-23,Raytown South,0,Sparta,3
+2025-09-23,Helias Catholic,3,Smith-Cotton,0
+2025-09-23,Raytown South,0,Smithville,3
 2025-09-23,Meadow Heights,3,South Iron,0
 2025-09-23,East (Kansas City),3,Southeast,0
 2025-09-23,New Covenant Academy,3,Spokane,2
 2025-09-23,Winfield,3,St. Charles West,1
 2025-09-23,Owensville,0,St. Clair,3
-2025-09-23,Webb City,3,St. James,0
+2025-09-23,Sullivan,3,St. James,0
 2025-09-23,Lafayette (St. Joseph),1,St. Joseph Christian,3
 2025-09-23,Orrick,0,St. Paul Lutheran (Concordia),3
 2025-09-23,Pleasant Hill,3,St. Pius X (Kansas City),2
 2025-09-23,Saxony Lutheran,1,Ste. Genevieve,3
-2025-09-23,Licking,0,Winona,3
+2025-09-23,Licking,0,Strafford,3
 2025-09-23,Mountain Grove,3,Thayer,0
 2025-09-23,McAuley Catholic,0,Thomas Jefferson Independent Day,3
 2025-09-23,Washington,0,Timberland,3
 2025-09-23,Penney,0,Trenton,3
 2025-09-23,Liberty (Wentzville),3,Troy Buchanan,2
-2025-09-23,Fort Osage,3,St. Charles,0
+2025-09-23,Fort Osage,3,Truman,0
 2025-09-23,Pacific,3,Union,0
+2025-09-23,South Harrison,3,Union Star with King City,0
 2025-09-23,Fredericktown,0,Valle Catholic,3
 2025-09-23,Maplewood-Richmond Hts.,3,Valley Park,0
 2025-09-23,Everton,3,Verona,1
@@ -2975,10 +3057,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-23,St. Charles,3,Warrenton,1
 2025-09-23,Kickapoo,3,Webb City,0
 2025-09-23,Concordia,3,Wellington-Napoleon,1
+2025-09-23,North Nodaway,0,West Nodaway with Nodaway-Holt,3
 2025-09-23,Lutheran South,0,Westminster Christian Academy,3
 2025-09-23,Central (Springfield),0,Willard,3
 2025-09-23,Liberty (Mountain View),3,Willow Springs,0
-2025-09-23,Wright City,0,Winona,3
+2025-09-23,Summersville,0,Winona,3
 2025-09-23,Central (Cape Girardeau),3,Woodland,2
 2025-09-24,St. Vincent,3,Advance,2
 2025-09-24,Crest Ridge,2,Archie,3
@@ -2998,7 +3081,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-24,St. Dominic,1,Francis Howell,1
 2025-09-24,New Bloomfield,0,Fulton,3
 2025-09-24,Excelsior Springs,3,Grandview,0
-2025-09-24,Savannah,2,Hallsville,3
+2025-09-24,Smith-Cotton,2,Hallsville,3
 2025-09-24,University Academy Charter,3,Hogan Prep Academy Charter,0
 2025-09-24,Lutheran St. Charles,0,Incarnate Word Academy,3
 2025-09-24,Kirkwood,0,Jackson,2
@@ -3009,6 +3092,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-24,St. Joseph's Academy,2,Lutheran South,0
 2025-09-24,Concordia,3,Marshall,2
 2025-09-24,STEAM Academy,3,McCluer North,0
+2025-09-24,Roosevelt,0,McKinley Classical Leadership,3
 2025-09-24,Gateway Science Charter,0,MICDS,3
 2025-09-24,Skyline,0,Miller,3
 2025-09-24,Oak Park,3,North Kansas City,0
@@ -3021,12 +3105,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-24,Rockwood Summit,3,Seckman,2
 2025-09-24,Dexter,3,Sikeston,1
 2025-09-24,St. Joseph's Academy,2,St. Dominic,0
-2025-09-24,Helias Catholic,0,St. Joseph's Academy,3
+2025-09-24,Helias Catholic,0,St. Francis Borgia,3
 2025-09-24,Herculaneum,2,St. Paul Lutheran (Farmington),3
 2025-09-24,Normandy Collaborative,0,University City,3
 2025-09-24,Notre Dame (St. Louis),3,Visitation Academy,0
 2025-09-24,Lakeland,1,Windsor,3
+2025-09-25,KIPP KC Legacy,3,Academie Lafayette with DeLaSalle Charter,0
 2025-09-25,Pattonville,3,Affton,0
+2025-09-25,Osceola,3,Appleton City with Montrose,1
 2025-09-25,Jefferson (Festus),3,Arcadia Valley,2
 2025-09-25,Liberal,0,Archie,3
 2025-09-25,Liberty (Mountain View),3,Ava,0
@@ -3035,7 +3121,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Fort Osage,0,Belton,3
 2025-09-25,Richland (Essex),0,Bernie,2
 2025-09-25,Clarkton,0,Bernie,2
-2025-09-25,Union,1,Billings,3
+2025-09-25,Sparta,1,Billings,3
 2025-09-25,Hallsville,0,Blair Oaks,3
 2025-09-25,Malden,3,Bloomfield,0
 2025-09-25,Chadwick,0,Blue Eye,3
@@ -3045,7 +3131,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Clearwater,0,Bunker,2
 2025-09-25,Ellington,2,Bunker,0
 2025-09-25,Dixon,0,California,3
-2025-09-25,Sarcoxie,3,Calvary Lutheran,0
+2025-09-25,Russellville,3,Calvary Lutheran,0
 2025-09-25,Risco,1,Campbell,1
 2025-09-25,Charleston,0,Campbell,2
 2025-09-25,Parkview,0,Carthage,3
@@ -3065,7 +3151,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Galena,1,Crane,3
 2025-09-25,Valley Park,3,Crossroads College Preparatory,1
 2025-09-25,Bell City,3,Dexter,2
-2025-09-25,Wright City,3,Dora,0
+2025-09-25,Summersville,3,Dora,0
 2025-09-25,Bernie,2,East Prairie,0
 2025-09-25,Clarkton,1,East Prairie,1
 2025-09-25,Richland (Essex),0,East Prairie,2
@@ -3098,7 +3184,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Webster Groves,0,Jackson,2
 2025-09-25,Fatima,0,Jefferson City,3
 2025-09-25,Principia,0,John Burroughs,3
-2025-09-25,Sparta,3,Kearney,0
+2025-09-25,Smithville,3,Kearney,0
 2025-09-25,Poplar Bluff,1,Kennett,3
 2025-09-25,Miami (Amoret),0,Kingsville,3
 2025-09-25,Hannibal,3,Kirksville,0
@@ -3159,35 +3245,38 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Winnetonka,3,Raytown South,0
 2025-09-25,Lafayette County,3,Richmond,0
 2025-09-25,Capital City,0,Rock Bridge,3
-2025-09-25,Mehlville,3,Springfield Catholic,0
+2025-09-25,Mehlville,3,Rosati-Kain,0
 2025-09-25,Platte County,3,Ruskin,0
 2025-09-25,Windsor,1,Sacred Heart,3
 2025-09-25,Diamond,3,Sarcoxie,0
 2025-09-25,Benton,0,Savannah,3
 2025-09-25,Central (Cape Girardeau),3,Saxony Lutheran,1
-2025-09-25,Sikeston,0,Seneca,3
-2025-09-25,Laquey,0,Smithville,3
+2025-09-25,Sikeston,0,Scott City,3
+2025-09-25,Laquey,0,Seymour,3
 2025-09-25,Brookfield,0,South Harrison,3
+2025-09-25,West Nodaway with Nodaway-Holt,3,South Holt,0
 2025-09-25,Greenwood,0,Spokane,3
 2025-09-25,Viburnum,0,St. Paul Lutheran (Farmington),3
 2025-09-25,Bishop LeBlond,3,St. Pius X (Kansas City),0
 2025-09-25,Raymore-Peculiar,3,Staley,2
-2025-09-25,Bourbon,2,Warsaw,3
+2025-09-25,Bourbon,2,Steelville,3
 2025-09-25,Marionville,3,Stockton,2
-2025-09-25,Cole Camp,3,Willard,0
-2025-09-25,Springfield Catholic,0,Winona,3
-2025-09-25,New Haven,0,Webb City,3
+2025-09-25,Cole Camp,3,Stover,0
+2025-09-25,Springfield Catholic,0,Strafford,3
+2025-09-25,New Haven,0,Sullivan,3
 2025-09-25,Harrisonville,3,Summit Christian Academy,2
+2025-09-25,North Nodaway,1,Tarkio with Fairfax,3
 2025-09-25,Southwest (Washburn),0,Thomas Jefferson Independent Day,3
 2025-09-25,Francis Howell Central,1,Timberland,3
 2025-09-25,St. Charles,1,Troy Buchanan,3
-2025-09-25,Grain Valley,3,St. Charles,0
-2025-09-25,Senath-Hornersville,3,St. Clair,2
+2025-09-25,Grain Valley,3,Truman,0
+2025-09-25,Senath-Hornersville,3,Twin Rivers,2
 2025-09-25,St. James,0,Union,3
+2025-09-25,Mound City,3,Union Star with King City,0
 2025-09-25,Bismarck,2,Valle Catholic,3
 2025-09-25,Kingston,1,Valley,3
-2025-09-25,University Academy Charter,3,Versailles,1
-2025-09-25,KIPP St. Louis Sr.,1,Waynesville,3
+2025-09-25,University Academy Charter,3,Van Horn,1
+2025-09-25,KIPP St. Louis Sr.,1,Vashon,3
 2025-09-25,Butler,3,Versailles,1
 2025-09-25,St. Joseph's Academy,3,Villa Duchesne,0
 2025-09-25,Odessa,3,Warrensburg,0
@@ -3202,18 +3291,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-25,Montgomery County,0,Wright City,3
 2025-09-25,Leopold,3,Zalma,0
 2025-09-26,Veritas Christian Academy,3,Bishop DuBourg,1
-2025-09-26,Summersville,0,Bloomfield,2
+2025-09-26,South Pemiscot,0,Bloomfield,2
 2025-09-26,Gideon,2,Bloomfield,0
-2025-09-26,Sweet Springs,0,Bloomfield,2
+2025-09-26,Southland,0,Bloomfield,2
 2025-09-26,Bayless,0,Brentwood,3
 2025-09-26,Lesterville,1,Bunker,3
 2025-09-26,Chamois,0,Calvary Lutheran,3
 2025-09-26,Crossroads College Preparatory,0,Cardinal Ritter,3
 2025-09-26,New Bloomfield,0,Christian Fellowship Sr.,3
 2025-09-26,Hazelwood East,1,Clayton,3
+2025-09-26,Normandy Collaborative,0,Confluence Prep Academy Charter with Grand Center Arts Charter,3
 2025-09-26,North Pemiscot,2,Cooter,0
 2025-09-26,Holcomb,2,Cooter,0
-2025-09-26,St. Joseph's Academy,0,Cor Jesu Academy,3
+2025-09-26,St. Francis Borgia,0,Cor Jesu Academy,3
 2025-09-26,Winona,3,Couch,0
 2025-09-26,School of the Ozarks,3,Crane,0
 2025-09-26,Guadalupe Centers Charter,0,Cristo Rey,2
@@ -3221,26 +3311,33 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-26,Holcomb,2,Delta (Deering),0
 2025-09-26,North Pemiscot,2,Delta (Deering),0
 2025-09-26,Koshkonong,0,Dora,3
-2025-09-26,Wright City,1,Eminence,3
-2025-09-26,Summersville,0,Gideon,2
-2025-09-26,Sweet Springs,0,Gideon,2
+2025-09-26,Summersville,1,Eminence,3
+2025-09-26,McKinley Classical Leadership,2,Gateway with Soldan International Studies,0
+2025-09-26,Roosevelt,1,Gateway with Soldan International Studies,1
+2025-09-26,Collegiate School of Med-Bio Science,2,Gateway with Soldan International Studies,0
+2025-09-26,South Pemiscot,0,Gideon,2
+2025-09-26,Southland,0,Gideon,2
 2025-09-26,Maplewood-Richmond Hts.,3,Hancock,1
 2025-09-26,North Pemiscot,1,Holcomb,1
 2025-09-26,Westminster Christian Academy,3,Ladue Horton Watkins,0
 2025-09-26,Bradleyville,3,Lutie,0
 2025-09-26,Collegiate School of Med-Bio Science,2,McKinley Classical Leadership,0
 2025-09-26,Advance,3,Meadow Heights,1
-2025-09-26,Waynesville,0,Metro,2
+2025-09-26,Vashon,0,Metro,2
+2025-09-26,Miller Career Academy with Sumner,0,Metro,2
 2025-09-26,Golden City,3,Miami (Amoret),0
+2025-09-26,Vashon,0,Miller Career Academy with Sumner,2
 2025-09-26,Fordland,1,New Covenant Academy,3
 2025-09-26,Marquette,3,Parkway Central,0
 2025-09-26,Pattonville,0,Parkway South,3
-2025-09-26,Smithville,0,Pleasant Hope,3
+2025-09-26,Seymour,0,Pleasant Hope,3
 2025-09-26,Leeton,0,Prairie Home,3
 2025-09-26,McAuley Catholic,1,Purdy,3
-2025-09-26,St. Clair,0,Puxico,3
+2025-09-26,Twin Rivers,0,Puxico,3
+2025-09-26,McKinley Classical Leadership,2,Roosevelt,0
+2025-09-26,Collegiate School of Med-Bio Science,2,Roosevelt,0
 2025-09-26,Ellington,3,South Iron,0
-2025-09-26,Sweet Springs,1,Summersville,1
+2025-09-26,Southland,1,South Pemiscot,1
 2025-09-26,Viburnum,0,Valley,3
 2025-09-26,Arcadia Valley,3,West County,0
 2025-09-27,William Chrisman,0,Adrian,2
@@ -3298,12 +3395,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Seneca,0,Cassville,2
 2025-09-27,William Chrisman,2,Central (Kansas City),0
 2025-09-27,Drexel,2,Central (Kansas City),0
+2025-09-27,Academie Lafayette with DeLaSalle Charter,0,Central (Kansas City),2
 2025-09-27,Skyline,1,Central (Springfield),1
 2025-09-27,Osceola,1,Central (Springfield),2
 2025-09-27,Clever,2,Central (Springfield),0
 2025-09-27,Springfield Catholic,0,Central (Springfield),2
 2025-09-27,Drexel,0,Central (St. Joseph),2
 2025-09-27,Central (Kansas City),0,Central (St. Joseph),2
+2025-09-27,Academie Lafayette with DeLaSalle Charter,0,Central (St. Joseph),2
 2025-09-27,Kearney,2,Central (St. Joseph),0
 2025-09-27,Columbia Independent,0,Centralia,2
 2025-09-27,Smithton,2,Centralia,0
@@ -3322,13 +3421,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Galena,2,Conway,0
 2025-09-27,Verona,0,Conway,2
 2025-09-27,Southwest (Washburn),1,Conway,2
-2025-09-27,Wright City,3,Couch,2
+2025-09-27,Summersville,3,Couch,2
 2025-09-27,Knob Noster,0,Crest Ridge,2
 2025-09-27,Lexington,0,Crest Ridge,2
 2025-09-27,Northwest (Hughesville),2,Crest Ridge,0
 2025-09-27,St. Paul Lutheran (Concordia),2,Crest Ridge,0
 2025-09-27,Lincoln,0,Crest Ridge,2
-2025-09-27,Willard,2,Drexel,0
+2025-09-27,Stover,2,Drexel,0
+2025-09-27,Academie Lafayette with DeLaSalle Charter,0,Drexel,2
 2025-09-27,Capital City,2,East (Kansas City),0
 2025-09-27,Ewing Marion Kauffman,1,East (Kansas City),2
 2025-09-27,Risco,2,East Prairie,0
@@ -3341,17 +3441,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Warrenton,0,Ft. Zumwalt West,2
 2025-09-27,Battle,0,Ft. Zumwalt West,2
 2025-09-27,Verona,0,Galena,2
+2025-09-27,McKinley Classical Leadership,2,Gateway with Soldan International Studies,0
 2025-09-27,Holcomb,0,Gideon,2
 2025-09-27,Risco,0,Gideon,2
 2025-09-27,Liberty (Mountain View),1,Glendale,1
 2025-09-27,Skyline,0,Glendale,2
-2025-09-27,Winona,2,Glendale,0
+2025-09-27,Strafford,2,Glendale,0
 2025-09-27,Clever,1,Glendale,2
 2025-09-27,Marquette,2,Grain Valley,0
 2025-09-27,Hickman,0,Grain Valley,2
 2025-09-27,Rock Bridge,1,Grain Valley,2
 2025-09-27,Crossroads College Preparatory,0,Grandview,2
-2025-09-27,Willard,2,Grandview,0
+2025-09-27,Stover,2,Grandview,0
 2025-09-27,Crossroads Prep Charter,0,Grandview,2
 2025-09-27,East (Kansas City),2,Guadalupe Centers Charter,0
 2025-09-27,Linn,1,Hallsville,1
@@ -3368,7 +3469,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Fort Osage,0,Helias Catholic,2
 2025-09-27,Faith Christian Academy,2,Hogan Prep Academy Charter,0
 2025-09-27,Odessa,2,Hogan Prep Academy Charter,0
-2025-09-27,St. Charles,2,Hogan Prep Academy Charter,0
+2025-09-27,Truman,2,Hogan Prep Academy Charter,0
 2025-09-27,Webster Groves,0,Jackson,2
 2025-09-27,St. Dominic,0,Jackson,2
 2025-09-27,Kingsville,0,Kearney,2
@@ -3383,20 +3484,20 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Osage,1,Lafayette County,1
 2025-09-27,Versailles,0,Lafayette County,2
 2025-09-27,Cole Camp,2,Lafayette County,1
-2025-09-27,Savannah,0,Lafayette County,2
+2025-09-27,Smith-Cotton,0,Lafayette County,2
 2025-09-27,Lincoln,2,Lexington,0
-2025-09-27,Winona,2,Liberty (Mountain View),0
+2025-09-27,Strafford,2,Liberty (Mountain View),0
 2025-09-27,New Covenant Academy,1,Liberty (Mountain View),2
 2025-09-27,North Point,2,Liberty (Wentzville),0
 2025-09-27,STEAM Academy,2,Lift for Life Academy Charter,1
 2025-09-27,Benton,1,Lincoln College Prep,1
 2025-09-27,Sherwood,0,Lincoln College Prep,2
 2025-09-27,Guadalupe Centers Charter,0,Lincoln College Prep,2
-2025-09-27,St. Charles,2,Lincoln College Prep,0
+2025-09-27,Truman,2,Lincoln College Prep,0
 2025-09-27,Columbia Independent,0,Linn,2
 2025-09-27,Smithton,0,Linn,2
 2025-09-27,Osceola,1,Lockwood,1
-2025-09-27,Winona,2,Lockwood,0
+2025-09-27,Strafford,2,Lockwood,0
 2025-09-27,New Covenant Academy,2,Lockwood,0
 2025-09-27,Springfield Catholic,0,Lockwood,2
 2025-09-27,Helias Catholic,2,Lone Jack,0
@@ -3415,7 +3516,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Mound City,0,Maryville,2
 2025-09-27,West Platte,1,Maryville,2
 2025-09-27,Capital City,1,Maryville,2
-2025-09-27,St. Charles,0,Maryville,2
+2025-09-27,Truman,0,Maryville,2
 2025-09-27,Lift for Life Academy Charter,2,McCluer,0
 2025-09-27,STEAM Academy,2,McCluer,0
 2025-09-27,Lutheran North,2,McCluer,0
@@ -3430,6 +3531,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Wright City,2,Mexico,0
 2025-09-27,John Burroughs,3,MICDS,0
 2025-09-27,Warsaw,1,Midway,1
+2025-09-27,Vashon,0,Miller Career Academy with Sumner,2
+2025-09-27,Collegiate School of Med-Bio Science,2,Miller Career Academy with Sumner,0
+2025-09-27,McKinley Classical Leadership,3,Miller Career Academy with Sumner,0
 2025-09-27,Southwest (Washburn),0,Monett,2
 2025-09-27,Blue Eye,0,Monett,2
 2025-09-27,Marionville,0,Monett,2
@@ -3455,12 +3559,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Parkway West,0,Oakville,2
 2025-09-27,Faith Christian Academy,0,Odessa,2
 2025-09-27,Fort Osage,2,Odessa,0
-2025-09-27,St. Charles,0,Odessa,2
+2025-09-27,Truman,0,Odessa,2
 2025-09-27,Cole Camp,0,Osage,2
-2025-09-27,Savannah,0,Osage,2
+2025-09-27,Smith-Cotton,0,Osage,2
 2025-09-27,Versailles,1,Osage,1
 2025-09-27,New Covenant Academy,1,Osceola,1
-2025-09-27,Winona,2,Osceola,0
+2025-09-27,Strafford,2,Osceola,0
 2025-09-27,Lutheran South,0,Parkway West,2
 2025-09-27,Grandview,2,Paseo Academy,0
 2025-09-27,Summit Christian Academy,2,Paseo Academy,0
@@ -3471,7 +3575,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Northland Christian,2,Raytown,0
 2025-09-27,Faith Christian Academy,0,Raytown,2
 2025-09-27,Ewing Marion Kauffman,0,Raytown,2
-2025-09-27,Willard,1,Raytown,1
+2025-09-27,Stover,1,Raytown,1
 2025-09-27,Fort Osage,2,Rock Port,0
 2025-09-27,Summit Christian Academy,1,Rock Port,1
 2025-09-27,West Platte,2,Rock Port,1
@@ -3482,24 +3586,25 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-27,Crossroads Prep Charter,0,Savannah,2
 2025-09-27,Guadalupe Centers Charter,0,Sherwood,2
 2025-09-27,Springfield Catholic,0,Skyline,2
-2025-09-27,Santa Fe,1,Savannah,1
-2025-09-27,Cole Camp,1,Savannah,1
-2025-09-27,Marshall,0,Savannah,2
+2025-09-27,Santa Fe,1,Smith-Cotton,1
+2025-09-27,Cole Camp,1,Smith-Cotton,1
+2025-09-27,Marshall,0,Smith-Cotton,2
 2025-09-27,Father Tolton,2,Smithton,0
 2025-09-27,Ewing Marion Kauffman,2,Southeast,0
-2025-09-27,Northland Christian,1,Willard,1
-2025-09-27,West Platte,2,Willard,0
-2025-09-27,Ewing Marion Kauffman,0,Willard,2
-2025-09-27,New Covenant Academy,0,Winona,2
+2025-09-27,Northland Christian,1,Stover,1
+2025-09-27,West Platte,2,Stover,0
+2025-09-27,Ewing Marion Kauffman,0,Stover,2
+2025-09-27,New Covenant Academy,0,Strafford,2
 2025-09-27,Kingsville,1,Trenton,1
 2025-09-27,Kearney,2,Trenton,0
 2025-09-27,Summit Christian Academy,2,Trenton,0
 2025-09-27,Whitfield,0,Troy Buchanan,2
 2025-09-27,Liberty (Wentzville),2,Troy Buchanan,0
 2025-09-27,Westminster Christian Academy,2,Troy Buchanan,0
-2025-09-27,Faith Christian Academy,0,St. Charles,2
+2025-09-27,Faith Christian Academy,0,Truman,2
 2025-09-27,East (Kansas City),0,University Academy Charter,2
 2025-09-27,Helias Catholic,2,University Academy Charter,0
+2025-09-27,Academie Lafayette with DeLaSalle Charter,0,University Academy Charter,2
 2025-09-27,Principia,2,Valley Park,0
 2025-09-27,Warrenton,2,Waynesville,1
 2025-09-27,Ft. Zumwalt East,0,Waynesville,2
@@ -3528,16 +3633,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Richland (Essex),0,Campbell,3
 2025-09-29,Linn,3,Capital City,2
 2025-09-29,Cameron,0,Carrollton,3
-2025-09-29,St. Clair,3,Caruthersville,0
+2025-09-29,Twin Rivers,3,Caruthersville,0
 2025-09-29,Wright City,0,Centralia,3
 2025-09-29,Greenwood,3,Chadwick,1
 2025-09-29,Greenville,3,Clearwater,0
 2025-09-29,Ash Grove,1,Clever,3
 2025-09-29,Tipton,0,Cole Camp,3
-2025-09-29,Waynesville,0,Collegiate School of Med-Bio Science,3
+2025-09-29,Vashon,0,Collegiate School of Med-Bio Science,3
 2025-09-29,Lincoln,3,Concordia,0
 2025-09-29,Laquey,0,Conway,3
 2025-09-29,Bradleyville,0,Couch,3
+2025-09-29,Gateway with Soldan International Studies,0,Crossroads College Preparatory,3
+2025-09-29,Academie Lafayette with DeLaSalle Charter,0,Crossroads Prep Charter,3
 2025-09-29,Kingston,0,Crystal City,3
 2025-09-29,Chamois,0,Dixon,3
 2025-09-29,Villa Duchesne,0,Duchesne,3
@@ -3550,12 +3657,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Central (Cape Girardeau),3,Fox,0
 2025-09-29,Meadow Heights,3,Fredericktown,0
 2025-09-29,Ft. Zumwalt West,3,Ft. Zumwalt North,0
-2025-09-29,Sweet Springs,0,Gideon,3
+2025-09-29,Confluence Prep Academy Charter with Grand Center Arts Charter,0,Gateway Science Charter,3
+2025-09-29,Southland,0,Gideon,3
 2025-09-29,New Heights Christian,3,Golden City,0
 2025-09-29,Valley,3,Grandview (Hillsboro),1
 2025-09-29,Central (Kansas City),3,Guadalupe Centers Charter,0
 2025-09-29,California,3,Hallsville,1
-2025-09-29,Summersville,2,Hayti,3
+2025-09-29,South Pemiscot,2,Hayti,3
 2025-09-29,Parkway North,3,Hazelwood West,0
 2025-09-29,Senath-Hornersville,0,Holcomb,3
 2025-09-29,Eminence,1,Houston,3
@@ -3570,7 +3678,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Hogan Prep Academy Charter,0,La Monte,3
 2025-09-29,St. Joseph Christian,3,Lathrop,0
 2025-09-29,Eldon,3,Lebanon,0
-2025-09-29,Seneca,0,Leopold,3
+2025-09-29,Scott City,0,Leopold,3
 2025-09-29,Winona,3,Lesterville,0
 2025-09-29,Lafayette County,3,Lexington,0
 2025-09-29,Lakeland,0,Liberal,3
@@ -3581,6 +3689,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Lafayette (St. Joseph),0,Maryville,3
 2025-09-29,Rich Hill,1,McAuley Catholic,3
 2025-09-29,University City,0,McCluer,3
+2025-09-29,Miller Career Academy with Sumner,1,McKinley Classical Leadership,3
+2025-09-29,Roosevelt,0,Metro,3
 2025-09-29,Forsyth,0,Monett,3
 2025-09-29,Lindbergh,1,Nerinx Hall,3
 2025-09-29,Bunceton,0,New Bloomfield,3
@@ -3589,11 +3699,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Central (New Madrid County),3,North Pemiscot,0
 2025-09-29,Ballard,3,Northeast Vernon County,0
 2025-09-29,Poplar Bluff,0,Northwest (Cedar Hill),3
-2025-09-29,Springfield Catholic,0,Notre Dame (St. Louis),3
+2025-09-29,Rosati-Kain,0,Notre Dame (St. Louis),3
 2025-09-29,Clayton,3,Orchard Farm,2
 2025-09-29,Kingsville,3,Orrick,1
 2025-09-29,Sherwood,0,Osceola,3
-2025-09-29,St. Joseph's Academy,2,Owensville,0
+2025-09-29,St. Francis Borgia,2,Owensville,0
 2025-09-29,Washington,2,Owensville,0
 2025-09-29,St. James,0,Owensville,2
 2025-09-29,Lee's Summit North,3,Park Hill,1
@@ -3606,32 +3716,34 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-29,Calvary Lutheran,3,Prairie Home,0
 2025-09-29,Grandview,0,Raytown,2
 2025-09-29,Hillcrest,3,Reeds Spring,1
-2025-09-29,Webb City,2,Rockwood Summit,3
+2025-09-29,Sullivan,2,Rockwood Summit,3
 2025-09-29,Oak Park,3,Ruskin,0
-2025-09-29,North Callaway,0,Sarcoxie,3
-2025-09-29,Odessa,3,Savannah,0
+2025-09-29,North Callaway,0,Russellville,3
+2025-09-29,Odessa,3,Smith-Cotton,0
+2025-09-29,West Nodaway with Nodaway-Holt,3,South Harrison,0
 2025-09-29,Blair Oaks,3,Southern Boone,0
 2025-09-29,Cassville,3,Southwest (Washburn),1
 2025-09-29,Salem,0,St. Clair,3
 2025-09-29,Ursuline Academy,2,St. Dominic,3
-2025-09-29,St. Joseph's Academy,2,St. James,0
+2025-09-29,St. Francis Borgia,2,St. James,0
 2025-09-29,Washington,2,St. James,0
 2025-09-29,Sweet Springs,0,St. Paul Lutheran (Concordia),3
 2025-09-29,Ste. Genevieve,2,St. Vincent,3
 2025-09-29,Liberty,0,Staley,3
 2025-09-29,Normandy Collaborative,0,STEAM Academy,3
-2025-09-29,Versailles,1,Willard,3
-2025-09-29,Logan-Rogersville,3,Winona,2
+2025-09-29,Versailles,1,Stover,3
+2025-09-29,Logan-Rogersville,3,Strafford,2
 2025-09-29,Brookfield,1,Trenton,3
-2025-09-29,Park Hill South,3,St. Charles,0
+2025-09-29,Park Hill South,3,Truman,0
 2025-09-29,Montgomery County,0,Warrenton,3
-2025-09-29,St. Joseph's Academy,2,Washington,0
+2025-09-29,St. Francis Borgia,2,Washington,0
 2025-09-29,Central (Park Hills),3,West County,1
 2025-09-29,Ft. Zumwalt South,1,Winfield,3
 2025-09-29,William Chrisman,3,Winnetonka,1
 2025-09-29,Oak Ridge,0,Woodland,3
 2025-09-29,Oran,3,Zalma,0
 2025-09-30,Valley,0,Arcadia Valley,3
+2025-09-30,Appleton City with Montrose,0,Archie,3
 2025-09-30,Mountain Grove,3,Ava,0
 2025-09-30,Union,1,Battle,3
 2025-09-30,Valley Park,0,Bayless,3
@@ -3640,7 +3752,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Gloria Deo Academy,0,Bradleyville,2
 2025-09-30,Logan-Rogersville,3,Branson,2
 2025-09-30,Penney,0,Brookfield,3
-2025-09-30,Winona,3,Buffalo,1
+2025-09-30,Strafford,3,Buffalo,1
 2025-09-30,Gideon,3,Campbell,2
 2025-09-30,Bishop DuBourg,0,Cardinal Ritter,3
 2025-09-30,Richmond,0,Carrollton,3
@@ -3653,10 +3765,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,North Kansas City,0,Central (St. Joseph),3
 2025-09-30,Hallsville,3,Centralia,0
 2025-09-30,Mexico,3,Chamois,0
-2025-09-30,Seneca,3,Charleston,0
+2025-09-30,Scott City,3,Charleston,0
 2025-09-30,Kirksville,0,Chillicothe,3
 2025-09-30,Boonville,3,Christian Fellowship Sr.,0
-2025-09-30,Sweet Springs,1,Clarkton,3
+2025-09-30,Southland,1,Clarkton,3
 2025-09-30,Parkway South,3,Clayton,0
 2025-09-30,Bunker,2,Clearwater,3
 2025-09-30,Center,0,Clinton,3
@@ -3680,7 +3792,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Thomas Jefferson Independent Day,2,Everton,3
 2025-09-30,Crossroads Prep Charter,0,Ewing Marion Kauffman,3
 2025-09-30,Raytown South,0,Excelsior Springs,3
-2025-09-30,Webb City,1,Fatima,3
+2025-09-30,Sullivan,1,Fatima,3
 2025-09-30,Clever,3,Forsyth,0
 2025-09-30,Raytown,0,Fort Osage,3
 2025-09-30,Liberty (Wentzville),3,Francis Howell North,0
@@ -3691,6 +3803,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Lincoln,3,Green Ridge,0
 2025-09-30,Bloomfield,3,Greenville,0
 2025-09-30,Greenfield,3,Greenwood,0
+2025-09-30,Academie Lafayette with DeLaSalle Charter,3,Guadalupe Centers Charter,1
 2025-09-30,Crossroads College Preparatory,2,Hancock,3
 2025-09-30,Fulton,0,Hannibal,3
 2025-09-30,Pleasant Hill,2,Harrisonville,3
@@ -3718,7 +3831,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Blue Springs,0,Lee's Summit North,3
 2025-09-30,Blue Springs South,0,Lee's Summit West,3
 2025-09-30,Cabool,2,Liberty (Mountain View),3
-2025-09-30,Waynesville,0,Lift for Life Academy Charter,3
+2025-09-30,Vashon,0,Lift for Life Academy Charter,3
 2025-09-30,Stockton,0,Lockwood,3
 2025-09-30,St. Paul Lutheran (Concordia),1,Lone Jack,3
 2025-09-30,East Prairie,0,Malden,3
@@ -3730,13 +3843,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Zalma,0,Meadow Heights,3
 2025-09-30,Northeast Vernon County,1,Miami (Amoret),3
 2025-09-30,Lutheran South,0,MICDS,3
+2025-09-30,Gateway Science Charter,3,Miller Career Academy with Sumner,1
 2025-09-30,St. Clair,3,Montgomery County,0
 2025-09-30,Rock Port,1,Mound City,3
 2025-09-30,Pacific,2,New Haven,0
 2025-09-30,Ste. Genevieve,2,North County,3
-2025-09-30,St. James,3,North Nodaway,0
+2025-09-30,South Holt,3,North Nodaway,0
 2025-09-30,Hayti,0,North Pemiscot,3
-2025-09-30,Willard,3,Northwest (Hughesville),2
+2025-09-30,Stover,3,Northwest (Hughesville),2
 2025-09-30,Odessa,0,Oak Grove,3
 2025-09-30,Jackson,3,Oakville,0
 2025-09-30,North Platte,3,Orrick,0
@@ -3747,7 +3861,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Northwest (Cedar Hill),0,Pattonville,3
 2025-09-30,Central (Cape Girardeau),3,Perryville,2
 2025-09-30,Bourbon,0,Plato,3
-2025-09-30,St. Charles,0,Platte County,3
+2025-09-30,Truman,0,Platte County,3
 2025-09-30,Spokane,3,Pleasant Hope,0
 2025-09-30,Central (New Madrid County),1,Portageville,3
 2025-09-30,Farmington,0,Potosi,3
@@ -3755,37 +3869,39 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-09-30,Liberty North,3,Raymore-Peculiar,2
 2025-09-30,Springfield Catholic,1,Reeds Spring,3
 2025-09-30,Neosho,0,Republic,3
-2025-09-30,St. Clair,2,Richland (Essex),3
+2025-09-30,Twin Rivers,2,Richland (Essex),3
 2025-09-30,Bernie,3,Risco,0
 2025-09-30,Hazelwood West,3,Ritenour,1
 2025-09-30,Fox,3,Riverview Gardens,0
 2025-09-30,Parkway West,1,Rockwood Summit,3
+2025-09-30,Collegiate School of Med-Bio Science,3,Roosevelt,0
 2025-09-30,Cole Camp,3,Sacred Heart,0
 2025-09-30,Willow Springs,3,Salem,0
 2025-09-30,Kennett,3,Senath-Hornersville,1
 2025-09-30,Lamar,3,Seneca,0
-2025-09-30,Niangua,0,Smithville,3
+2025-09-30,Niangua,0,Seymour,3
 2025-09-30,Lutheran (Kansas City),2,Sherwood,3
 2025-09-30,Sarcoxie,0,Skyline,3
-2025-09-30,Hickman,3,Savannah,2
+2025-09-30,Hickman,3,Smith-Cotton,2
 2025-09-30,Windsor,3,Smithton,1
-2025-09-30,Grandview,0,Sparta,3
+2025-09-30,Grandview,0,Smithville,3
 2025-09-30,Plattsburg,3,South Harrison,0
-2025-09-30,Cooter,2,Summersville,3
+2025-09-30,Cooter,2,South Pemiscot,3
 2025-09-30,Northeast (Kansas City),0,Southeast,3
 2025-09-30,California,3,Southern Boone,1
-2025-09-30,Blue Eye,3,Union,0
+2025-09-30,Blue Eye,3,Sparta,0
 2025-09-30,Warrenton,3,St. Charles West,2
 2025-09-30,Notre Dame (St. Louis),0,St. Dominic,3
 2025-09-30,Lutheran St. Charles,1,St. Joseph's Academy,3
 2025-09-30,St. Teresa's Academy,3,St. Pius X (Kansas City),1
-2025-09-30,Licking,3,Warsaw,1
-2025-09-30,Bakersfield,0,Wright City,3
+2025-09-30,Licking,3,Steelville,1
+2025-09-30,Bakersfield,0,Summersville,3
 2025-09-30,Pembroke Hill,3,Summit Christian Academy,1
-2025-09-30,Gateway Science Charter,3,West Plains,1
+2025-09-30,Gateway Science Charter,3,Sumner,1
 2025-09-30,Houston,3,Thayer,0
 2025-09-30,North Point,3,Timberland,1
 2025-09-30,Francis Howell Central,3,Troy Buchanan,2
+2025-09-30,Tarkio with Fairfax,3,Union Star with King City,1
 2025-09-30,West County,0,Valle Catholic,3
 2025-09-30,Billings,3,Verona,0
 2025-09-30,Belle,3,Viburnum,0
@@ -3805,7 +3921,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-01,McKinley Classical Leadership,0,Brentwood,3
 2025-10-01,Hayti,1,Caruthersville,3
 2025-10-01,Leeton,0,Crest Ridge,3
-2025-10-01,St. Joseph's Academy,3,Eureka,2
+2025-10-01,St. Francis Borgia,3,Eureka,2
 2025-10-01,St. Clair,1,Festus,3
 2025-10-01,Duchesne,3,Ft. Zumwalt South,1
 2025-10-01,Prairie Home,0,Green Ridge,3
@@ -3823,12 +3939,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-01,East (Kansas City),3,Northeast (Kansas City),0
 2025-10-01,Incarnate Word Academy,3,Notre Dame (St. Louis),0
 2025-10-01,Kearney,3,Notre Dame de Sion,1
-2025-10-01,Versailles,0,Oak Grove,3
+2025-10-01,Van Horn,0,Oak Grove,3
 2025-10-01,Central (St. Joseph),3,Oak Park,1
-2025-10-01,St. Charles,0,Platte County,3
+2025-10-01,Truman,0,Platte County,3
+2025-10-01,Confluence Prep Academy Charter with Grand Center Arts Charter,3,Roosevelt,0
 2025-10-01,Sacred Heart,1,Santa Fe,3
-2025-10-01,Versailles,1,Savannah,3
-2025-10-01,Chadwick,1,Union,3
+2025-10-01,Versailles,1,Smith-Cotton,3
+2025-10-01,Chadwick,1,Sparta,3
 2025-10-01,Raymore-Peculiar,2,St. Michael the Archangel,3
 2025-10-01,St. Vincent,0,St. Pius X (Festus),3
 2025-10-01,McCluer,0,STEAM Academy,3
@@ -3837,11 +3954,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-01,Crystal City,3,Valley Park,0
 2025-10-01,Lincoln College Prep,0,Warrensburg,3
 2025-10-01,Windsor,0,Warsaw,3
-2025-10-01,Springfield Catholic,0,Whitfield,3
+2025-10-01,Rosati-Kain,0,Whitfield,3
 2025-10-01,Mehlville,0,Windsor (Imperial),3
 2025-10-02,Summit Christian Academy,0,Adrian,3
 2025-10-02,Puxico,0,Advance,3
 2025-10-02,Northwest (Cedar Hill),3,Affton,0
+2025-10-02,Midway,0,Appleton City with Montrose,3
 2025-10-02,Nevada,3,Aurora,0
 2025-10-02,Willow Springs,3,Ava,0
 2025-10-02,Dora,1,Bakersfield,3
@@ -3855,7 +3973,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Mansfield,1,Bradleyville,3
 2025-10-02,Hollister,3,Buffalo,0
 2025-10-02,Prairie Home,3,Bunceton,1
-2025-10-02,Savannah,2,Camdenton,3
+2025-10-02,Smith-Cotton,2,Camdenton,3
 2025-10-02,Chillicothe,3,Cameron,0
 2025-10-02,Senath-Hornersville,0,Campbell,3
 2025-10-02,Bolivar,0,Carl Junction,3
@@ -3872,8 +3990,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Oran,2,Charleston,0
 2025-10-02,La Monte,0,Cole Camp,3
 2025-10-02,Hayti,2,Cooter,3
-2025-10-02,Warsaw,1,Cuba,3
-2025-10-02,Seneca,0,Dexter,2
+2025-10-02,Steelville,1,Cuba,3
+2025-10-02,Scott City,0,Dexter,2
 2025-10-02,Jackson,2,Dexter,0
 2025-10-02,Kennett,0,Dexter,2
 2025-10-02,Portageville,2,Dexter,0
@@ -3883,7 +4001,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Osage,1,Eldon,3
 2025-10-02,Greenville,0,Ellington,3
 2025-10-02,New Bloomfield,0,Eugene,3
-2025-10-02,Sparta,3,Excelsior Springs,0
+2025-10-02,Academie Lafayette with DeLaSalle Charter,0,Ewing Marion Kauffman,3
+2025-10-02,Smithville,3,Excelsior Springs,0
 2025-10-02,Purdy,3,Exeter,1
 2025-10-02,Clever,2,Fair Grove,3
 2025-10-02,Central (Park Hills),1,Farmington,3
@@ -3893,12 +4012,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Troy Buchanan,3,Francis Howell,1
 2025-10-02,North County,3,Fredericktown,1
 2025-10-02,Conway,0,Gainesville,3
+2025-10-02,University City,3,Gateway with Soldan International Studies,0
 2025-10-02,KIPP St. Louis Sr.,0,Gateway Science Charter,3
 2025-10-02,Laquey,3,Gloria Deo Academy,1
 2025-10-02,Lincoln College Prep,3,Grandview,0
 2025-10-02,Christian Fellowship Sr.,0,Hallsville,3
 2025-10-02,McCluer,0,Hazelwood Central,3
-2025-10-02,Springfield Catholic,1,Hazelwood West,3
+2025-10-02,Rosati-Kain,1,Hazelwood West,3
 2025-10-02,Owensville,1,Hermann,2
 2025-10-02,Odessa,0,Hickman,3
 2025-10-02,Union,1,Hillsboro,3
@@ -3911,7 +4031,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Republic,3,Joplin,0
 2025-10-02,Leopold,3,Kelly,1
 2025-10-02,Marshall,1,Kirksville,3
-2025-10-02,Smithville,3,Koshkonong,0
+2025-10-02,Seymour,3,Koshkonong,0
 2025-10-02,St. Dominic,0,Lafayette (Wildwood),3
 2025-10-02,Knob Noster,0,Lafayette County,3
 2025-10-02,Harrisonville,2,Lamar,3
@@ -3925,6 +4045,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,St. Paul Lutheran (Farmington),3,Marquand-Zion,0
 2025-10-02,Hillcrest,1,Marshfield,3
 2025-10-02,Verona,3,McAuley Catholic,2
+2025-10-02,Roosevelt,0,McCluer North,3
 2025-10-02,Crystal City,0,Meadow Heights,3
 2025-10-02,Webster Groves,3,Mehlville,1
 2025-10-02,Montgomery County,3,Mexico,0
@@ -3946,14 +4067,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Metro,0,Notre Dame (St. Louis),3
 2025-10-02,Lone Jack,0,Oak Grove,3
 2025-10-02,East Prairie,0,Oak Ridge,3
-2025-10-02,Seneca,2,Oran,0
+2025-10-02,Scott City,2,Oran,0
 2025-10-02,Kennett,2,Oran,0
 2025-10-02,St. Charles West,1,Orchard Farm,3
 2025-10-02,Wellington-Napoleon,3,Orrick,0
-2025-10-02,Willard,3,Otterville,0
+2025-10-02,Stover,3,Otterville,0
 2025-10-02,Glendale,0,Ozark,3
 2025-10-02,Washington,1,Pacific,2
-2025-10-02,St. Joseph's Academy,2,Pacific,1
+2025-10-02,St. Francis Borgia,2,Pacific,1
 2025-10-02,Park Hill South,3,Park Hill,0
 2025-10-02,Westminster Christian Academy,3,Pattonville,0
 2025-10-02,North Platte,3,Penney,2
@@ -3968,19 +4089,20 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Kearney,3,Raytown South,0
 2025-10-02,Liberal,3,Rich Hill,0
 2025-10-02,Bell City,3,Risco,0
+2025-10-02,Union Star with King City,0,Rock Port,3
 2025-10-02,Oakville,3,Rockwood Summit,2
 2025-10-02,Jefferson City,3,Rolla,0
-2025-10-02,St. Charles,3,Ruskin,0
-2025-10-02,California,3,Sarcoxie,1
+2025-10-02,Truman,3,Ruskin,0
+2025-10-02,California,3,Russellville,1
 2025-10-02,Thayer,2,Salem,3
 2025-10-02,Marionville,3,Sarcoxie,1
 2025-10-02,Maryville,0,Savannah,3
 2025-10-02,Saxony Lutheran,2,Sikeston,0
-2025-10-02,Seneca,1,Sikeston,2
+2025-10-02,Scott City,1,Sikeston,2
 2025-10-02,Diamond,0,Skyline,3
 2025-10-02,Lincoln,3,Smithton,2
 2025-10-02,Trenton,3,South Harrison,0
-2025-10-02,Mound City,3,St. James,1
+2025-10-02,Mound City,3,South Holt,1
 2025-10-02,Lesterville,1,South Iron,3
 2025-10-02,Wheaton,1,Southwest (Washburn),3
 2025-10-02,Crane,0,Spokane,3
@@ -3989,21 +4111,23 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-02,Lafayette (St. Joseph),0,St. Pius X (Kansas City),3
 2025-10-02,Lee's Summit North,3,Staley,2
 2025-10-02,Potosi,3,Ste. Genevieve,0
+2025-10-02,Miller Career Academy with Sumner,0,STEAM Academy,3
 2025-10-02,Pleasant Hope,1,Stockton,3
-2025-10-02,Reeds Spring,0,Winona,3
-2025-10-02,Licking,0,Webb City,3
-2025-10-02,Couch,0,Wright City,3
+2025-10-02,Reeds Spring,0,Strafford,3
+2025-10-02,Licking,0,Sullivan,3
+2025-10-02,Couch,0,Summersville,3
 2025-10-02,Ft. Zumwalt North,0,Timberland,3
 2025-10-02,St. Michael the Archangel,3,University Academy Charter,0
 2025-10-02,Bismarck,3,Valley,0
 2025-10-02,Hancock,3,Valley Park,0
-2025-10-02,Barstow,3,Versailles,0
+2025-10-02,Barstow,3,Van Horn,0
 2025-10-02,Visitation Academy,3,Villa Duchesne,0
 2025-10-02,Holt,3,Warrenton,1
 2025-10-02,St. Paul Lutheran (Concordia),1,Warsaw,3
 2025-10-02,Kickapoo,3,Waynesville,2
 2025-10-02,Willard,2,Webb City,3
 2025-10-02,Kingston,1,West County,3
+2025-10-02,Tarkio with Fairfax,0,West Nodaway with Nodaway-Holt,3
 2025-10-02,Branson,0,West Plains,3
 2025-10-02,Fort Osage,3,William Chrisman,0
 2025-10-02,Green Ridge,3,Windsor,1
@@ -4012,7 +4136,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-03,Oak Ridge,1,Advance,3
 2025-10-03,Duchesne,0,Blair Oaks,2
 2025-10-03,Lutheran St. Charles,0,Blair Oaks,2
-2025-10-03,St. Clair,1,Bloomfield,3
+2025-10-03,Twin Rivers,1,Bloomfield,3
 2025-10-03,Crossroads College Preparatory,0,Brentwood,3
 2025-10-03,John Burroughs,0,Clayton,3
 2025-10-03,McKinley Classical Leadership,0,Collegiate School of Med-Bio Science,3
@@ -4021,20 +4145,21 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-03,Hogan Prep Academy Charter,0,Cristo Rey,3
 2025-10-03,Lutheran St. Charles,1,Duchesne,1
 2025-10-03,Chadwick,2,Everton,3
-2025-10-03,Willard,0,Fatima,3
+2025-10-03,Stover,0,Fatima,3
 2025-10-03,Lindbergh,2,Festus,0
 2025-10-03,Ft. Zumwalt North,0,Festus,2
 2025-10-03,Parkway South,1,Festus,1
 2025-10-03,Wright City,0,Ft. Zumwalt East,3
 2025-10-03,Lindbergh,2,Ft. Zumwalt North,0
 2025-10-03,Parkway South,0,Ft. Zumwalt North,2
-2025-10-03,Smithville,0,Gainesville,3
+2025-10-03,Seymour,0,Gainesville,3
 2025-10-03,Clarkton,1,Holcomb,3
 2025-10-03,Crane,3,Hurley,0
 2025-10-03,Bourbon,2,Kingston,3
 2025-10-03,Parkway South,1,Lindbergh,1
 2025-10-03,Jennings,0,Lutheran North,3
 2025-10-03,Bayless,0,Maplewood-Richmond Hts.,3
+2025-10-03,STEAM Academy,3,Miller Career Academy with Sumner,0
 2025-10-03,Visitation Academy,2,Nerinx Hall,3
 2025-10-03,Leopold,1,Notre Dame (Cape Girardeau),3
 2025-10-03,Savannah,2,Notre Dame de Sion,3
@@ -4044,10 +4169,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-03,Gateway Science Charter,1,Principia,3
 2025-10-03,Zalma,0,Puxico,3
 2025-10-03,McCluer North,3,Riverview Gardens,1
-2025-10-03,Summersville,3,Sweet Springs,2
+2025-10-03,South Pemiscot,3,Southland,2
 2025-10-03,School of the Ozarks,0,Spokane,3
 2025-10-03,Chamois,3,St. James,2
-2025-10-03,Belle,1,Warsaw,3
+2025-10-03,Belle,1,Steelville,3
 2025-10-03,Parkway West,2,Ursuline Academy,3
 2025-10-04,Clinton,0,Adrian,2
 2025-10-04,Lexington,0,Adrian,2
@@ -4075,6 +4200,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Niangua,1,Bradleyville,1
 2025-10-04,Thayer,2,Bradleyville,0
 2025-10-04,South Harrison,2,Brookfield,0
+2025-10-04,Union Star with King City,2,Brookfield,0
 2025-10-04,Orrick,0,Brookfield,2
 2025-10-04,Lutheran (Kansas City),0,Butler,2
 2025-10-04,Midway,0,Butler,2
@@ -4113,7 +4239,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Plato,2,Dixon,1
 2025-10-04,Seckman,2,Doniphan,0
 2025-10-04,Perryville,2,Doniphan,0
-2025-10-04,Seneca,1,Doniphan,1
+2025-10-04,Scott City,1,Doniphan,1
 2025-10-04,Fredericktown,2,Doniphan,0
 2025-10-04,Mountain Grove,2,Dora,0
 2025-10-04,Mansfield,0,Dora,2
@@ -4149,6 +4275,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Duchesne,0,Ft. Zumwalt North,2
 2025-10-04,Lesterville,1,Gainesville,1
 2025-10-04,Willow Springs,2,Gainesville,0
+2025-10-04,Collegiate School of Med-Bio Science,2,Gateway with Soldan International Studies,0
+2025-10-04,Cardinal Ritter,2,Gateway with Soldan International Studies,0
 2025-10-04,Lamar,0,Glendale,2
 2025-10-04,Fair Grove,1,Glendale,1
 2025-10-04,East Newton,0,Glendale,2
@@ -4240,10 +4368,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Thayer,2,Niangua,0
 2025-10-04,Rock Bridge,0,Nixa,2
 2025-10-04,Orrick,0,North Platte,2
+2025-10-04,Union Star with King City,2,North Platte,0
 2025-10-04,Sheldon,2,Northeast Vernon County,0
 2025-10-04,Windsor (Imperial),1,Northwest (Cedar Hill),1
 2025-10-04,Central (Cape Girardeau),2,Northwest (Cedar Hill),0
-2025-10-04,Seneca,1,Northwest (Cedar Hill),2
+2025-10-04,Scott City,1,Northwest (Cedar Hill),2
 2025-10-04,Clearwater,0,Northwest (Cedar Hill),2
 2025-10-04,Cameron,0,Oak Grove,2
 2025-10-04,Bishop LeBlond,1,Oak Grove,1
@@ -4260,7 +4389,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Holt,2,Parkway North,1
 2025-10-04,Lutheran St. Charles,2,Parkway South,1
 2025-10-04,Duchesne,2,Parkway South,1
-2025-10-04,Seneca,1,Perryville,1
+2025-10-04,Scott City,1,Perryville,1
 2025-10-04,Ste. Genevieve,2,Perryville,1
 2025-10-04,Wheaton,0,Pierce City,2
 2025-10-04,Thomas Jefferson Independent Day,0,Pierce City,2
@@ -4277,21 +4406,22 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Faith Christian Academy,2,Rich Hill,0
 2025-10-04,Holt,2,Ritenour,0
 2025-10-04,Mid-Buchanan,1,Rockwood Summit,1
-2025-10-04,Webb City,0,Rockwood Summit,2
+2025-10-04,Sullivan,0,Rockwood Summit,2
 2025-10-04,Liberty (Mountain View),0,Rockwood Summit,2
 2025-10-04,Washington,1,Rolla,1
 2025-10-04,Linn,1,Rolla,1
-2025-10-04,Webb City,2,Rolla,1
+2025-10-04,Sullivan,2,Rolla,1
 2025-10-04,Lesterville,0,Salem,2
 2025-10-04,Willow Springs,2,Salem,0
 2025-10-04,Gainesville,0,Salem,2
 2025-10-04,California,1,Santa Fe,1
-2025-10-04,South Iron,0,Seneca,2
-2025-10-04,Seneca,0,Seckman,2
+2025-10-04,South Iron,0,Scott City,2
+2025-10-04,Scott City,0,Seckman,2
 2025-10-04,Perryville,0,Seckman,2
 2025-10-04,Leopold,2,Seckman,1
 2025-10-04,Zalma,0,Senath-Hornersville,2
 2025-10-04,Oran,2,Senath-Hornersville,0
+2025-10-04,Union Star with King City,1,South Harrison,1
 2025-10-04,Ste. Genevieve,3,South Iron,0
 2025-10-04,Washington,2,Southern Boone,0
 2025-10-04,Linn,2,Southern Boone,0
@@ -4302,10 +4432,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,St. Michael the Archangel,2,St. Teresa's Academy,0
 2025-10-04,Staley,2,St. Teresa's Academy,1
 2025-10-04,St. Vincent,2,Ste. Genevieve,0
-2025-10-04,Capital City,1,Webb City,1
-2025-10-04,Liberty (Mountain View),1,Webb City,1
-2025-10-04,Eminence,1,Webb City,1
-2025-10-04,Washington,2,Webb City,1
+2025-10-04,Capital City,1,Sullivan,1
+2025-10-04,Liberty (Mountain View),1,Sullivan,1
+2025-10-04,Eminence,1,Sullivan,1
+2025-10-04,Washington,2,Sullivan,1
 2025-10-04,Visitation Academy,2,University City,0
 2025-10-04,Thomas Jefferson Independent Day,1,Verona,1
 2025-10-04,Santa Fe,0,Warrensburg,2
@@ -4313,7 +4443,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-04,Carl Junction,0,Webb City,3
 2025-10-04,Thomas Jefferson Independent Day,2,Wheaton,0
 2025-10-06,South Iron,0,Arcadia Valley,3
-2025-10-06,Savannah,2,Battle,3
+2025-10-06,Smith-Cotton,2,Battle,3
 2025-10-06,North Kansas City,0,Belton,3
 2025-10-06,Hurley,0,Billings,3
 2025-10-06,Metro,3,Bishop DuBourg,1
@@ -4357,10 +4487,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-06,Leeton,0,Green Ridge,3
 2025-10-06,Liberal,1,Greenfield,3
 2025-10-06,Francis Howell North,3,Hazelwood Central,0
-2025-10-06,Webb City,3,Herculaneum,0
-2025-10-06,Summersville,0,Holcomb,3
+2025-10-06,Sullivan,3,Herculaneum,0
+2025-10-06,South Pemiscot,0,Holcomb,3
 2025-10-06,Lesterville,0,Houston,3
-2025-10-06,St. Joseph's Academy,1,Incarnate Word Academy,3
+2025-10-06,St. Francis Borgia,1,Incarnate Word Academy,3
 2025-10-06,Farmington,0,Jackson,3
 2025-10-06,Central (Park Hills),0,Jefferson (Festus),3
 2025-10-06,Platte County,3,Kearney,2
@@ -4384,11 +4514,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-06,Columbia Independent,3,New Bloomfield,1
 2025-10-06,Miller,3,New Covenant Academy,2
 2025-10-06,McDonald County,2,New Heights Christian,3
-2025-10-06,Sweet Springs,0,North Pemiscot,3
+2025-10-06,Southland,0,North Pemiscot,3
 2025-10-06,Advance,0,Notre Dame (Cape Girardeau),3
 2025-10-06,St. Joseph's Academy,3,Notre Dame (St. Louis),0
-2025-10-06,St. Charles,1,Oak Park,3
-2025-10-06,Seneca,0,Oak Ridge,3
+2025-10-06,Truman,1,Oak Park,3
+2025-10-06,Scott City,0,Oak Ridge,3
 2025-10-06,Concordia,3,Orrick,0
 2025-10-06,Hillcrest,3,Parkview,1
 2025-10-06,Villa Duchesne,0,Parkway Central,3
@@ -4408,7 +4538,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-06,Kelly,0,Sikeston,3
 2025-10-06,Bunceton,0,Smithton,3
 2025-10-06,North Nodaway,1,South Harrison,3
-2025-10-06,St. Joseph Christian,3,St. James,0
+2025-10-06,St. Joseph Christian,3,South Holt,0
 2025-10-06,Eldon,3,Southern Boone,1
 2025-10-06,Forsyth,0,Spokane,3
 2025-10-06,Ft. Zumwalt East,1,St. Charles West,3
@@ -4418,12 +4548,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-06,Woodland,0,St. Vincent,3
 2025-10-06,Bismarck,3,Ste. Genevieve,0
 2025-10-06,Lift for Life Academy Charter,3,STEAM Academy,2
-2025-10-06,Diamond,0,Winona,3
+2025-10-06,Diamond,0,Strafford,3
 2025-10-06,Jasper,1,Thomas Jefferson Independent Day,3
-2025-10-06,Greenville,3,St. Clair,0
+2025-10-06,Greenville,3,Twin Rivers,0
 2025-10-06,Hazelwood East,3,University City,0
 2025-10-06,Valley Park,0,Veritas Christian Academy,3
-2025-10-06,Warsaw,3,Viburnum,1
+2025-10-06,Steelville,3,Viburnum,1
 2025-10-06,Fulton,0,Warrenton,3
 2025-10-06,Hermann,0,Washington,3
 2025-10-06,Marquette,3,Webster Groves,0
@@ -4433,12 +4563,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-06,Grandview,1,Winnetonka,3
 2025-10-06,Christian Fellowship Sr.,0,Wright City,3
 2025-10-07,Mehlville,3,Affton,0
+2025-10-07,Lakeland,1,Appleton City with Montrose,3
 2025-10-07,Stockton,2,Ash Grove,3
 2025-10-07,Mansfield,0,Ava,3
 2025-10-07,Couch,3,Bakersfield,1
 2025-10-07,Northeast Vernon County,1,Ballard,3
 2025-10-07,Bourbon,1,Belle,3
-2025-10-07,St. Clair,0,Bernie,3
+2025-10-07,Twin Rivers,0,Bernie,3
 2025-10-07,West Platte,0,Bishop LeBlond,3
 2025-10-07,West County,0,Bismarck,3
 2025-10-07,Helias Catholic,3,Blair Oaks,0
@@ -4461,12 +4592,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Christian Fellowship Sr.,1,Columbia Independent,3
 2025-10-07,Sweet Springs,2,Concordia,3
 2025-10-07,Greenfield,3,Conway,1
-2025-10-07,Sweet Springs,0,Cooter,3
+2025-10-07,Southland,0,Cooter,3
 2025-10-07,Nerinx Hall,0,Cor Jesu Academy,3
 2025-10-07,Maplewood-Richmond Hts.,3,Crossroads College Preparatory,0
 2025-10-07,St. Paul Lutheran (Farmington),0,Crystal City,3
 2025-10-07,Viburnum,0,Cuba,3
-2025-10-07,Summersville,3,Delta (Deering),1
+2025-10-07,South Pemiscot,3,Delta (Deering),1
 2025-10-07,Miller,3,Diamond,0
 2025-10-07,Plato,3,Dixon,1
 2025-10-07,Dexter,3,Doniphan,0
@@ -4496,7 +4627,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Owensville,0,Hermann,3
 2025-10-07,Rolla,0,Hickman,3
 2025-10-07,Logan-Rogersville,3,Hillcrest,0
-2025-10-07,Winona,2,Hollister,3
+2025-10-07,Strafford,2,Hollister,3
 2025-10-07,St. Charles West,0,Holt,3
 2025-10-07,Osceola,3,Jasper,2
 2025-10-07,Southern Boone,0,Jefferson City,3
@@ -4517,7 +4648,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Staley,0,Lee's Summit West,3
 2025-10-07,Woodland,0,Leopold,3
 2025-10-07,Francis Howell Central,0,Liberty (Wentzville),3
-2025-10-07,Wright City,0,Licking,3
+2025-10-07,Summersville,0,Licking,3
 2025-10-07,Herculaneum,2,Lift for Life Academy Charter,0
 2025-10-07,Sacred Heart,3,Lincoln,1
 2025-10-07,North Callaway,0,Linn,3
@@ -4539,6 +4670,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Tipton,3,New Bloomfield,0
 2025-10-07,Farmington,3,North County,1
 2025-10-07,Park Hill,3,North Kansas City,0
+2025-10-07,Union Star with King City,3,North Nodaway,0
 2025-10-07,Rockwood Summit,3,Northwest (Cedar Hill),0
 2025-10-07,Otterville,0,Northwest (Hughesville),3
 2025-10-07,St. Pius X (Festus),3,Notre Dame (Cape Girardeau),0
@@ -4547,7 +4679,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,St. Charles,0,Orchard Farm,3
 2025-10-07,Fatima,3,Osage,1
 2025-10-07,Central (Springfield),0,Ozark,3
-2025-10-07,Webb City,3,Pacific,1
+2025-10-07,Sullivan,3,Pacific,1
 2025-10-07,Oak Park,0,Park Hill South,3
 2025-10-07,Webb City,3,Parkview,0
 2025-10-07,Parkway Central,3,Parkway North,1
@@ -4561,20 +4693,21 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Knob Noster,2,Richmond,3
 2025-10-07,North Pemiscot,1,Risco,3
 2025-10-07,Camdenton,0,Rock Bridge,3
-2025-10-07,Jennings,0,Springfield Catholic,3
-2025-10-07,Eugene,0,Sarcoxie,3
+2025-10-07,Tarkio with Fairfax,0,Rock Port,3
+2025-10-07,Jennings,0,Rosati-Kain,3
+2025-10-07,Eugene,0,Russellville,3
 2025-10-07,St. Paul Lutheran (Concordia),1,Santa Fe,3
-2025-10-07,Union,0,School of the Ozarks,3
-2025-10-07,Clearwater,0,Seneca,3
+2025-10-07,Sparta,0,School of the Ozarks,3
+2025-10-07,Clearwater,0,Scott City,3
 2025-10-07,East Newton,3,Seneca,0
-2025-10-07,Koshkonong,1,Smithville,3
+2025-10-07,Koshkonong,1,Seymour,3
 2025-10-07,Golden City,2,Sheldon,3
-2025-10-07,Willard,3,Smithton,1
-2025-10-07,Winnetonka,0,Sparta,3
-2025-10-07,North Platte,0,St. James,3
+2025-10-07,Stover,3,Smithton,1
+2025-10-07,Winnetonka,0,Smithville,3
+2025-10-07,North Platte,0,South Holt,3
 2025-10-07,Ellington,3,South Iron,1
 2025-10-07,Union,1,St. Clair,3
-2025-10-07,Festus,0,St. Joseph's Academy,3
+2025-10-07,Festus,0,St. Francis Borgia,3
 2025-10-07,New Haven,3,St. James,0
 2025-10-07,Summit Christian Academy,0,St. Michael the Archangel,3
 2025-10-07,Fredericktown,0,Ste. Genevieve,3
@@ -4582,14 +4715,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-07,Ft. Zumwalt East,0,Timberland,3
 2025-10-07,Lathrop,1,Trenton,3
 2025-10-07,Ft. Zumwalt West,3,Troy Buchanan,0
-2025-10-07,Belton,3,St. Charles,0
-2025-10-07,Versailles,2,University Academy Charter,3
+2025-10-07,Belton,3,Truman,0
+2025-10-07,Van Horn,2,University Academy Charter,3
 2025-10-07,Incarnate Word Academy,3,Ursuline Academy,2
 2025-10-07,Valley,0,Valle Catholic,3
 2025-10-07,Brentwood,3,Valley Park,0
 2025-10-07,New Heights Christian,3,Verona,0
 2025-10-07,Boonville,3,Versailles,1
 2025-10-07,North Point,3,Washington,0
+2025-10-07,Mound City,3,West Nodaway with Nodaway-Holt,0
 2025-10-07,Neosho,0,Willard,3
 2025-10-07,Winona,3,Willow Springs,1
 2025-10-07,La Monte,0,Windsor,3
@@ -4607,8 +4741,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-08,Battle,0,Fatima,3
 2025-10-08,Greenwood,0,Fordland,3
 2025-10-08,Ft. Zumwalt North,1,Francis Howell North,3
+2025-10-08,Roosevelt,0,Gateway with Soldan International Studies,3
 2025-10-08,Crystal City,3,Grandview (Hillsboro),0
-2025-10-08,Willard,2,Green Ridge,0
+2025-10-08,Stover,2,Green Ridge,0
 2025-10-08,Northwest (Hughesville),2,Green Ridge,0
 2025-10-08,Otterville,2,Green Ridge,0
 2025-10-08,Cristo Rey,3,Guadalupe Centers Charter,1
@@ -4632,15 +4767,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-08,Francis Howell Central,3,Pattonville,1
 2025-10-08,Northwest (Cedar Hill),0,Perryville,3
 2025-10-08,Maysville,0,Plattsburg,3
-2025-10-08,Saxony Lutheran,3,Seneca,0
+2025-10-08,Saxony Lutheran,3,Scott City,0
 2025-10-08,North County,1,Seckman,3
-2025-10-08,Oak Grove,3,Savannah,0
-2025-10-08,Willard,2,Smithton,0
+2025-10-08,Oak Grove,3,Smith-Cotton,0
+2025-10-08,Stover,2,Smithton,0
 2025-10-08,KIPP KC Legacy,3,Southeast,1
 2025-10-08,St. Joseph's Academy,3,St. Dominic,2
 2025-10-08,Nerinx Hall,0,St. Pius X (Festus),3
 2025-10-08,University City,0,STEAM Academy,3
-2025-10-08,Dixon,0,Warsaw,3
+2025-10-08,Dixon,0,Steelville,3
 2025-10-08,Lutheran St. Charles,0,Timberland,3
 2025-10-08,Warsaw,1,Tipton,3
 2025-10-08,Notre Dame (St. Louis),0,Ursuline Academy,3
@@ -4653,7 +4788,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,Camdenton,3,Battle,0
 2025-10-09,Metro,3,Bayless,0
 2025-10-09,Richland (Essex),0,Bell City,3
-2025-10-09,Warsaw,2,Belle,3
+2025-10-09,Steelville,2,Belle,3
 2025-10-09,Ruskin,0,Belton,3
 2025-10-09,New Covenant Academy,3,Billings,1
 2025-10-09,Duchesne,3,Bishop DuBourg,0
@@ -4669,8 +4804,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,El Dorado Springs,0,Butler,3
 2025-10-09,St. Pius X (Kansas City),3,Cameron,0
 2025-10-09,Holcomb,0,Campbell,3
-2025-10-09,Savannah,0,Capital City,3
-2025-10-09,Waynesville,0,Cardinal Ritter,3
+2025-10-09,Smith-Cotton,0,Capital City,3
+2025-10-09,Vashon,0,Cardinal Ritter,3
 2025-10-09,Marshfield,3,Carl Junction,1
 2025-10-09,Mt. Vernon,3,Cassville,0
 2025-10-09,Kelly,3,Charleston,0
@@ -4720,10 +4855,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,North Platte,0,Lawson,3
 2025-10-09,Lee's Summit North,3,Lee's Summit,1
 2025-10-09,Clearwater,0,Lesterville,3
+2025-10-09,Appleton City with Montrose,0,Liberal,3
 2025-10-09,Ft. Zumwalt West,3,Liberty (Wentzville),1
 2025-10-09,Sacred Heart,2,Lincoln,0
+2025-10-09,Academie Lafayette with DeLaSalle Charter,0,Lincoln College Prep,3
 2025-10-09,Eureka,3,Lindbergh,1
 2025-10-09,Bolivar,0,Logan-Rogersville,3
+2025-10-09,Miller Career Academy with Sumner,0,Lutheran North,3
 2025-10-09,Windsor (Imperial),2,Lutheran South,0
 2025-10-09,Rockwood Summit,2,Lutheran South,0
 2025-10-09,Sikeston,0,Malden,3
@@ -4747,34 +4885,36 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,Greenfield,3,Northeast Vernon County,0
 2025-10-09,Hazelwood Central,0,Northwest (Cedar Hill),3
 2025-10-09,Smithton,0,Northwest (Hughesville),2
-2025-10-09,Willard,2,Northwest (Hughesville),0
+2025-10-09,Stover,2,Northwest (Hughesville),0
 2025-10-09,Central (New Madrid County),0,Oak Ridge,3
 2025-10-09,Kirkwood,3,Oakville,1
 2025-10-09,Clinton,0,Odessa,3
 2025-10-09,Ft. Zumwalt East,0,Orchard Farm,3
 2025-10-09,Hallsville,0,Osage,3
 2025-10-09,Rich Hill,0,Osceola,3
-2025-10-09,Willard,2,Otterville,0
+2025-10-09,Stover,2,Otterville,0
 2025-10-09,Union,3,Owensville,1
 2025-10-09,Webb City,0,Ozark,3
 2025-10-09,Central (St. Joseph),0,Park Hill,3
 2025-10-09,North Kansas City,0,Park Hill South,3
 2025-10-09,Riverview Gardens,0,Parkway South,3
 2025-10-09,Clayton,1,Pattonville,3
-2025-10-09,Versailles,0,Pembroke Hill,3
+2025-10-09,Van Horn,0,Pembroke Hill,3
 2025-10-09,Spokane,3,Pierce City,1
 2025-10-09,Crane,3,Pleasant Hope,2
 2025-10-09,Columbia Independent,3,Prairie Home,0
 2025-10-09,Lee's Summit West,3,Raymore-Peculiar,0
-2025-10-09,St. Charles,2,Raytown,3
-2025-10-09,Sparta,3,Raytown South,0
+2025-10-09,Truman,2,Raytown,3
+2025-10-09,Smithville,3,Raytown South,0
 2025-10-09,Fair Grove,3,Reeds Spring,0
 2025-10-09,Carthage,2,Republic,3
 2025-10-09,Lexington,3,Richmond,1
 2025-10-09,Gideon,3,Risco,0
+2025-10-09,West Nodaway with Nodaway-Holt,0,Rock Port,3
 2025-10-09,Windsor (Imperial),0,Rockwood Summit,2
-2025-10-09,Villa Duchesne,3,Springfield Catholic,0
-2025-10-09,Linn,3,Sarcoxie,1
+2025-10-09,Valley Park,3,Roosevelt,0
+2025-10-09,Villa Duchesne,3,Rosati-Kain,0
+2025-10-09,Linn,3,Russellville,1
 2025-10-09,Licking,3,Salem,0
 2025-10-09,Stockton,1,Sarcoxie,3
 2025-10-09,Chillicothe,3,Savannah,1
@@ -4782,7 +4922,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,Hume,3,Sheldon,0
 2025-10-09,Leeton,0,Sherwood,3
 2025-10-09,Marionville,0,Skyline,3
-2025-10-09,St. Clair,3,Sweet Springs,0
+2025-10-09,Twin Rivers,3,Southland,0
 2025-10-09,Purdy,1,Southwest (Washburn),3
 2025-10-09,Parkway North,1,St. Charles West,3
 2025-10-09,St. James,0,St. Clair,3
@@ -4791,13 +4931,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-09,Notre Dame de Sion,0,St. Teresa's Academy,3
 2025-10-09,Blue Springs South,1,Staley,3
 2025-10-09,Central (Park Hills),0,Ste. Genevieve,3
-2025-10-09,Forsyth,0,Winona,3
-2025-10-09,Hermann,1,Webb City,3
-2025-10-09,Eminence,3,Wright City,0
+2025-10-09,Forsyth,0,Strafford,3
+2025-10-09,Hermann,1,Sullivan,3
+2025-10-09,Eminence,3,Summersville,0
 2025-10-09,University Academy Charter,0,Summit Christian Academy,3
 2025-10-09,Bunceton,0,Sweet Springs,3
 2025-10-09,Verona,0,Thomas Jefferson Independent Day,3
 2025-10-09,Eugene,0,Tipton,3
+2025-10-09,South Holt,3,Union Star with King City,1
 2025-10-09,Eldon,3,Versailles,0
 2025-10-09,John Burroughs,3,Visitation Academy,1
 2025-10-09,Harrisonville,3,Warrensburg,0
@@ -4821,11 +4962,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-10,Visitation Academy,3,Clayton,2
 2025-10-10,Bayless,3,Crossroads College Preparatory,1
 2025-10-10,Laquey,3,Dixon,2
-2025-10-10,Smithville,0,Dora,3
+2025-10-10,Seymour,0,Dora,3
 2025-10-10,Arcadia Valley,0,Ellington,3
 2025-10-10,Ozark,2,Eureka,1
 2025-10-10,Nixa,2,Eureka,0
 2025-10-10,New Covenant Academy,3,Everton,0
+2025-10-10,Confluence Prep Academy Charter with Grand Center Arts Charter,2,Gateway with Soldan International Studies,0
 2025-10-10,Brentwood,3,Hancock,0
 2025-10-10,Affton,3,Hazelwood West,2
 2025-10-10,Park Hill South,1,Lafayette (Wildwood),2
@@ -4834,12 +4976,13 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-10,Ladue Horton Watkins,1,MICDS,3
 2025-10-10,Sheldon,1,Northeast Vernon County,3
 2025-10-10,Meadow Heights,3,Oran,0
-2025-10-10,St. Joseph's Academy,1,Ozark,2
-2025-10-10,St. Joseph's Academy,0,Park Hill South,2
+2025-10-10,St. Francis Borgia,1,Ozark,2
+2025-10-10,St. Francis Borgia,0,Park Hill South,2
 2025-10-10,KIPP St. Louis Sr.,0,Principia,3
 2025-10-10,Greenville,0,Puxico,3
 2025-10-10,Zalma,2,Richland (Essex),3
-2025-10-10,Hurley,0,Union,3
+2025-10-10,Normandy Collaborative,3,Roosevelt,0
+2025-10-10,Hurley,0,Sparta,3
 2025-10-10,Rockwood Summit,3,Webster Groves,2
 2025-10-10,Exeter,2,Wheaton,3
 2025-10-10,Westminster Christian Academy,3,Whitfield,0
@@ -4852,6 +4995,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,STEAM Academy,0,Affton,2
 2025-10-11,Oak Ridge,2,Affton,0
 2025-10-11,Ritenour,0,Affton,2
+2025-10-11,Archie,2,Appleton City with Montrose,0
+2025-10-11,Northland Christian,2,Appleton City with Montrose,0
+2025-10-11,Leeton,0,Appleton City with Montrose,2
+2025-10-11,Lakeland,0,Appleton City with Montrose,2
+2025-10-11,Holden,0,Appleton City with Montrose,2
 2025-10-11,Leeton,0,Archie,2
 2025-10-11,Northland Christian,1,Archie,1
 2025-10-11,Sherwood,0,Archie,2
@@ -4864,18 +5012,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Jasper,1,Billings,1
 2025-10-11,Conway,0,Billings,2
 2025-10-11,School of the Ozarks,1,Billings,1
-2025-10-11,Sarcoxie,2,Billings,0
+2025-10-11,Russellville,2,Billings,0
 2025-10-11,Pembroke Hill,1,Bishop LeBlond,2
 2025-10-11,Bunker,0,Bismarck,2
 2025-10-11,St. Paul Lutheran (Farmington),0,Bismarck,2
-2025-10-11,Smithville,1,Blue Eye,1
+2025-10-11,Seymour,1,Blue Eye,1
 2025-10-11,Niangua,0,Blue Eye,2
 2025-10-11,Mansfield,0,Blue Eye,2
 2025-10-11,Fordland,2,Blue Eye,1
 2025-10-11,Gainesville,0,Blue Eye,2
 2025-10-11,Butler,2,Bolivar,0
 2025-10-11,El Dorado Springs,2,Bolivar,1
-2025-10-11,Winona,2,Boonville,0
+2025-10-11,Strafford,2,Boonville,0
 2025-10-11,Eugene,0,Boonville,2
 2025-10-11,Fulton,0,Boonville,2
 2025-10-11,Montgomery County,0,Boonville,2
@@ -4900,11 +5048,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Bolivar,0,Clinton,2
 2025-10-11,Harrisonville,0,Clinton,2
 2025-10-11,Northwest (Hughesville),0,Cole Camp,2
-2025-10-11,Willard,1,Cole Camp,2
+2025-10-11,Stover,1,Cole Camp,2
 2025-10-11,Lone Jack,1,Concordia,1
 2025-10-11,Orrick,0,Concordia,2
 2025-10-11,St. Paul Lutheran (Concordia),2,Concordia,2
 2025-10-11,Sweet Springs,0,Concordia,2
+2025-10-11,Gateway Science Charter,2,Confluence Prep Academy Charter with Grand Center Arts Charter,0
 2025-10-11,Jasper,2,Conway,0
 2025-10-11,School of the Ozarks,1,Conway,1
 2025-10-11,Sweet Springs,0,Crest Ridge,2
@@ -4925,26 +5074,26 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Calvary Lutheran,0,Eldon,2
 2025-10-11,Licking,0,Eldon,2
 2025-10-11,Eugene,0,Eldon,2
-2025-10-11,Winona,1,Eldon,2
-2025-10-11,Winona,2,Eugene,0
+2025-10-11,Strafford,1,Eldon,2
+2025-10-11,Strafford,2,Eugene,0
 2025-10-11,Central (Springfield),0,Eureka,2
 2025-10-11,Bishop LeBlond,2,Excelsior Springs,0
 2025-10-11,Pembroke Hill,2,Excelsior Springs,0
 2025-10-11,Lebanon,2,Fatima,0
 2025-10-11,Leopold,0,Festus,3
 2025-10-11,Plato,0,Fordland,2
-2025-10-11,Smithville,0,Fordland,2
+2025-10-11,Seymour,0,Fordland,2
 2025-10-11,Gainesville,0,Fordland,2
 2025-10-11,Timberland,2,Ft. Zumwalt South,0
 2025-10-11,Troy Buchanan,1,Ft. Zumwalt South,1
 2025-10-11,Lutheran South,1,Ft. Zumwalt South,1
 2025-10-11,Notre Dame (Cape Girardeau),2,Ft. Zumwalt South,0
-2025-10-11,Winona,2,Fulton,0
+2025-10-11,Strafford,2,Fulton,0
 2025-10-11,Eugene,0,Fulton,2
 2025-10-11,Licking,1,Fulton,2
 2025-10-11,Plato,0,Gainesville,2
-2025-10-11,Smithville,0,Gainesville,2
-2025-10-11,Sarcoxie,1,Greenfield,1
+2025-10-11,Seymour,0,Gainesville,2
+2025-10-11,Russellville,1,Greenfield,1
 2025-10-11,Pleasant Hope,0,Greenfield,2
 2025-10-11,Marionville,2,Greenfield,0
 2025-10-11,Lockwood,2,Greenfield,0
@@ -4975,7 +5124,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,School of the Ozarks,1,Jasper,1
 2025-10-11,Logan-Rogersville,1,Jefferson City,2
 2025-10-11,Lafayette (Wildwood),2,Jefferson City,0
-2025-10-11,St. Joseph's Academy,2,Jefferson City,1
+2025-10-11,St. Francis Borgia,2,Jefferson City,1
 2025-10-11,McKinley Classical Leadership,2,Jennings,0
 2025-10-11,St. Teresa's Academy,2,Joplin,1
 2025-10-11,Raymore-Peculiar,2,Joplin,0
@@ -5012,7 +5161,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Valle Catholic,0,Lindbergh,2
 2025-10-11,Nerinx Hall,2,Lindbergh,1
 2025-10-11,Spokane,2,Lockwood,0
-2025-10-11,Sarcoxie,2,Lockwood,0
+2025-10-11,Russellville,2,Lockwood,0
 2025-10-11,Stockton,0,Lockwood,2
 2025-10-11,Houston,1,Lockwood,1
 2025-10-11,Marionville,0,Lockwood,2
@@ -5022,9 +5171,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Santa Fe,0,Lone Jack,2
 2025-10-11,KIPP St. Louis Sr.,0,Lutheran North,2
 2025-10-11,Springfield Catholic,0,Lutheran St. Charles,2
-2025-10-11,Smithville,2,Mansfield,0
+2025-10-11,Seymour,2,Mansfield,0
 2025-10-11,Niangua,0,Mansfield,2
-2025-10-11,Sarcoxie,0,Marionville,2
+2025-10-11,Russellville,0,Marionville,2
 2025-10-11,Pleasant Hope,0,Marionville,2
 2025-10-11,Lebanon,1,Marshfield,1
 2025-10-11,Fatima,0,Marshfield,2
@@ -5039,13 +5188,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Notre Dame (Cape Girardeau),2,Mehlville,0
 2025-10-11,Sherwood,2,Midway,0
 2025-10-11,Northland Christian,2,Midway,0
+2025-10-11,Confluence Prep Academy Charter with Grand Center Arts Charter,2,Miller Career Academy with Sumner,0
 2025-10-11,Calvary Lutheran,1,Montgomery County,1
 2025-10-11,Valle Catholic,2,Nerinx Hall,0
 2025-10-11,Saxony Lutheran,1,Nerinx Hall,2
-2025-10-11,Smithville,2,Niangua,0
+2025-10-11,Seymour,2,Niangua,0
 2025-10-11,Lutheran St. Charles,0,Nixa,2
-2025-10-11,St. Joseph's Academy,1,Nixa,2
-2025-10-11,Warsaw,1,North Callaway,1
+2025-10-11,St. Francis Borgia,1,Nixa,2
+2025-10-11,Steelville,1,North Callaway,1
 2025-10-11,Dixon,0,North Callaway,2
 2025-10-11,Cuba,2,North Callaway,0
 2025-10-11,Sacred Heart,1,Northwest (Hughesville),2
@@ -5061,29 +5211,29 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Lutheran South,0,Parkway West,2
 2025-10-11,Timberland,2,Parkway West,0
 2025-10-11,Notre Dame (Cape Girardeau),0,Parkway West,2
-2025-10-11,Sarcoxie,2,Pleasant Hope,0
+2025-10-11,Russellville,2,Pleasant Hope,0
 2025-10-11,St. Teresa's Academy,0,Raymore-Peculiar,2
 2025-10-11,KIPP St. Louis Sr.,0,Ritenour,2
 2025-10-11,Lutheran North,1,Ritenour,1
 2025-10-11,University City,0,Ritenour,2
 2025-10-11,West Platte,0,Rock Port,3
 2025-10-11,University Academy Charter,0,Rock Port,3
-2025-10-11,Spokane,0,Sarcoxie,2
+2025-10-11,Spokane,0,Russellville,2
 2025-10-11,Sweet Springs,0,Santa Fe,2
 2025-10-11,Wellington-Napoleon,1,Santa Fe,1
-2025-10-11,Sparta,2,Savannah,0
+2025-10-11,Smithville,2,Savannah,0
 2025-10-11,Pembroke Hill,1,Savannah,1
 2025-10-11,Sacred Heart,2,Smithton,0
-2025-10-11,Bishop LeBlond,2,Sparta,0
-2025-10-11,Pembroke Hill,1,Sparta,1
+2025-10-11,Bishop LeBlond,2,Smithville,0
+2025-10-11,Pembroke Hill,1,Smithville,1
 2025-10-11,Stockton,0,Spokane,2
 2025-10-11,School of the Ozarks,0,Spokane,2
 2025-10-11,Waynesville,2,St. Clair,0
 2025-10-11,Rolla,1,St. Clair,2
-2025-10-11,Cuba,1,Warsaw,1
-2025-10-11,Bourbon,0,Warsaw,2
-2025-10-11,Sacred Heart,0,Willard,2
-2025-10-11,Calvary Lutheran,0,Winona,2
+2025-10-11,Cuba,1,Steelville,1
+2025-10-11,Bourbon,0,Steelville,2
+2025-10-11,Sacred Heart,0,Stover,2
+2025-10-11,Calvary Lutheran,0,Strafford,2
 2025-10-11,Wellington-Napoleon,2,Sweet Springs,0
 2025-10-11,Lutheran South,1,Timberland,1
 2025-10-11,Troy Buchanan,0,Timberland,2
@@ -5091,9 +5241,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-11,Brookfield,1,Trenton,1
 2025-10-11,Maysville,1,Trenton,1
 2025-10-11,Lutheran South,1,Troy Buchanan,1
-2025-10-11,Greenville,2,St. Clair,1
-2025-10-11,Clearwater,0,St. Clair,2
-2025-10-11,Puxico,2,St. Clair,0
+2025-10-11,Greenville,2,Twin Rivers,1
+2025-10-11,Clearwater,0,Twin Rivers,2
+2025-10-11,Puxico,2,Twin Rivers,0
 2025-10-11,West Platte,3,University Academy Charter,0
 2025-10-11,KIPP St. Louis Sr.,0,University City,2
 2025-10-11,Lutheran North,2,University City,0
@@ -5140,7 +5290,8 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-13,Mansfield,0,Fordland,3
 2025-10-13,Francis Howell North,2,Francis Howell,3
 2025-10-13,Ft. Zumwalt North,1,Francis Howell Central,3
-2025-10-13,Sweet Springs,0,Gideon,3
+2025-10-13,Maplewood-Richmond Hts.,3,Gateway with Soldan International Studies,0
+2025-10-13,Southland,0,Gideon,3
 2025-10-13,Marshfield,1,Glendale,3
 2025-10-13,Lockwood,3,Golden City,0
 2025-10-13,Park Hill South,2,Grain Valley,3
@@ -5164,13 +5315,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-13,Northwest (Cedar Hill),0,Lindbergh,3
 2025-10-13,Fulton,2,Linn,3
 2025-10-13,Niangua,3,Lutie,0
-2025-10-13,Summersville,0,Malden,3
+2025-10-13,South Pemiscot,0,Malden,3
 2025-10-13,St. Dominic,0,Marquette,3
+2025-10-13,Union Star with King City,0,Maysville,3
 2025-10-13,Hazelwood West,3,McCluer North,0
 2025-10-13,Warrenton,3,Mexico,0
 2025-10-13,Clever,3,Mountain Grove,1
 2025-10-13,Prairie Home,1,New Bloomfield,3
-2025-10-13,Union,0,New Covenant Academy,3
+2025-10-13,Sparta,0,New Covenant Academy,3
 2025-10-13,Lesterville,0,North County,3
 2025-10-13,Hogan Prep Academy Charter,1,Northeast (Kansas City),3
 2025-10-13,Plattsburg,1,Northland Christian,3
@@ -5188,20 +5340,21 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-13,Notre Dame (Cape Girardeau),3,Poplar Bluff,0
 2025-10-13,Holden,3,Richmond,1
 2025-10-13,Lutheran St. Charles,2,Rockwood Summit,3
+2025-10-13,Gateway Science Charter,3,Roosevelt,0
 2025-10-13,Plato,1,Salem,3
 2025-10-13,Purdy,3,Sheldon,1
 2025-10-13,Butler,3,Sherwood,1
-2025-10-13,Willard,1,Skyline,3
-2025-10-13,Eldon,3,Savannah,0
+2025-10-13,Stover,1,Skyline,3
+2025-10-13,Eldon,3,Smith-Cotton,0
 2025-10-13,Maryville,3,South Harrison,0
 2025-10-13,Hurley,0,Southwest (Washburn),3
 2025-10-13,Republic,3,Springfield Catholic,0
-2025-10-13,Union,0,St. Joseph's Academy,3
+2025-10-13,Union,0,St. Francis Borgia,3
 2025-10-13,Mound City,1,St. Joseph Christian,3
 2025-10-13,Staley,1,St. Michael the Archangel,3
 2025-10-13,Hazelwood East,3,STEAM Academy,1
-2025-10-13,Cuba,3,Warsaw,0
-2025-10-13,Washington,1,Webb City,3
+2025-10-13,Cuba,3,Steelville,0
+2025-10-13,Washington,1,Sullivan,3
 2025-10-13,Doniphan,0,Thayer,3
 2025-10-13,Lincoln,0,Tipton,3
 2025-10-13,Ft. Zumwalt South,1,Troy Buchanan,3
@@ -5217,6 +5370,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Versailles,0,Adrian,3
 2025-10-14,Bloomfield,0,Advance,3
 2025-10-14,Hazelwood Central,0,Affton,3
+2025-10-14,Jasper,3,Appleton City with Montrose,0
 2025-10-14,West County,0,Arcadia Valley,2
 2025-10-14,Valle Catholic,2,Arcadia Valley,0
 2025-10-14,Lakeland,0,Archie,3
@@ -5230,7 +5384,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Capital City,3,Blair Oaks,2
 2025-10-14,Staley,1,Blue Springs,3
 2025-10-14,Raymore-Peculiar,3,Blue Springs South,0
-2025-10-14,Warsaw,3,Bourbon,0
+2025-10-14,Steelville,3,Bourbon,0
 2025-10-14,North Callaway,3,Bowling Green,0
 2025-10-14,Hillcrest,0,Branson,3
 2025-10-14,Mexico,3,Brookfield,1
@@ -5238,14 +5392,14 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Columbia Independent,3,Bunceton,1
 2025-10-14,Houston,2,Cabool,3
 2025-10-14,Pleasant Hill,3,Center,0
-2025-10-14,Seneca,1,Central (New Madrid County),3
+2025-10-14,Scott City,1,Central (New Madrid County),3
 2025-10-14,Waynesville,3,Central (Springfield),0
 2025-10-14,Park Hill South,3,Central (St. Joseph),0
 2025-10-14,Oran,3,Charleston,0
 2025-10-14,St. Joseph Christian,0,Chillicothe,3
 2025-10-14,Northwest (Cedar Hill),3,Clayton,2
-2025-10-14,St. Clair,3,Clearwater,0
-2025-10-14,Winona,3,Clever,0
+2025-10-14,Twin Rivers,3,Clearwater,0
+2025-10-14,Strafford,3,Clever,0
 2025-10-14,Warrensburg,1,Clinton,3
 2025-10-14,Smithton,0,Cole Camp,3
 2025-10-14,Gateway Science Charter,0,Collegiate School of Med-Bio Science,3
@@ -5274,6 +5428,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Washington,2,Ft. Zumwalt North,3
 2025-10-14,Francis Howell Central,1,Ft. Zumwalt West,3
 2025-10-14,Bradleyville,0,Gainesville,3
+2025-10-14,Bishop DuBourg,3,Gateway with Soldan International Studies,0
 2025-10-14,North Pemiscot,1,Gideon,3
 2025-10-14,Kickapoo,3,Glendale,0
 2025-10-14,Wheaton,3,Golden City,0
@@ -5297,7 +5452,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Bismarck,2,Kingston,0
 2025-10-14,North County,2,Kingston,0
 2025-10-14,Centralia,0,Kirksville,3
-2025-10-14,Savannah,3,Knob Noster,2
+2025-10-14,Smith-Cotton,3,Knob Noster,2
 2025-10-14,Dora,3,Koshkonong,0
 2025-10-14,Lincoln,3,La Monte,0
 2025-10-14,Parkway West,3,Ladue Horton Watkins,2
@@ -5328,7 +5483,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Christian Fellowship Sr.,0,Montgomery County,3
 2025-10-14,Seneca,0,Mt. Vernon,3
 2025-10-14,East Newton,0,Nevada,3
-2025-10-14,Sarcoxie,3,New Bloomfield,0
+2025-10-14,Russellville,3,New Bloomfield,0
 2025-10-14,Blue Eye,0,New Covenant Academy,3
 2025-10-14,St. Clair,3,New Haven,0
 2025-10-14,Pleasant Hope,3,Niangua,0
@@ -5349,12 +5504,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Grain Valley,3,Ruskin,0
 2025-10-14,Northland Christian,0,Savannah,3
 2025-10-14,Poplar Bluff,0,Saxony Lutheran,3
-2025-10-14,Bakersfield,3,Smithville,1
+2025-10-14,Bakersfield,3,Seymour,1
 2025-10-14,Ballard,1,Sheldon,3
 2025-10-14,Kennett,3,Sikeston,1
-2025-10-14,Kearney,1,Sparta,3
+2025-10-14,Kearney,1,Smithville,3
 2025-10-14,Boonville,0,Southern Boone,3
-2025-10-14,Mansfield,0,Union,3
+2025-10-14,Mansfield,0,Sparta,3
 2025-10-14,Fordland,0,Spokane,3
 2025-10-14,Hollister,3,Springfield Catholic,1
 2025-10-14,St. Charles West,2,St. Charles,3
@@ -5362,14 +5517,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Wellington-Napoleon,1,St. Paul Lutheran (Concordia),3
 2025-10-14,Valley,0,Ste. Genevieve,2
 2025-10-14,Pierce City,2,Stockton,3
-2025-10-14,Green Ridge,0,Willard,3
-2025-10-14,Owensville,0,Webb City,3
-2025-10-14,Plato,0,Wright City,3
-2025-10-14,Versailles,0,Summit Christian Academy,3
+2025-10-14,Green Ridge,0,Stover,3
+2025-10-14,Owensville,0,Sullivan,3
+2025-10-14,Plato,0,Summersville,3
+2025-10-14,Van Horn,0,Summit Christian Academy,3
+2025-10-14,South Holt,3,Tarkio with Fairfax,2
 2025-10-14,Ft. Zumwalt South,0,Timberland,3
 2025-10-14,Bishop LeBlond,3,Trenton,0
 2025-10-14,Francis Howell North,0,Troy Buchanan,3
-2025-10-14,William Chrisman,3,St. Charles,0
+2025-10-14,William Chrisman,3,Truman,0
 2025-10-14,Barstow,3,University Academy Charter,0
 2025-10-14,Ellington,3,Viburnum,0
 2025-10-14,Veritas Christian Academy,1,Villa Duchesne,3
@@ -5379,6 +5535,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-14,Neosho,1,Webb City,3
 2025-10-14,Windsor (Imperial),1,Webster Groves,4
 2025-10-14,Valle Catholic,2,West County,0
+2025-10-14,Union Star with King City,0,West Nodaway with Nodaway-Holt,3
 2025-10-14,John Burroughs,3,Whitfield,0
 2025-10-14,Republic,3,Willard,2
 2025-10-14,Mountain Grove,2,Willow Springs,3
@@ -5413,6 +5570,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-15,Campbell,0,Malden,3
 2025-10-15,University City,3,McCluer North,2
 2025-10-15,Rockwood Summit,3,Mehlville,1
+2025-10-15,Vashon,0,Miller Career Academy with Sumner,3
 2025-10-15,Lutheran St. Charles,3,Nerinx Hall,1
 2025-10-15,Central (Park Hills),1,North County,2
 2025-10-15,Francis Howell North,0,North Point,3
@@ -5422,18 +5580,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-15,Parkway Central,1,Parkway West,3
 2025-10-15,Woodland,3,Richland (Essex),0
 2025-10-15,Lift for Life Academy Charter,0,Ritenour,3
-2025-10-15,Bishop DuBourg,3,Springfield Catholic,1
-2025-10-15,Bunceton,0,Sarcoxie,3
-2025-10-15,East Prairie,0,Seneca,3
+2025-10-15,Bishop DuBourg,3,Rosati-Kain,1
+2025-10-15,Bunceton,0,Russellville,3
+2025-10-15,East Prairie,0,Scott City,3
 2025-10-15,Portageville,3,Senath-Hornersville,0
 2025-10-15,Duchesne,3,St. Charles,0
-2025-10-15,St. Joseph's Academy,1,St. Pius X (Festus),3
+2025-10-15,St. Francis Borgia,1,St. Pius X (Festus),3
 2025-10-15,Leopold,2,St. Vincent,3
 2025-10-15,La Monte,1,Sweet Springs,3
 2025-10-15,Windsor,0,Sweet Springs,3
 2025-10-15,West County,1,Valley,2
 2025-10-15,McKinley Classical Leadership,0,Valley Park,3
 2025-10-15,North Callaway,2,Wright City,3
+2025-10-16,KIPP KC Legacy,3,Academie Lafayette with DeLaSalle Charter,0
 2025-10-16,Bernie,1,Advance,3
 2025-10-16,Fox,3,Affton,0
 2025-10-16,Skyline,3,Ash Grove,0
@@ -5444,9 +5603,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Cameron,0,Bishop LeBlond,3
 2025-10-16,Ste. Genevieve,0,Bismarck,2
 2025-10-16,Nevada,3,Bolivar,0
-2025-10-16,Savannah,0,Boonville,3
+2025-10-16,Smith-Cotton,0,Boonville,3
 2025-10-16,Mt. Vernon,2,Branson,3
-2025-10-16,Warsaw,3,Bunker,1
+2025-10-16,Steelville,3,Bunker,1
 2025-10-16,Lone Jack,0,Butler,3
 2025-10-16,Osage,3,California,0
 2025-10-16,Rolla,0,Camdenton,3
@@ -5454,9 +5613,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Montgomery County,2,Centralia,3
 2025-10-16,Northwest (Hughesville),0,Cole Camp,3
 2025-10-16,Sweet Springs,3,Columbia Independent,0
-2025-10-16,Smithville,0,Conway,3
+2025-10-16,Seymour,0,Conway,3
 2025-10-16,Lindbergh,1,Cor Jesu Academy,3
-2025-10-16,Union,0,Crane,3
+2025-10-16,Sparta,0,Crane,3
 2025-10-16,St. Paul Lutheran (Concordia),1,Crest Ridge,3
 2025-10-16,Brentwood,0,Crystal City,3
 2025-10-16,Bell City,3,Dexter,1
@@ -5464,12 +5623,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Ellington,3,Doniphan,0
 2025-10-16,Mansfield,0,Dora,3
 2025-10-16,Collegiate School of Med-Bio Science,0,Duchesne,3
-2025-10-16,Versailles,3,East (Kansas City),0
+2025-10-16,Van Horn,3,East (Kansas City),0
 2025-10-16,Plattsburg,0,East Buchanan,3
 2025-10-16,Kirksville,1,Father Tolton,3
 2025-10-16,Perryville,0,Festus,3
 2025-10-16,Buffalo,3,Forsyth,0
-2025-10-16,St. Charles,0,Fort Osage,3
+2025-10-16,Truman,0,Fort Osage,3
 2025-10-16,Francis Howell,3,Francis Howell Central,0
 2025-10-16,Ft. Zumwalt West,3,Francis Howell North,0
 2025-10-16,Ft. Zumwalt East,0,Ft. Zumwalt South,3
@@ -5492,7 +5651,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Liberal,2,Jasper,3
 2025-10-16,Webb City,3,Joplin,0
 2025-10-16,Winnetonka,0,Kearney,3
-2025-10-16,St. Clair,1,Kennett,3
+2025-10-16,Twin Rivers,1,Kennett,3
 2025-10-16,Central (Springfield),0,Kickapoo,3
 2025-10-16,Webster Groves,1,Kirkwood,3
 2025-10-16,Sacred Heart,3,La Monte,2
@@ -5515,7 +5674,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Chillicothe,3,Maryville,0
 2025-10-16,South Harrison,3,Maysville,1
 2025-10-16,Neosho,3,McDonald County,0
-2025-10-16,Seneca,1,Meadow Heights,3
+2025-10-16,Scott City,1,Meadow Heights,3
 2025-10-16,Marshall,3,Mexico,1
 2025-10-16,North Platte,0,Mid-Buchanan,3
 2025-10-16,Drexel,0,Midway,3
@@ -5524,6 +5683,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Wheaton,0,New Heights Christian,3
 2025-10-16,Eugene,0,North Callaway,3
 2025-10-16,Central (St. Joseph),0,North Kansas City,3
+2025-10-16,West Nodaway with Nodaway-Holt,3,North Nodaway,0
 2025-10-16,Ft. Zumwalt North,0,North Point,3
 2025-10-16,Riverview Gardens,0,Northwest (Cedar Hill),3
 2025-10-16,Clinton,0,Oak Grove,3
@@ -5547,18 +5707,19 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Ruskin,0,Raytown,3
 2025-10-16,Excelsior Springs,2,Raytown South,0
 2025-10-16,Hollister,3,Reeds Spring,0
+2025-10-16,Appleton City with Montrose,3,Rich Hill,0
 2025-10-16,Carrollton,3,Richmond,2
 2025-10-16,Blair Oaks,0,Rock Bridge,3
 2025-10-16,Concordia,1,Santa Fe,3
 2025-10-16,Kingsville,0,Sherwood,3
 2025-10-16,Central (New Madrid County),1,Sikeston,3
-2025-10-16,Rock Port,3,St. James,0
+2025-10-16,Rock Port,3,South Holt,0
 2025-10-16,Viburnum,0,South Iron,3
 2025-10-16,Paseo Academy,3,Southeast,2
 2025-10-16,Hallsville,1,Southern Boone,3
 2025-10-16,Clever,2,Springfield Catholic,3
 2025-10-16,Pacific,3,St. Clair,0
-2025-10-16,Fatima,0,St. Joseph's Academy,3
+2025-10-16,Fatima,0,St. Francis Borgia,3
 2025-10-16,Hermann,3,St. James,0
 2025-10-16,McKinley Classical Leadership,0,St. Paul Lutheran (Farmington),3
 2025-10-16,Savannah,0,St. Pius X (Kansas City),3
@@ -5566,14 +5727,15 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-16,Liberty North,3,Staley,1
 2025-10-16,Valle Catholic,2,Ste. Genevieve,1
 2025-10-16,Miller,3,Stockton,0
-2025-10-16,Windsor,0,Willard,3
-2025-10-16,Fair Grove,1,Winona,3
-2025-10-16,Koshkonong,0,Wright City,3
+2025-10-16,Windsor,0,Stover,3
+2025-10-16,Fair Grove,1,Strafford,3
+2025-10-16,Koshkonong,0,Summersville,3
+2025-10-16,Mound City,3,Tarkio with Fairfax,0
 2025-10-16,Liberty (Mountain View),3,Thayer,0
-2025-10-16,Sarcoxie,0,Tipton,3
+2025-10-16,Russellville,0,Tipton,3
 2025-10-16,St. Joseph Christian,3,Trenton,1
-2025-10-16,Webb City,3,Union,2
-2025-10-16,Normandy Collaborative,3,Waynesville,2
+2025-10-16,Sullivan,3,Union,2
+2025-10-16,Normandy Collaborative,3,Vashon,2
 2025-10-16,Center,0,Warrensburg,3
 2025-10-16,El Dorado Springs,3,Warsaw,1
 2025-10-16,Timberland,3,Washington,0
@@ -5593,6 +5755,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-17,Couch,3,Bradleyville,0
 2025-10-17,MICDS,3,Cardinal Ritter,0
 2025-10-17,Prairie Home,3,Chamois,2
+2025-10-17,KIPP St. Louis Sr.,2,Confluence Prep Academy Charter with Grand Center Arts Charter,3
 2025-10-17,Center,3,Cristo Rey,0
 2025-10-17,Bernie,1,Dexter,3
 2025-10-17,Oak Ridge,3,Greenville,0
@@ -5607,27 +5770,27 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-17,Chadwick,0,New Covenant Academy,3
 2025-10-17,Laquey,0,Plato,3
 2025-10-17,Blue Eye,3,Purdy,1
-2025-10-17,Senath-Hornersville,2,Summersville,3
-2025-10-17,Campbell,3,St. Clair,1
+2025-10-17,Senath-Hornersville,2,South Pemiscot,3
+2025-10-17,Campbell,3,Twin Rivers,1
 2025-10-18,Concordia,0,Adrian,2
 2025-10-18,Lakeland,0,Adrian,2
 2025-10-18,Osceola,0,Adrian,2
 2025-10-18,Clinton,0,Adrian,2
 2025-10-18,Fordland,2,Ash Grove,0
 2025-10-18,Lesterville,1,Ash Grove,1
-2025-10-18,Union,1,Ash Grove,1
+2025-10-18,Sparta,1,Ash Grove,1
 2025-10-18,Lutie,0,Ash Grove,2
 2025-10-18,Ash Grove,2,Ava,1
 2025-10-18,Miller,2,Ava,0
 2025-10-18,Forsyth,2,Ava,0
 2025-10-18,Lutie,0,Ava,2
-2025-10-18,Union,1,Ava,2
+2025-10-18,Sparta,1,Ava,2
 2025-10-18,Summit Christian Academy,1,Benton,2
 2025-10-18,Pembroke Hill,2,Benton,0
 2025-10-18,Everton,0,Billings,2
 2025-10-18,Golden City,0,Billings,2
 2025-10-18,Raymore-Peculiar,2,Central (St. Joseph),0
-2025-10-18,St. Charles,0,Central (St. Joseph),2
+2025-10-18,Truman,0,Central (St. Joseph),2
 2025-10-18,Notre Dame de Sion,2,Central (St. Joseph),1
 2025-10-18,Eugene,2,Centralia,0
 2025-10-18,Osceola,0,Clinton,2
@@ -5644,7 +5807,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-18,Columbia Independent,0,Eugene,2
 2025-10-18,Golden City,0,Everton,2
 2025-10-18,Lesterville,1,Fordland,1
-2025-10-18,Union,0,Fordland,2
+2025-10-18,Sparta,0,Fordland,2
 2025-10-18,Fordland,0,Forsyth,2
 2025-10-18,Miller,2,Forsyth,0
 2025-10-18,Lutie,0,Forsyth,2
@@ -5664,7 +5827,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-18,Versailles,0,Hallsville,2
 2025-10-18,St. Pius X (Festus),0,Lafayette (Wildwood),2
 2025-10-18,Webb City,0,Lafayette (Wildwood),2
-2025-10-18,Union,0,Lesterville,2
+2025-10-18,Sparta,0,Lesterville,2
 2025-10-18,Miller,2,Lesterville,0
 2025-10-18,Miller,2,Lutie,0
 2025-10-18,St. Pius X (Kansas City),2,North Kansas City,0
@@ -5680,17 +5843,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-18,Billings,2,Purdy,0
 2025-10-18,Golden City,0,Purdy,2
 2025-10-18,Everton,2,Purdy,0
-2025-10-18,St. Charles,0,Raymore-Peculiar,2
+2025-10-18,Truman,0,Raymore-Peculiar,2
 2025-10-18,Notre Dame de Sion,0,Raymore-Peculiar,2
 2025-10-18,St. Pius X (Kansas City),0,Raymore-Peculiar,2
-2025-10-18,Columbia Independent,0,Sarcoxie,2
-2025-10-18,Calvary Lutheran,0,Sarcoxie,2
-2025-10-18,Sacred Heart,2,Sarcoxie,0
+2025-10-18,Columbia Independent,0,Russellville,2
+2025-10-18,Calvary Lutheran,0,Russellville,2
+2025-10-18,Sacred Heart,2,Russellville,0
 2025-10-18,Warsaw,0,Skyline,2
 2025-10-18,Versailles,1,Tipton,1
 2025-10-18,Warsaw,2,Versailles,0
 2025-10-18,St. Pius X (Festus),2,Webb City,0
-2025-10-20,Seneca,0,Advance,3
+2025-10-20,Scott City,0,Advance,3
 2025-10-20,Meadow Heights,0,Bell City,3
 2025-10-20,Chillicothe,3,Benton,1
 2025-10-20,Woodland,0,Bernie,3
@@ -5714,20 +5877,21 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-20,Hazelwood Central,3,McCluer North,2
 2025-10-20,Hannibal,3,Mexico,0
 2025-10-20,Fatima,3,New Bloomfield,0
+2025-10-20,Union Star with King City,3,North Platte,0
 2025-10-20,Kennett,0,Notre Dame (Cape Girardeau),3
 2025-10-20,Northeast (Kansas City),0,Paseo Academy,3
 2025-10-20,Cameron,0,Plattsburg,3
 2025-10-20,Oran,3,Richland (Essex),2
 2025-10-20,Lindbergh,3,Rockwood Summit,2
-2025-10-20,Otterville,0,Sarcoxie,3
+2025-10-20,Otterville,0,Russellville,3
 2025-10-20,East Prairie,1,Sikeston,3
 2025-10-20,Clearwater,0,South Iron,3
-2025-10-20,Risco,3,Summersville,0
+2025-10-20,Risco,3,South Pemiscot,0
 2025-10-20,Father Tolton,3,Southern Boone,2
 2025-10-20,McAuley Catholic,0,Southwest (Washburn),3
 2025-10-20,DeSoto,1,St. Clair,3
 2025-10-20,Cor Jesu Academy,3,St. Dominic,2
-2025-10-20,Hermann,2,St. Joseph's Academy,3
+2025-10-20,Hermann,2,St. Francis Borgia,3
 2025-10-20,Crest Ridge,3,Windsor,1
 2025-10-21,Risco,3,Campbell,1
 2025-10-21,Gideon,3,Richland (Essex),0
@@ -5748,6 +5912,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-21,Rich Hill,3,Northeast Vernon County,2
 2025-10-21,Midway,3,Ballard,0
 2025-10-21,Drexel,3,Miami (Amoret),0
+2025-10-21,Appleton City with Montrose,3,Kingsville,0
 2025-10-21,Smithton,3,Green Ridge,0
 2025-10-21,Lincoln,3,Lakeland,0
 2025-10-21,Concordia,3,La Monte,0
@@ -5755,17 +5920,20 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-21,Crest Ridge,3,Sweet Springs,0
 2025-10-21,Faith Christian Academy,3,Maysville,1
 2025-10-21,Wellington-Napoleon,3,Orrick,0
+2025-10-21,Lutheran (Kansas City),3,Academie Lafayette with DeLaSalle Charter,0
+2025-10-21,South Holt,3,Tarkio with Fairfax,0
 2025-10-21,Rock Port,3,North Nodaway,0
+2025-10-21,West Nodaway with Nodaway-Holt,3,Union Star with King City,0
 2025-10-21,Kingston,3,Clearwater,0
 2025-10-21,Greenville,3,Grandview (Hillsboro),0
 2025-10-21,McKinley Classical Leadership,0,Bishop DuBourg,3
 2025-10-21,Collegiate School of Med-Bio Science,3,Valley Park,0
-2025-10-21,Lutheran North,3,Springfield Catholic,2
+2025-10-21,Lutheran North,3,Rosati-Kain,2
 2025-10-21,Whitfield,3,KIPP St. Louis Sr.,0
 2025-10-21,Belle,0,Bourbon,3
 2025-10-21,North Callaway,3,Montgomery County,0
-2025-10-21,Thayer,3,Smithville,0
-2025-10-21,Gainesville,0,Union,3
+2025-10-21,Thayer,3,Seymour,0
+2025-10-21,Gainesville,0,Sparta,3
 2025-10-21,Marionville,2,Crane,3
 2025-10-21,Ash Grove,3,Pleasant Hope,0
 2025-10-21,Sarcoxie,3,Southwest (Washburn),1
@@ -5806,6 +5974,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-21,Bishop LeBlond,3,Lafayette (St. Joseph),0
 2025-10-21,Hillsboro,2,DeSoto,3
 2025-10-21,West Plains,3,Perryville,0
+2025-10-21,Miller Career Academy with Sumner,3,Gateway with Soldan International Studies,0
 2025-10-21,McCluer North,3,Riverview Gardens,0
 2025-10-21,Ft. Zumwalt South,3,Ft. Zumwalt East,2
 2025-10-21,Marshfield,3,Marshall,0
@@ -5827,10 +5996,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-21,St. Dominic,3,Ft. Zumwalt North,0
 2025-10-21,Ft. Zumwalt West,3,Timberland,0
 2025-10-21,Joplin,3,Neosho,0
-2025-10-21,St. Charles,3,Ruskin,0
+2025-10-21,Truman,3,Ruskin,0
 2025-10-21,Central (St. Joseph),3,North Kansas City,0
 2025-10-21,Gateway Science Charter,1,Crossroads College Preparatory,3
-2025-10-21,Sweet Springs,1,Delta (Deering),3
+2025-10-21,Southland,1,Delta (Deering),3
 2025-10-21,Central (New Madrid County),0,Dexter,3
 2025-10-21,Holcomb,1,Malden,3
 2025-10-21,Saxony Lutheran,1,Portageville,3
@@ -5843,6 +6012,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-22,Blue Eye,3,Wheaton,0
 2025-10-22,Billings,3,Galena,1
 2025-10-22,Archie,3,Midway,1
+2025-10-22,Drexel,0,Appleton City with Montrose,3
 2025-10-22,Osceola,3,Smithton,1
 2025-10-22,Sacred Heart,3,Lincoln,1
 2025-10-22,Santa Fe,3,Concordia,0
@@ -5851,9 +6021,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-22,Jefferson (Festus),3,Collegiate School of Med-Bio Science,0
 2025-10-22,Duchesne,3,Lutheran North,0
 2025-10-22,Brentwood,3,Whitfield,2
-2025-10-22,Tipton,0,Sarcoxie,3
+2025-10-22,Tipton,0,Russellville,3
 2025-10-22,Cole Camp,3,New Bloomfield,0
-2025-10-22,Willard,3,Eugene,0
+2025-10-22,Stover,3,Eugene,0
 2025-10-22,Plato,3,Laquey,0
 2025-10-22,Conway,3,Dixon,0
 2025-10-22,Lafayette County,3,St. Paul Lutheran (Concordia),1
@@ -5869,7 +6039,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-22,Hallsville,3,Centralia,0
 2025-10-22,Central (Cape Girardeau),3,Poplar Bluff,0
 2025-10-22,Notre Dame (Cape Girardeau),3,Sikeston,0
+2025-10-22,St. Pius X (Festus),3,Miller Career Academy with Sumner,0
 2025-10-22,Festus,3,Webster Groves,0
+2025-10-22,Rockwood Summit,3,Confluence Prep Academy Charter with Grand Center Arts Charter,0
 2025-10-22,Windsor (Imperial),3,Affton,0
 2025-10-22,Parkway Central,3,McCluer North,0
 2025-10-22,Parkway North,3,Hazelwood East,0
@@ -5881,9 +6053,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-22,Bolivar,0,Hillcrest,3
 2025-10-22,St. Michael the Archangel,3,Grandview,0
 2025-10-22,St. Teresa's Academy,3,Raytown,0
-2025-10-22,Sparta,3,East (Kansas City),0
+2025-10-22,Smithville,3,East (Kansas City),0
 2025-10-22,Kearney,3,Lincoln College Prep,0
-2025-10-22,Pembroke Hill,3,Versailles,0
+2025-10-22,Pembroke Hill,3,Van Horn,0
 2025-10-22,St. Pius X (Kansas City),3,Winnetonka,0
 2025-10-22,Lafayette (Wildwood),3,Parkway South,0
 2025-10-22,Eureka,1,Ursuline Academy,3
@@ -5902,26 +6074,28 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Eminence,3,Marquand-Zion,0
 2025-10-23,Bunker,3,Viburnum,0
 2025-10-23,Bakersfield,3,Dora,2
-2025-10-23,Wright City,3,Koshkonong,0
+2025-10-23,Summersville,3,Koshkonong,0
 2025-10-23,Couch,3,Mansfield,1
 2025-10-23,Blue Eye,1,Billings,3
 2025-10-23,Lockwood,0,Greenfield,3
 2025-10-23,New Heights Christian,3,Thomas Jefferson Independent Day,1
 2025-10-23,Liberal,3,Hume,0
 2025-10-23,Jasper,3,Rich Hill,0
+2025-10-23,Archie,3,Appleton City with Montrose,0
 2025-10-23,Osceola,3,Sacred Heart,0
 2025-10-23,Santa Fe,2,Crest Ridge,3
 2025-10-23,Northland Christian,3,Faith Christian Academy,0
 2025-10-23,Wellington-Napoleon,0,Lutheran (Kansas City),3
-2025-10-23,Mound City,3,St. James,1
+2025-10-23,Mound City,3,South Holt,1
+2025-10-23,Rock Port,3,West Nodaway with Nodaway-Holt,0
 2025-10-23,Valle Catholic,3,Jefferson (Festus),0
 2025-10-23,Duchesne,3,Brentwood,0
 2025-10-23,Hermann,3,Bourbon,0
 2025-10-23,Linn,3,North Callaway,1
 2025-10-23,Licking,3,Plato,0
-2025-10-23,Warsaw,3,Conway,0
+2025-10-23,Steelville,3,Conway,0
 2025-10-23,Cabool,3,Thayer,0
-2025-10-23,Fordland,3,Union,0
+2025-10-23,Fordland,3,Sparta,0
 2025-10-23,New Covenant Academy,3,Crane,0
 2025-10-23,Spokane,3,Ash Grove,1
 2025-10-23,Miller,3,Sarcoxie,1
@@ -5936,7 +6110,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Potosi,3,Central (Park Hills),0
 2025-10-23,Ste. Genevieve,3,North County,0
 2025-10-23,Normandy Collaborative,1,Jennings,3
-2025-10-23,Metro,3,Waynesville,0
+2025-10-23,Metro,3,Vashon,0
 2025-10-23,Orchard Farm,3,St. Charles West,0
 2025-10-23,Visitation Academy,1,MICDS,3
 2025-10-23,Winfield,3,Veritas Christian Academy,0
@@ -5944,10 +6118,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Father Tolton,1,Hallsville,3
 2025-10-23,Osage,3,Blair Oaks,0
 2025-10-23,California,3,Versailles,1
-2025-10-23,Webb City,3,Cuba,0
+2025-10-23,Sullivan,3,Cuba,0
 2025-10-23,St. Clair,3,Owensville,0
 2025-10-23,Logan-Rogersville,3,Buffalo,0
-2025-10-23,Winona,3,Fair Grove,1
+2025-10-23,Strafford,3,Fair Grove,1
 2025-10-23,Hollister,3,Mountain Grove,0
 2025-10-23,Liberty (Mountain View),3,Willow Springs,0
 2025-10-23,Mt. Vernon,3,Cassville,0
@@ -5962,7 +6136,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Chillicothe,3,Bishop LeBlond,1
 2025-10-23,St. Pius X (Festus),3,Festus,0
 2025-10-23,Rockwood Summit,3,Windsor (Imperial),0
-2025-10-23,St. Joseph's Academy,3,Ft. Zumwalt South,0
+2025-10-23,St. Francis Borgia,3,Ft. Zumwalt South,0
 2025-10-23,Hannibal,3,Lutheran St. Charles,1
 2025-10-23,Marshfield,3,Pacific,1
 2025-10-23,Jefferson City,3,Camdenton,1
@@ -5977,10 +6151,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Grain Valley,3,Rolla,0
 2025-10-23,Hickman,0,Battle,3
 2025-10-23,Rock Bridge,1,Blue Springs South,3
-2025-10-23,Waynesville,3,Savannah,1
+2025-10-23,Waynesville,3,Smith-Cotton,1
 2025-10-23,Ozark,3,Joplin,0
 2025-10-23,Kickapoo,3,Branson,1
-2025-10-23,Lee's Summit West,3,St. Charles,0
+2025-10-23,Lee's Summit West,3,Truman,0
 2025-10-23,Blue Springs,3,Fort Osage,0
 2025-10-23,Lee's Summit North,3,William Chrisman,0
 2025-10-23,Raymore-Peculiar,3,Lee's Summit,1
@@ -5990,20 +6164,20 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-23,Liberty North,3,Platte County,1
 2025-10-23,Holcomb,0,Kennett,3
 2025-10-24,Cooter,1,Delta (Deering),3
-2025-10-24,North Pemiscot,3,Sweet Springs,0
-2025-10-24,Summersville,3,Hayti,1
+2025-10-24,North Pemiscot,3,Southland,0
+2025-10-24,South Pemiscot,3,Hayti,1
 2025-10-24,Bernie,1,Gideon,3
 2025-10-24,Oak Ridge,0,Meadow Heights,3
 2025-10-24,Bell City,3,Zalma,0
 2025-10-24,Advance,3,Oran,0
 2025-10-24,Calvary Lutheran,3,Columbia Independent,1
 2025-10-24,Winona,3,Bakersfield,0
-2025-10-24,Wright City,3,Couch,2
+2025-10-24,Summersville,3,Couch,2
 2025-10-24,School of the Ozarks,3,Chadwick,0
 2025-10-24,Greenwood,0,Bradleyville,3
-2025-10-24,Senath-Hornersville,2,St. Clair,3
+2025-10-24,Senath-Hornersville,2,Twin Rivers,3
 2025-10-24,East Prairie,3,Caruthersville,0
-2025-10-24,Licking,3,Warsaw,2
+2025-10-24,Licking,3,Steelville,2
 2025-10-24,Lutheran South,3,Hancock,0
 2025-10-24,Maplewood-Richmond Hts.,3,Bayless,0
 2025-10-24,Cardinal Ritter,1,Jennings,0
@@ -6014,12 +6188,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-25,Eminence,3,Bunker,0
 2025-10-25,School of the Ozarks,3,Bradleyville,0
 2025-10-25,Mound City,2,Rock Port,3
-2025-10-25,Portageville,3,St. Clair,0
+2025-10-25,Portageville,3,Twin Rivers,0
 2025-10-25,Malden,3,East Prairie,0
 2025-10-25,Puxico,3,Kelly,0
-2025-10-25,Seneca,3,Charleston,0
-2025-10-25,Fatima,3,Sarcoxie,0
-2025-10-25,Cole Camp,3,Willard,1
+2025-10-25,Scott City,3,Charleston,0
+2025-10-25,Fatima,3,Russellville,0
+2025-10-25,Cole Camp,3,Stover,1
 2025-10-25,Cabool,3,Fordland,1
 2025-10-25,New Covenant Academy,3,Spokane,0
 2025-10-25,Lafayette County,3,Lone Jack,0
@@ -6027,17 +6201,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-25,Cardinal Ritter,0,Metro,3
 2025-10-25,Helias Catholic,3,Osage,0
 2025-10-25,Eldon,3,California,0
-2025-10-25,Logan-Rogersville,3,Winona,1
+2025-10-25,Logan-Rogersville,3,Strafford,1
 2025-10-25,Hollister,2,Liberty (Mountain View),3
 2025-10-25,Mt. Vernon,3,Monett,0
 2025-10-25,Center,0,Summit Christian Academy,3
 2025-10-25,Savannah,3,Chillicothe,1
 2025-10-25,West Plains,3,DeSoto,1
 2025-10-25,Central (Cape Girardeau),1,Notre Dame (Cape Girardeau),3
-2025-10-25,St. Joseph's Academy,2,Hannibal,3
+2025-10-25,St. Francis Borgia,2,Hannibal,3
 2025-10-25,Holt,3,Washington,0
 2025-10-25,Willard,0,Carl Junction,3
-2025-10-25,Sparta,0,Kearney,3
+2025-10-25,Smithville,0,Kearney,3
 2025-10-25,Pembroke Hill,3,St. Pius X (Kansas City),1
 2025-10-25,Lafayette (Wildwood),3,Ursuline Academy,1
 2025-10-25,St. Joseph's Academy,0,Marquette,3
@@ -6054,18 +6228,18 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-25,Park Hill South,0,Liberty,3
 2025-10-25,Park Hill,3,Liberty North,2
 2025-10-27,Holcomb,3,Delta (Deering),0
-2025-10-27,North Pemiscot,3,Summersville,0
+2025-10-27,North Pemiscot,3,South Pemiscot,0
 2025-10-27,Leopold,3,Meadow Heights,0
 2025-10-27,Bell City,1,Advance,3
 2025-10-27,Bismarck,3,Crystal City,0
 2025-10-27,Ellington,3,Eminence,2
-2025-10-27,Winona,3,Wright City,0
+2025-10-27,Winona,3,Summersville,0
 2025-10-27,New Heights Christian,3,Greenfield,1
 2025-10-27,Liberal,3,Jasper,2
 2025-10-27,Northland Christian,3,Lutheran (Kansas City),0
 2025-10-27,Portageville,3,Malden,0
 2025-10-27,St. Vincent,3,Puxico,1
-2025-10-27,Woodland,3,Seneca,0
+2025-10-27,Woodland,3,Scott City,0
 2025-10-27,Arcadia Valley,3,Kingston,0
 2025-10-27,West County,2,Greenville,3
 2025-10-27,Hermann,3,Linn,0
@@ -6076,7 +6250,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-27,Orchard Farm,0,MICDS,3
 2025-10-27,Boonville,1,Hallsville,3
 2025-10-27,Helias Catholic,3,Eldon,0
-2025-10-27,Webb City,3,St. Clair,0
+2025-10-27,Sullivan,3,St. Clair,0
 2025-10-27,Nevada,3,Clinton,2
 2025-10-27,Oak Grove,3,Odessa,0
 2025-10-27,St. Pius X (Festus),3,Rockwood Summit,0
@@ -6123,7 +6297,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-10-30,Licking,0,Fatima,3
 2025-10-30,Potosi,0,Saxony Lutheran,3
 2025-10-30,Metro,1,Lutheran South,3
-2025-10-30,Logan-Rogersville,1,Webb City,3
+2025-10-30,Logan-Rogersville,1,Sullivan,3
 2025-10-30,Mt. Vernon,3,Liberty (Mountain View),0
 2025-10-30,Summit Christian Academy,2,Nevada,3
 2025-10-30,Savannah,0,Oak Grove,3
@@ -6138,7 +6312,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2025-11-01,East Buchanan,3,Lafayette County,0
 2025-11-01,Fatima,1,Hermann,3
 2025-11-01,Lutheran South,0,Saxony Lutheran,3
-2025-11-01,Mt. Vernon,3,Webb City,0
+2025-11-01,Mt. Vernon,3,Sullivan,0
 2025-11-01,Oak Grove,3,Nevada,0
 2025-11-01,Helias Catholic,3,Winfield,0
 2025-11-01,St. Pius X (Festus),3,West Plains,0

@@ -145,6 +145,35 @@ def build_id_to_classname(team_to_class, schools_csv=SCHOOLS_CSV):
     from the MSHSAA girls volleyball scoreboard pages as you find mismatches.
     """
     MANUAL_OVERRIDES = {
+  "194": "Smith-Cotton",
+  "198": "Truman",
+  "199": "Twin Rivers",
+  "204": "Van Horn",
+  "205": "Steelville",
+  "206": "Vashon",
+  "207": "Sullivan",
+  "208": "Sumner",
+  "430": "Russellville",
+  "435": "Scott City",
+  "445": "Smithville",
+  "447": "South Holt",
+  "450": "South Pemiscot",
+  "453": "Southland",
+  "465": "Stover",
+  "466": "Strafford",
+  "494": "West Nodaway with Nodaway-Holt",
+  "541": "Rosati-Kain",
+  "543": "St. Elizabeth Academy",
+  "544": "St. Francis Borgia",
+  "136": "Mound City",
+  "247": "Bunceton",
+  "985": "Collegiate School of Med-Bio Science",
+  "383": "Nodaway-Holt with West Nodaway",
+  "189": "Roosevelt",
+  "437": "Seymour",
+  "469": "Sweet Springs",
+  "131": "Miller Career Academy with Sumner",
+  "1567": "Academie Lafayette with DeLaSalle Charter",
     }
  
     df = pd.read_csv(schools_csv)
@@ -443,6 +472,40 @@ def report_missing_teams(all_games, team_to_class):
         print(f"  Missing: {missing}\n")
     else:
         print("\n  All classification schools have at least one game. \n")
+
+    return missing
+
+
+def send_missing_teams_notification(missing_teams):
+    """
+    Pop a desktop notification once the script finishes if any
+    classifications.json teams ended up with 0 games in the scraped data.
+    Uses plyer (cross-platform notification library) -- install with:
+        pip install plyer
+    If plyer isn't installed, this just prints the same info to the
+    console instead of raising an error, so a missing dependency never
+    breaks the rest of the run.
+    """
+    if not missing_teams:
+        return
+
+    title = f"MSHSAA Girls Volleyball Ratings {SEASON_YEAR}"
+    preview = ", ".join(missing_teams[:5])
+    if len(missing_teams) > 5:
+        preview += f", +{len(missing_teams) - 5} more"
+    message = f"{len(missing_teams)} team(s) with 0 games:\n{preview}"
+
+    try:
+        from plyer import notification
+        notification.notify(
+            title=title,
+            message=message,
+            app_name="MSHSAA Ratings",
+            timeout=15,
+        )
+    except Exception as e:
+        print(f"\n  [Desktop notification skipped -- {e}]")
+        print(f"  {title}: {message}")
  
  
 # ---------------------------------------------------------------------------
@@ -749,7 +812,7 @@ if __name__ == "__main__":
     all_games = deduplicate_games(all_games)
  
     print("\nChecking for missing teams...")
-    report_missing_teams(all_games, team_to_class)
+    missing_teams = report_missing_teams(all_games, team_to_class)
  
     print("Saving scoreboard CSV...")
     save_csv(all_games)
@@ -771,3 +834,5 @@ if __name__ == "__main__":
                            team_to_class, team_to_district)
  
     print("\n=== Done ===")
+
+    send_missing_teams_notification(missing_teams)
